@@ -279,9 +279,7 @@ class SurveyQuestion(Base):
     __tablename__ = "survey_questions"
 
     id = Column(String(36), primary_key=True, default=lambda: str(uuid.uuid4()))
-    survey_id = Column(
-        String(36), ForeignKey("surveys.id"), nullable=False, index=True
-    )
+    survey_id = Column(String(36), ForeignKey("surveys.id"), nullable=False, index=True)
     question_text = Column(Text, nullable=False)
     question_type = Column(String(50), nullable=False)  # "radio" | "text"
     required = Column(Boolean, default=True, nullable=False)
@@ -332,9 +330,7 @@ class SurveyResponse(Base):
     )
 
     id = Column(String(36), primary_key=True, default=lambda: str(uuid.uuid4()))
-    survey_id = Column(
-        String(36), ForeignKey("surveys.id"), nullable=False, index=True
-    )
+    survey_id = Column(String(36), ForeignKey("surveys.id"), nullable=False, index=True)
     household_id = Column(
         String(36), ForeignKey("households.id"), nullable=False, index=True
     )
