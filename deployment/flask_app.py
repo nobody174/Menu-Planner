@@ -125,6 +125,12 @@ def dashboard():
             _translate_category_name(c, lang) for c in menu["selected_categories"]
         ]
     for dinner in menu.get("dinners", []):
+        # Keep the canonical English day name around separately (day_key) -
+        # dinner['day'] gets overwritten with the translated display string
+        # below, but write endpoints (/api/swap-recipe, /api/reroll-recipe)
+        # look days up against the untranslated value stored in the DB, so
+        # the reroll/swap buttons must send day_key, not the display value.
+        dinner["day_key"] = dinner.get("day")
         if dinner.get("day") in day_map:
             dinner["day"] = day_map[dinner["day"]]
         # Always normalize & translate difficulty

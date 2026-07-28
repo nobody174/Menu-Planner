@@ -440,6 +440,35 @@
         </div>
     </div>
 
+    <!-- Survey System v1 (SURVEY_SYSTEM.md): pending-survey modal, global so
+         it can pop up on any authenticated page after /api/my-surveys
+         reports something unanswered. Reuses the same .pm-overlay/
+         .pm-modal-box structural pattern as the Recipe Packs modal above so
+         it themes automatically via the existing CSS custom properties. -->
+    <div id="surveyModal" class="pm-overlay">
+        <div class="pm-modal-box" style="max-width:480px;">
+            <div class="pm-modal-header">
+                <h2 id="surveyModalTitle">📋 {{ t.get('survey_modal_default_title', 'Quick survey') }}</h2>
+                <button class="pm-close-btn" onclick="dismissSurveyModal()">✕</button>
+            </div>
+            <div id="surveyModalBody"></div>
+            <div class="pm-modal-footer">
+                <button type="button" class="btn btn-secondary" id="surveyRemindLaterBtn" onclick="dismissSurveyModal()">{{ t.get('survey_remind_later', 'Remind me later') }}</button>
+                <button type="button" class="btn btn-primary" id="surveySubmitBtn" onclick="submitSurveyModal()">{{ t.get('survey_submit', 'Submit') }}</button>
+            </div>
+            <div id="surveyModalStatus" class="pm-status"></div>
+        </div>
+    </div>
+
+    <!-- Small reminder badge: shown after a user dismisses a pending survey,
+         lets them reopen it later without it forcing itself back in front of
+         them on every page load. -->
+    <button type="button" id="surveyReminderBadge" onclick="reopenSurveyModal()"
+            title="{{ t.get('survey_reminder_tooltip', 'You have a pending survey') }}"
+            style="display:none;position:fixed;bottom:20px;right:20px;z-index:8990;width:48px;height:48px;border-radius:50%;border:none;background:var(--color-secondary,#d97706);color:#fff;font-size:1.3rem;box-shadow:0 4px 14px rgba(0,0,0,.25);cursor:pointer;">
+        🔔
+    </button>
+
     <script>
     // B66: Recipe Packs Import modal logic - made global (previously lived
     // only in settings.html) so any page can call openRecipePacksModal()
@@ -654,6 +683,9 @@
     <script src="{{ url_for('static', filename='themes/theme-colors.js') }}"></script>
     <script src="{{ url_for('static', filename='themes/theme-manager.js') }}"></script>
     <script src="{{ url_for('static', filename='app.js') }}"></script>
+    {% if is_authenticated and not hide_survey_modal %}
+    <script src="{{ url_for('static', filename='survey-modal.js') }}"></script>
+    {% endif %}
 
     <script>
     // Sync the language cookie from localStorage on every page load.

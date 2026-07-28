@@ -23,7 +23,7 @@
 
   <div class="menu-grid">
       {% for dinner in menu.dinners %}
-      <div class="menu-card" data-day="{{ dinner.day }}">
+      <div class="menu-card" data-day="{{ dinner.day_key }}">
           <div class="card-header">
               <div class="card-header-left">
                   <h2 class="day-name">{{ dinner.day }}</h2>
@@ -31,8 +31,8 @@
               </div>
               {% if can_edit_menu %}
               <div class="card-header-day-actions">
-                  <button type="button" class="day-action-icon" title="{{ t.reroll_recipe }}" onclick="rerollDayRecipe('{{ dinner.day }}', this)">🎲</button>
-                  <button type="button" class="day-action-icon" title="{{ t.pick_recipe }}" onclick="openRecipeSearchModal('{{ dinner.day }}')">🔍</button>
+                  <button type="button" class="day-action-icon" title="{{ t.reroll_recipe }}" onclick="rerollDayRecipe('{{ dinner.day_key }}', this)">🎲</button>
+                  <button type="button" class="day-action-icon" title="{{ t.pick_recipe }}" onclick="openRecipeSearchModal('{{ dinner.day_key }}')">🔍</button>
               </div>
               {% endif %}
           </div>
@@ -134,7 +134,7 @@
   {# ── Cards grid ── #}
   <div class="tc-grid">
     {% for dinner in menu.dinners %}
-    <div class="tc-card tc-card-anim tc-card-delay-{{ loop.index }}" data-day-index="{{ loop.index0 }}" data-day="{{ dinner.day }}">
+    <div class="tc-card tc-card-anim tc-card-delay-{{ loop.index }}" data-day-index="{{ loop.index0 }}" data-day="{{ dinner.day_key }}">
       <div class="tc-card-img-wrap">
         {% if dinner.image_url %}
         <img src="{{ dinner.image_url }}" alt="{{ dinner.title }}" class="tc-card-img" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
@@ -168,8 +168,8 @@
           <h3 class="tc-card-title">{{ dinner.title if dinner.recipe_id else t.get('empty_slot', 'No recipe assigned') }}</h3>
           {% if can_edit_menu %}
           <div class="tc-card-day-actions">
-            <button type="button" class="day-action-icon" title="{{ t.reroll_recipe }}" onclick="rerollDayRecipe('{{ dinner.day }}', this)">🎲</button>
-            <button type="button" class="day-action-icon" title="{{ t.pick_recipe }}" onclick="openRecipeSearchModal('{{ dinner.day }}')">🔍</button>
+            <button type="button" class="day-action-icon" title="{{ t.reroll_recipe }}" onclick="rerollDayRecipe('{{ dinner.day_key }}', this)">🎲</button>
+            <button type="button" class="day-action-icon" title="{{ t.pick_recipe }}" onclick="openRecipeSearchModal('{{ dinner.day_key }}')">🔍</button>
           </div>
           {% endif %}
         </div>

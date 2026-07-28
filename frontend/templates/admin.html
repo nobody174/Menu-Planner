@@ -12,6 +12,14 @@
   <div style="background:#fee; color:#c33; border:1px solid #fcc; border-radius:6px; padding:12px; margin-bottom:16px;">{{ request.args.get('error') }}</div>
   {% endif %}
 
+  <h2 style="margin-top:32px;">Surveys</h2>
+  <div style="border:1px solid #eee; border-radius:8px; padding:16px; margin-bottom:16px;">
+    <p style="margin:0 0 10px; font-size:0.9rem; color:#555;">
+      Create and manage surveys shown to households in a modal, and view response breakdowns.
+    </p>
+    <a href="{{ url_for('survey.survey_admin_page') }}" class="btn btn-secondary">Manage Surveys</a>
+  </div>
+
   <h2 style="margin-top:32px;">Maintenance</h2>
   <div style="border:1px solid #eee; border-radius:8px; padding:16px; margin-bottom:16px;">
     <p style="margin:0 0 10px; font-size:0.9rem; color:#555;">
