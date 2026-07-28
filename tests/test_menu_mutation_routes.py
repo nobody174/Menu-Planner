@@ -156,3 +156,62 @@ class TestRerollRecipe:
     def test_viewer_cannot_reroll(self, client, viewer_session):
         resp = client.post("/api/reroll-recipe", json={"day": "Monday"})
         assert resp.status_code == 403
+
+
+class TestNorwegianDayTranslationBug:
+    """Regression coverage for the bug where the dashboard's Norwegian-
+    language day translation (English 'Monday' -> 'Mandag' for display,
+    done in-place on a deep copy in flask_app.py's dashboard()) leaked into
+    the reroll/pick-recipe buttons' onclick payload. Those buttons must
+    send the untranslated day_key back to /api/reroll-recipe and
+    /api/swap-recipe (which look days up against the DB's English-only
+    stored values), not the translated display string - see index.html's
+    dinner.day_key usage."""
+
+    def test_dashboard_exposes_untranslated_day_key_alongside_translated_day(
+        self, client, owner_session
+    ):
+        client.post("/api/regenerate", json={})
+        client.set_cookie("pi_language", "no")
+
+        resp = client.get("/")
+        assert resp.status_code == 200
+        html = resp.get_data(as_text=True)
+
+        # The display heading shows the translated Norwegian day name...
+        assert "mandag" in html.lower()
+        # ...but the reroll/pick-recipe buttons must be wired to the
+        # untranslated English key, not the translated display string.
+        assert "rerollDayRecipe('Monday'" in html
+        assert "openRecipeSearchModal('Monday'" in html
+        assert "rerollDayRecipe('mandag'" not in html.lower()
+
+    def test_reroll_with_translated_day_name_404s_old_bug_shape(
+        self, client, owner_session
+    ):
+        """Demonstrates the bug shape directly: the backend has never
+        heard of 'Mandag' (Norwegian for Monday) because stored menus
+        always use English day keys - confirms /api/reroll-recipe
+        correctly rejects a translated day name rather than silently
+        misbehaving."""
+        client.post("/api/regenerate", json={})
+        resp = client.post("/api/reroll-recipe", json={"day": "Mandag"})
+        assert resp.status_code == 404
+        assert "not found in menu" in resp.get_json()["message"]
+
+    def test_reroll_succeeds_with_canonical_day_key_under_norwegian_session(
+        self, client, owner_session
+    ):
+        """The actual fix: even with a Norwegian-language cookie set (so
+        the dashboard is rendering translated day names), rerolling using
+        the canonical English day key - what the fixed buttons now send -
+        succeeds."""
+        regenerate_data = client.post("/api/regenerate", json={}).get_json()
+        target_day = regenerate_data["menu"]["dinners"][0]["day"]
+        assert target_day == "Monday"  # raw stored menu is always English
+
+        client.set_cookie("pi_language", "no")
+
+        resp = client.post("/api/reroll-recipe", json={"day": target_day})
+        assert resp.status_code == 200
+        assert resp.get_json()["status"] == "success"
