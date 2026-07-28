@@ -12,7 +12,7 @@ from core.household_helpers import create_household, add_household_member, creat
 @pytest.fixture
 def owner_session(client):
     _, user, _ = create_user("survey-owner@example.com", "SurveyOwner123")
-    confirm_email(user.raw_confirmation_token)
+    confirm_email(user.email_confirmation_token)
     _, household, household_id = create_household(str(user.id), "Survey Test Household")
 
     with client.session_transaction() as sess:
@@ -28,7 +28,7 @@ def owner_session(client):
 def viewer_session(client, owner_session):
     owner, household_id = owner_session
     _, viewer_user, _ = create_user("survey-viewer@example.com", "SurveyViewer123")
-    confirm_email(viewer_user.raw_confirmation_token)
+    confirm_email(viewer_user.email_confirmation_token)
     add_household_member(household_id, viewer_user.email, "viewer")
 
     with client.session_transaction() as sess:
@@ -44,7 +44,7 @@ def viewer_session(client, owner_session):
 def editor_session(client, owner_session):
     owner, household_id = owner_session
     _, editor_user, _ = create_user("survey-editor@example.com", "SurveyEditor123")
-    confirm_email(editor_user.raw_confirmation_token)
+    confirm_email(editor_user.email_confirmation_token)
     add_household_member(household_id, editor_user.email, "editor")
 
     with client.session_transaction() as sess:
@@ -60,7 +60,7 @@ def editor_session(client, owner_session):
 def admin_session(client, monkeypatch):
     monkeypatch.setenv("ADMIN_EMAIL", "admin@example.com")
     _, user, _ = create_user("admin@example.com", "AdminPass123")
-    confirm_email(user.raw_confirmation_token)
+    confirm_email(user.email_confirmation_token)
 
     with client.session_transaction() as sess:
         sess["user_id"] = str(user.id)

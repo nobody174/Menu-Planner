@@ -257,8 +257,8 @@ class Survey(Base):
     description = Column(Text, nullable=True)
     enabled = Column(Boolean, default=False, nullable=False, index=True)
     created_by_user_id = Column(String(36), ForeignKey("users.id"), nullable=True)
-    created_at = Column(DateTime(timezone=True), default=utcnow)
-    updated_at = Column(DateTime(timezone=True), default=utcnow, onupdate=utcnow)
+    created_at = Column(DateTime, default=datetime.utcnow)
+    updated_at = Column(DateTime, default=datetime.utcnow, onupdate=datetime.utcnow)
 
     # Relationships
     questions = relationship(
@@ -343,7 +343,7 @@ class SurveyResponse(Base):
     )
     answer_value = Column(String(255), nullable=True)  # selected option label/value
     answer_text = Column(Text, nullable=True)  # free-text answer/comment
-    responded_at = Column(DateTime(timezone=True), default=utcnow)
+    responded_at = Column(DateTime, default=datetime.utcnow)
 
     # Relationships
     survey = relationship("Survey", back_populates="responses")

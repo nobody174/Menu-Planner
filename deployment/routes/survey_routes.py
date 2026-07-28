@@ -17,7 +17,6 @@ from deployment.app_core import (
     _is_admin,
     logger,
 )
-from deployment.decorators import login_required
 
 
 def register(bp):
@@ -32,8 +31,10 @@ def register(bp):
     # ── User endpoints ──────────────────────────────────────────────────
 
     @bp.route("/api/my-surveys", methods=["GET"])
-    @login_required
     def my_surveys():
+        if not session.get("user_id"):
+            return jsonify({"error": "Login required"}), 401
+
         """Enabled surveys the current household hasn't answered yet, with
         full question/option data for rendering the modal.
 
@@ -103,11 +104,13 @@ def register(bp):
             db.close()
 
     @bp.route("/api/survey-response", methods=["POST"])
-    @login_required
     def submit_survey_response():
         """Submit responses for a survey. Only household members with
         write access (owner/co-owner/editor - see acting_role_can_edit())
         may submit; read-only ('viewer') members are rejected."""
+        if not session.get("user_id"):
+            return jsonify({"error": "Login required"}), 401
+
         household_id = current_household_id()
         if not household_id:
             return jsonify({"error": "No household selected"}), 400
