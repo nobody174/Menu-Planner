@@ -1,7 +1,7 @@
 """Add survey tables (Phase 1)
 
 Revision ID: i8j9k0l1m2n3
-Revises: d7ad4d9fa3eb
+Revises: h7i8j9k0l1m2
 Create Date: 2026-07-28
 
 Adds the four Survey System v1 tables (see SURVEY_SYSTEM.md): surveys,
@@ -18,7 +18,7 @@ from alembic import op
 import sqlalchemy as sa
 
 revision = "i8j9k0l1m2n3"
-down_revision = "d7ad4d9fa3eb"
+down_revision = "h7i8j9k0l1m2"
 branch_labels = None
 depends_on = None
 
@@ -31,8 +31,8 @@ def upgrade():
         sa.Column("description", sa.Text(), nullable=True),
         sa.Column("enabled", sa.Boolean(), nullable=False, server_default=sa.false()),
         sa.Column("created_by_user_id", sa.String(length=36), nullable=True),
-        sa.Column("created_at", sa.DateTime(), nullable=True),
-        sa.Column("updated_at", sa.DateTime(), nullable=True),
+        sa.Column("created_at", sa.DateTime(timezone=True), nullable=True),
+        sa.Column("updated_at", sa.DateTime(timezone=True), nullable=True),
         sa.ForeignKeyConstraint(["created_by_user_id"], ["users.id"]),
         sa.PrimaryKeyConstraint("id"),
     )
@@ -78,7 +78,7 @@ def upgrade():
         sa.Column("question_id", sa.String(length=36), nullable=False),
         sa.Column("answer_value", sa.String(length=255), nullable=True),
         sa.Column("answer_text", sa.Text(), nullable=True),
-        sa.Column("responded_at", sa.DateTime(), nullable=True),
+        sa.Column("responded_at", sa.DateTime(timezone=True), nullable=True),
         sa.ForeignKeyConstraint(["survey_id"], ["surveys.id"]),
         sa.ForeignKeyConstraint(["household_id"], ["households.id"]),
         sa.ForeignKeyConstraint(["question_id"], ["survey_questions.id"]),

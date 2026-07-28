@@ -19,6 +19,7 @@ this was necessary: flask_app.py had grown to ~4,700 lines / ~80 routes, all
 sharing one module scope with no boundaries.
 """
 
+import gzip
 import json
 import os
 import logging
@@ -75,6 +76,65 @@ def _load_i18n():
     _I18N_CACHE["mtime"] = current_mtime
     _I18N_CACHE["data"] = data
     return data
+
+
+# ── Static asset cache-busting ───────────────────────────────────────────────
+
+_STATIC_VERSION_CACHE = {}
+
+
+def _static_file_version(static_folder, filename):
+    """Return a short cache-busting token for a static file, derived from its
+    on-disk mtime (same "stat, don't re-read" pattern as _load_i18n above).
+
+    Why not rely on Flask's own URL building doing this automatically: it
+    doesn't - `url_for('static', filename=...)` has never appended a
+    content/mtime hash on its own in any Flask version; that only happens if
+    an app wires it up itself (e.g. Flask-Assets, a manifest, or this). This
+    app had nothing wired up, so every static URL was stable forever,
+    which is exactly what made adding long-lived Cache-Control unsafe until
+    this existed.
+
+    Per-file mtime (not one global "app version") means changing one CSS file
+    doesn't bust the cached URL for every other unrelated asset. Render's
+    deploy process re-checks-out the repo, so mtimes do change on deploy -
+    worst case that's "busts more than strictly necessary", never "fails to
+    bust", which is the safe direction to be wrong in.
+    """
+    try:
+        full_path = Path(static_folder) / filename
+        current_mtime = full_path.stat().st_mtime
+    except OSError:
+        # Missing file (broken template reference, etc.) - let Flask's normal
+        # static handling 404 it; just don't add a cache-busting param.
+        return None
+
+    cached = _STATIC_VERSION_CACHE.get(filename)
+    if cached and cached[0] == current_mtime:
+        return cached[1]
+
+    token = format(int(current_mtime), "x")
+    _STATIC_VERSION_CACHE[filename] = (current_mtime, token)
+    return token
+
+
+# ── Response compression ─────────────────────────────────────────────────────
+
+# Compressing tiny responses costs more (gzip header/footer overhead, CPU)
+# than it saves - only worth it above this size.
+_GZIP_MIN_SIZE = 1024
+
+# Only compress text-ish content; images/fonts are already compressed formats
+# and gzipping them again wastes CPU for no size benefit (can even grow them).
+_GZIP_CONTENT_TYPES = (
+    "text/html",
+    "text/css",
+    "text/javascript",
+    "application/javascript",
+    "application/json",
+    "text/plain",
+    "image/svg+xml",
+)
 
 
 def _get_lang():
@@ -613,8 +673,15 @@ def _send_confirmation_email(user):
         return False
 
     from_addr = os.getenv("RESEND_FROM_EMAIL", "feedback@menuplanner.app").strip()
+    # LO6 (2026-07-12): only a sha256 hash of the token is persisted to the DB
+    # now, so the raw token must come from the transient raw_confirmation_token
+    # attribute the caller (create_user/regenerate_confirmation_token) set on
+    # this same in-memory user object - NOT from user.email_confirmation_token,
+    # which is the hash and can't be turned back into a working link.
     confirm_url = url_for(
-        "auth.confirm_email_route", token=user.email_confirmation_token, _external=True
+        "auth.confirm_email_route",
+        token=getattr(user, "raw_confirmation_token", None),
+        _external=True,
     )
     body = (
         f"Welcome to Menu Planner!\n\n"
@@ -660,8 +727,13 @@ def _send_password_reset_email(user):
         )
         return False
     from_addr = os.getenv("RESEND_FROM_EMAIL", "onboarding@resend.dev").strip()
+    # LO6 (2026-07-12): same as _send_confirmation_email above - only the hash
+    # is persisted, so use the transient raw_reset_token attribute set by
+    # request_password_reset().
     reset_url = url_for(
-        "auth.reset_password_page", token=user.password_reset_token, _external=True
+        "auth.reset_password_page",
+        token=getattr(user, "raw_reset_token", None),
+        _external=True,
     )
     body = (
         f"You requested a password reset for your Menu Planner account.\n\n"
@@ -1530,6 +1602,86 @@ def create_app():
             response.headers["Strict-Transport-Security"] = (
                 "max-age=31536000; includeSubDomains"
             )
+        return response
+
+    @app.url_defaults
+    def _add_static_cache_bust(endpoint, values):
+        """Append a `v=<mtime-token>` query param to every `url_for('static',
+        ...)` call, so static/style.css, static/app.js etc. get a URL that
+        changes when the underlying file changes. This is what makes the long
+        Cache-Control below (set in _set_static_cache_headers) safe: browsers
+        cache the OLD url forever, but a deploy that changes a file's content
+        produces a NEW url for it, so returning users never get stuck with a
+        stale cached CSS/JS after a deploy.
+        """
+        if endpoint != "static" or "filename" not in values:
+            return
+        version = _static_file_version(app.static_folder, values["filename"])
+        if version:
+            values["v"] = version
+
+    # Long-lived caching for static assets (perf follow-up, 2026-07-28) - only
+    # safe because of the cache-busting query param added above; without it,
+    # a future CSS/JS deploy could stay served-stale from browser cache for
+    # the full max-age. `immutable` tells supporting browsers to skip
+    # revalidation entirely for the lifetime of this specific (now
+    # content-versioned) URL.
+    _STATIC_CACHE_CONTROL = "public, max-age=604800, immutable"  # 7 days
+
+    @app.after_request
+    def _set_static_cache_headers(response):
+        if request.path.startswith("/static/"):
+            response.headers["Cache-Control"] = _STATIC_CACHE_CONTROL
+        return response
+
+    # Gzip compression (perf follow-up, 2026-07-28) - the app served every
+    # response fully uncompressed (confirmed via curl against production:
+    # no content-encoding header on style.css/app.js at all), which is a real
+    # cost on mobile networks for the ~36KB CSS / ~25KB JS payloads. Using
+    # stdlib gzip instead of adding flask-compress as a dependency: the whole
+    # thing is ~15 lines and every requirement (skip small responses, skip
+    # already-compressed content, respect Accept-Encoding) is straightforward
+    # to express directly. Runs after _set_static_cache_headers/security
+    # headers (registered first = runs last, Flask after_request order) so it
+    # sees the final headers/body and can safely update Content-Length.
+    @app.after_request
+    def _compress_response(response):
+        if "gzip" not in request.headers.get("Accept-Encoding", ""):
+            return response
+        if "Content-Encoding" in response.headers:
+            return response
+        content_type = (response.mimetype or "").lower()
+        if not content_type.startswith(_GZIP_CONTENT_TYPES):
+            return response
+        if (
+            response.content_length is not None
+            and response.content_length < _GZIP_MIN_SIZE
+        ):
+            return response
+        if response.direct_passthrough:
+            # Static files are served via send_file, which defaults to a
+            # streamed (direct_passthrough) response so Werkzeug can send
+            # large/binary files without buffering them in memory. That's
+            # exactly the case we want to compress (style.css/app.js), so
+            # disable passthrough to allow reading + rewriting the body below
+            # - safe here since we've already filtered down to small-ish,
+            # text-mimetype responses only.
+            response.direct_passthrough = False
+
+        body = response.get_data()
+        if len(body) < _GZIP_MIN_SIZE:
+            return response
+
+        compressed = gzip.compress(body, compresslevel=6)
+        response.set_data(compressed)
+        response.headers["Content-Encoding"] = "gzip"
+        response.headers["Content-Length"] = str(len(compressed))
+        vary = response.headers.get("Vary")
+        if vary:
+            if "Accept-Encoding" not in vary:
+                response.headers["Vary"] = f"{vary}, Accept-Encoding"
+        else:
+            response.headers["Vary"] = "Accept-Encoding"
         return response
 
     logger.info(f"Flask templates: {app.template_folder}")
