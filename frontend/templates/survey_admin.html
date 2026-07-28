@@ -1,0 +1,51 @@
+{% extends "base.html" %}
+{% block title %}Survey Admin - Menu Planner{% endblock %}
+{% block content %}
+<div style="max-width:900px; margin:40px auto; padding:0 20px;">
+  <h1>📋 Survey Admin</h1>
+  <p style="color:#888; font-size:0.9rem;">Only visible to the configured ADMIN_EMAIL account.</p>
+
+  <div id="surveyAdminStatus" style="display:none; border-radius:6px; padding:12px; margin-bottom:16px;"></div>
+
+  <h2 style="margin-top:32px;">Create Survey</h2>
+  <div style="border:1px solid #eee; border-radius:8px; padding:16px; margin-bottom:24px;">
+    <div style="margin-bottom:12px;">
+      <label style="display:block; font-weight:600; margin-bottom:4px;">Survey name</label>
+      <input type="text" id="newSurveyName" placeholder="e.g. Pris Feedback"
+             style="width:100%; box-sizing:border-box; padding:10px 12px; border:1px solid var(--color-border,#ddd); border-radius:8px;">
+    </div>
+    <div style="margin-bottom:12px;">
+      <label style="display:block; font-weight:600; margin-bottom:4px;">Description (optional)</label>
+      <textarea id="newSurveyDescription" rows="2"
+                style="width:100%; box-sizing:border-box; padding:10px 12px; border:1px solid var(--color-border,#ddd); border-radius:8px; font-family:inherit;"></textarea>
+    </div>
+    <div style="margin-bottom:12px;">
+      <label style="display:flex; align-items:center; gap:8px;">
+        <input type="checkbox" id="newSurveyEnabled" style="width:18px; height:18px;">
+        Enabled (visible to households immediately)
+      </label>
+    </div>
+
+    <h3>Questions</h3>
+    <div id="questionsContainer"></div>
+    <button type="button" class="btn btn-secondary" onclick="addQuestionRow()" style="margin-top:8px;">+ Add Question</button>
+
+    <div style="margin-top:20px;">
+      <button type="button" class="btn btn-primary" onclick="saveSurvey()">Save Survey</button>
+    </div>
+  </div>
+
+  <h2 style="margin-top:32px;">Existing Surveys</h2>
+  <div id="surveyList" style="margin-bottom:24px;">Loading...</div>
+
+  <h2 style="margin-top:32px;">Results</h2>
+  <div style="margin-bottom:12px;">
+    <select id="statsSurveySelect" onchange="loadStats(this.value)" style="padding:8px 12px; border:1px solid var(--color-border,#ddd); border-radius:8px;">
+      <option value="">Select a survey...</option>
+    </select>
+  </div>
+  <div id="statsContainer"></div>
+</div>
+
+<script src="{{ url_for('static', filename='survey-admin.js') }}"></script>
+{% endblock %}

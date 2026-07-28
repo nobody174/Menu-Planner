@@ -1697,6 +1697,7 @@ def create_app():
         menu_routes,
         recipe_routes,
         recipe_pack_routes,
+        survey_routes,
     )
 
     auth_bp = Blueprint("auth", __name__)
@@ -1726,5 +1727,9 @@ def create_app():
     recipe_pack_bp = Blueprint("recipe_pack", __name__)
     recipe_pack_routes.register(recipe_pack_bp)
     app.register_blueprint(recipe_pack_bp)
+
+    survey_bp = Blueprint("survey", __name__)
+    survey_routes.register(survey_bp)
+    app.register_blueprint(survey_bp)
 
     return app

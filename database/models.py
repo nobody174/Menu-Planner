@@ -11,6 +11,7 @@ from sqlalchemy import (
     Boolean,
     Date,
     Table,
+    UniqueConstraint,
 )
 from sqlalchemy.orm import relationship
 from sqlalchemy.dialects.postgresql import UUID as PG_UUID
@@ -246,6 +247,111 @@ class WeeklyMenu(Base):
             "week_end": self.week_end.isoformat(),
             "dinners": self.dinners or [],
         }
+
+
+class Survey(Base):
+    __tablename__ = "surveys"
+
+    id = Column(String(36), primary_key=True, default=lambda: str(uuid.uuid4()))
+    name = Column(String(255), nullable=False)
+    description = Column(Text, nullable=True)
+    enabled = Column(Boolean, default=False, nullable=False, index=True)
+    created_by_user_id = Column(String(36), ForeignKey("users.id"), nullable=True)
+    created_at = Column(DateTime(timezone=True), default=utcnow)
+    updated_at = Column(DateTime(timezone=True), default=utcnow, onupdate=utcnow)
+
+    # Relationships
+    questions = relationship(
+        "SurveyQuestion",
+        back_populates="survey",
+        cascade="all, delete-orphan",
+        order_by="SurveyQuestion.display_order",
+    )
+    responses = relationship(
+        "SurveyResponse", back_populates="survey", cascade="all, delete-orphan"
+    )
+
+    def __repr__(self):
+        return f"<Survey {self.name}>"
+
+
+class SurveyQuestion(Base):
+    __tablename__ = "survey_questions"
+
+    id = Column(String(36), primary_key=True, default=lambda: str(uuid.uuid4()))
+    survey_id = Column(
+        String(36), ForeignKey("surveys.id"), nullable=False, index=True
+    )
+    question_text = Column(Text, nullable=False)
+    question_type = Column(String(50), nullable=False)  # "radio" | "text"
+    required = Column(Boolean, default=True, nullable=False)
+    display_order = Column(Integer, default=0, nullable=False)
+
+    # Relationships
+    survey = relationship("Survey", back_populates="questions")
+    options = relationship(
+        "SurveyOption",
+        back_populates="question",
+        cascade="all, delete-orphan",
+        order_by="SurveyOption.display_order",
+    )
+    responses = relationship(
+        "SurveyResponse", back_populates="question", cascade="all, delete-orphan"
+    )
+
+    def __repr__(self):
+        return f"<SurveyQuestion {self.question_text[:40]}>"
+
+
+class SurveyOption(Base):
+    __tablename__ = "survey_options"
+
+    id = Column(String(36), primary_key=True, default=lambda: str(uuid.uuid4()))
+    question_id = Column(
+        String(36), ForeignKey("survey_questions.id"), nullable=False, index=True
+    )
+    label = Column(String(255), nullable=False)
+    display_order = Column(Integer, default=0, nullable=False)
+
+    # Relationships
+    question = relationship("SurveyQuestion", back_populates="options")
+
+    def __repr__(self):
+        return f"<SurveyOption {self.label}>"
+
+
+class SurveyResponse(Base):
+    __tablename__ = "survey_responses"
+    __table_args__ = (
+        UniqueConstraint(
+            "survey_id",
+            "household_id",
+            "question_id",
+            name="uq_survey_response_household_question",
+        ),
+    )
+
+    id = Column(String(36), primary_key=True, default=lambda: str(uuid.uuid4()))
+    survey_id = Column(
+        String(36), ForeignKey("surveys.id"), nullable=False, index=True
+    )
+    household_id = Column(
+        String(36), ForeignKey("households.id"), nullable=False, index=True
+    )
+    question_id = Column(
+        String(36), ForeignKey("survey_questions.id"), nullable=False, index=True
+    )
+    answer_value = Column(String(255), nullable=True)  # selected option label/value
+    answer_text = Column(Text, nullable=True)  # free-text answer/comment
+    responded_at = Column(DateTime(timezone=True), default=utcnow)
+
+    # Relationships
+    survey = relationship("Survey", back_populates="responses")
+    question = relationship("SurveyQuestion", back_populates="responses")
+    household = relationship("Household")
+
+    def __repr__(self):
+        return f"<SurveyResponse {self.household_id} -> {self.question_id}>"
 
 
 class ShoppingList(Base):
