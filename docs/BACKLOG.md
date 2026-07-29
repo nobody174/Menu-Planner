@@ -1,6 +1,6 @@
 # Backlog — Active
 
-Last updated: 2026-07-08
+Last updated: 2026-07-28
 
 This file holds only what's still genuinely open. Anything fixed, verified,
 built, or decided has been moved to `CHANGELOG.md` (full history) or
@@ -45,6 +45,24 @@ Flagged 2026-07-05 during a legal/compliance check ahead of the planned public l
 
 **B58. Firefox-only rendering bug: white block at bottom of page — STILL UNRESOLVED**
 - Reported by user 2026-07-06: a white block covers the bottom of the page in Firefox; switching to Edge, the page renders correctly. Tested all 4 key pages (dashboard, shopping list, all-recipes, add-recipe) in a real Firefox engine via Playwright MCP at default desktop viewport, a shortened viewport (`100vh` hypothesis), and with the settings dropdown open (`backdrop-filter` hypothesis) - could not reproduce in any of these. Genuinely still open. Next step: whoever saw it originally needs to note the *exact* page, browser window size, and ideally a screenshot - or it surfaces on its own via the Playwright CI suite (B62, shipped) if it's still present and gets hit by one of the 7 test environments on a future push.
+
+---
+
+## OPEN — product ideas, not yet decided (flagged 2026-07-28)
+
+### P1. Recipe categorization review — some "dinner" recipes may not be dinner-worthy
+Some recipes currently listed under dinner categories are suspected to actually be light meals / sides / lunch items (sandwiches, small plates, dinner components rather than a full dinner) — worth a pass to recategorize or flag them.
+
+**Open question: how to find candidates systematically.** `time_minutes` was considered and rejected — many legitimately light/quick dishes still take real time to prepare, and some heavier dinners can be fast, so cook time doesn't correlate with "is this a full meal." Current best idea floated: **ingredient count** (e.g. recipes with ~8 or fewer ingredients) as a signal worth investigating, on the theory that very short ingredient lists often indicate a simple side/light dish rather than a full dinner — untested hypothesis, needs validation against the actual recipe data before trusting it (e.g. pull all recipes at or under some ingredient-count threshold and eyeball whether that list is actually mostly light meals, or just simple dinners).
+
+### P2. Auto-import recipe packs for new users — reconsidering the onboarding default
+Feedback signal: users don't want to build their own system from an empty/opt-in state — they want the app to arrive "on a plate," fully stocked, and would rather delete/edit what they don't want than actively import packs. Raises the idea of flipping new-user onboarding from opt-in (import packs) to opt-out (everything pre-loaded, learn to remove/edit instead).
+
+**Not decided — real tradeoffs surfaced same session:**
+- Auto-importing *all* packs for every new user risks being a lot of recipes dumped on day one (storage/scale question as the pack library grows over time, and possibly overwhelming instead of the empty state being the intimidating part).
+- Middle-ground idea floated: pre-load only 1-2 packs by default (enough to feel like a real, varied app rather than the current ~10-recipe rotating sample pack) rather than the full library.
+- If that middle ground ships, the existing sample-pack concept may become redundant and could potentially be retired — not decided, just noted as a dependency to reconsider together, not separately.
+- Whichever direction is chosen, onboarding/guide copy needs to change to match (currently guides "how to import a pack"; opt-out default would need "how to remove a pack you don't want" and "how to edit a recipe" instead).
 
 ---
 
