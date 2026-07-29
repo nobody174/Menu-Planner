@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Menu Planner</string>
+    <string name="title_activity_main">Menu Planner</string>
+    <string name="package_name">no.menuplanner.app</string>
+    <string name="custom_url_scheme">no.menuplanner.app</string>
+</resources>

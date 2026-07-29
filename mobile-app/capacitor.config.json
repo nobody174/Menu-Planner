@@ -1,0 +1,8 @@
+{
+  "appId": "no.menuplanner.app",
+  "appName": "Menu Planner",
+  "webDir": "www",
+  "server": {
+    "url": "https://menuplanner.no"
+  }
+}
