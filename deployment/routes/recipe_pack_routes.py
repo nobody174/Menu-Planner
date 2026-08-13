@@ -107,60 +107,26 @@ def register(bp):
             # removing everything imported from one pack) - it must NOT be used
             # as the dish-type category, or imported recipes can only ever be
             # found under their pack name instead of e.g. "Chicken" or "Salads".
+            #
+            # Normalization (difficulty, time_minutes, ingredient units,
+            # source_pack/packIcon tagging) lives in
+            # core/default_recipe_seeding.py, shared with the default-starter-
+            # pack seeding a brand-new household gets - keeps the two paths
+            # from drifting apart the way the pre-B45 admin-backfill-only unit
+            # normalization did.
+            from core.default_recipe_seeding import (
+                _normalize_pack_recipe,
+                _pack_display_metadata,
+            )
+
             pack_metadata = (
                 {}
             )  # source_pack code -> display info, for categories.json bookkeeping
             for pack in all_packs:
                 if pack["packId"] in pack_ids:
-                    pack_name_field = pack.get("packName", {})
-                    if isinstance(pack_name_field, dict):
-                        pack_display_name = (
-                            pack_name_field.get("en")
-                            or pack_name_field.get("no")
-                            or "Imported Pack"
-                        )
-                    else:
-                        pack_display_name = str(pack_name_field)
-
-                    pack_metadata[pack["packId"]] = {
-                        "display_name": pack_display_name,
-                        "icon": pack.get("packImage", "📦"),
-                        "color": pack.get("packColor", "#999999"),
-                    }
-
+                    pack_metadata[pack["packId"]] = _pack_display_metadata(pack)
                     for recipe in pack["recipes"]:
-                        # Normalize only non-bilingual technical fields, keep titles/descriptions as bilingual dicts
-                        r = dict(recipe)
-                        # Track pack origin separately - do NOT touch r['category']
-                        r["source_pack"] = pack["packId"]
-                        # Store pack icon for display
-                        r["packIcon"] = pack.get("packImage", "📦")
-                        # Normalize difficulty if it's a bilingual dict
-                        if isinstance(r.get("difficulty"), dict):
-                            r["difficulty"] = (
-                                r["difficulty"].get("en")
-                                or r["difficulty"].get("no")
-                                or "Easy"
-                            )
-                        # Ensure time_minutes is set (may be cookTimeMinutes in pack)
-                        if "time_minutes" not in r or not r.get("time_minutes"):
-                            r["time_minutes"] = r.get("cookTimeMinutes", 30)
-                        # Normalize ingredient units to Norwegian canonical form
-                        # (tbsp -> ss, bunch -> bunt, etc; see B15/B20) at import
-                        # time, not just via the one-off admin backfill route -
-                        # otherwise packs imported after that backfill keep raw
-                        # English units forever (B45).
-                        from core.ingredient_deduplicator import normalize_no_unit
-
-                        for ing_field in (
-                            "ingredients",
-                            "ingredients_included",
-                            "ingredients_not_included",
-                        ):
-                            for ing in r.get(ing_field, []) or []:
-                                if isinstance(ing, dict) and "unit" in ing:
-                                    ing["unit"] = normalize_no_unit(ing["unit"])
-                        recipes_to_import.append(r)
+                        recipes_to_import.append(_normalize_pack_recipe(recipe, pack))
 
             # Load existing recipes database.
             # Upsert: overwrite any recipe whose ID already exists (so re-importing
@@ -241,10 +207,15 @@ def register(bp):
 
     @bp.route("/api/recipe-packs/remove", methods=["POST"])
     def api_remove_imported_pack():
-        """Remove an imported pack (all recipes with that source_pack). Does NOT
-        touch categories.json - a recipe's dish-type category is its own, not
-        tied to which pack it came from, so removing a pack never needs to
-        remove a category."""
+        """Remove one or more imported packs (all recipes with a matching
+        source_pack). Does NOT touch categories.json - a recipe's dish-type
+        category is its own, not tied to which pack it came from, so removing
+        a pack never needs to remove a category.
+
+        Accepts either {"pack_id": "<id>"} (single pack, kept for backward
+        compatibility with any existing caller) or {"pack_ids": ["<id>", ...]}
+        (bulk removal, added so the manage-packs UI can remove several packs
+        in one request instead of one round-trip + page reload per pack)."""
         if not acting_role_can_edit():
             return (
                 jsonify(
@@ -254,31 +225,44 @@ def register(bp):
             )
         try:
             data = request.get_json()
-            pack_id = data.get("pack_id", "")
+            pack_ids = data.get("pack_ids")
+            if pack_ids is None:
+                single = data.get("pack_id", "")
+                pack_ids = [single] if single else []
+            # De-dupe while preserving order, and drop any blank entries a
+            # sloppy caller might have sent.
+            pack_ids = list(dict.fromkeys(pid for pid in pack_ids if pid))
 
-            if not pack_id:
+            if not pack_ids:
                 return jsonify({"success": False, "message": "No pack specified"}), 400
 
             recipes = load_recipes_db()
             removed_count = 0
 
             if recipes:
+                pack_id_set = set(pack_ids)
                 filtered_recipes = [
-                    r for r in recipes if r.get("source_pack", "") != pack_id
+                    r for r in recipes if r.get("source_pack", "") not in pack_id_set
                 ]
                 removed_count = len(recipes) - len(filtered_recipes)
 
                 save_recipes_db(filtered_recipes)
 
-                log_activity(f"Removed pack '{pack_id}' ({removed_count} recipes)")
-                _remove_imported_pack_metadata_db(current_household_id(), pack_id)
+                household_id = current_household_id()
+                for pack_id in pack_ids:
+                    _remove_imported_pack_metadata_db(household_id, pack_id)
 
-                logger.info(f"Removed {removed_count} recipes from pack '{pack_id}'")
+                log_activity(
+                    f"Removed {len(pack_ids)} pack(s) ({', '.join(pack_ids)}) "
+                    f"({removed_count} recipes)"
+                )
+                logger.info(f"Removed {removed_count} recipes from pack(s) {pack_ids}")
 
             return jsonify(
                 {
                     "success": True,
                     "removed_count": removed_count,
+                    "removed_packs": pack_ids,
                     "message": f"Removed {removed_count} recipes",
                 }
             )

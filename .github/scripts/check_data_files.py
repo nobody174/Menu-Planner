@@ -3,7 +3,7 @@
 import json
 import os
 
-files = ["data/sample_recipes.json", "data/categories.json", "frontend/static/i18n.json"]
+files = ["data/categories.json", "frontend/static/i18n.json"]
 for f in files:
     if os.path.exists(f):
         try:

@@ -2,9 +2,13 @@
 Household and membership management helpers.
 """
 
+import logging
+
 from database.database import SessionLocal
 from database.models import Household, HouseholdMember, User
 import uuid
+
+logger = logging.getLogger(__name__)
 
 
 def create_household(user_id, household_name):
@@ -31,6 +35,25 @@ def create_household(user_id, household_name):
         session.commit()
 
         household_id = str(household.id)
+
+        # Seed a small default starter recipe set (a few full packs plus a
+        # curated fish subset - see core/default_recipe_seeding.py) so a
+        # brand-new household has real dinners to plan with immediately,
+        # instead of starting empty and requiring a manual pack import.
+        # Runs in its own DB transaction, after the household row is
+        # already committed - a seeding failure must never take down
+        # household creation itself, so it's logged and swallowed rather
+        # than propagated; worst case the household is just empty, same as
+        # the old default behavior.
+        try:
+            from core.default_recipe_seeding import seed_default_recipe_packs
+
+            seed_default_recipe_packs(household_id)
+        except Exception as seed_error:
+            logger.error(
+                f"Failed to seed default recipes for household {household_id}: {seed_error}"
+            )
+
         return True, household, household_id
 
     except Exception as e:

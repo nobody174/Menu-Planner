@@ -2,21 +2,6 @@
 """Validate recipe and category data structure."""
 import json
 
-# Check sample recipes
-with open("data/sample_recipes.json", encoding="utf-8") as f:
-    recipes = json.load(f)
-    print(f"[OK] Found {len(recipes)} sample recipes")
-
-    # Accept either 'id' or 'recipe_id', and 'title' or 'title_en'
-    for recipe in recipes:
-        if not ("id" in recipe or "recipe_id" in recipe):
-            print("[FAIL] Recipe missing id/recipe_id")
-            exit(1)
-        if not any(k in recipe for k in ["title", "title_en", "title_no"]):
-            print("[FAIL] Recipe missing title field")
-            exit(1)
-    print("[OK] All sample recipes have required fields")
-
 # Check categories
 with open("data/categories.json", encoding="utf-8") as f:
     categories = json.load(f)

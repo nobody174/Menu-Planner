@@ -95,3 +95,45 @@ class TestImportedPackMetadataPersistsInDb:
         assert not any(
             p["pack_id"] == "pack_chicken" for p in resp.get_json()["packs"]
         )
+
+    def test_removing_multiple_packs_in_one_request(self, client, owner_session):
+        """The manage-packs UI's checkbox bulk-remove sends {"pack_ids": [...]}
+        in a single request instead of one /remove call per pack - confirm
+        the route actually clears recipes/metadata for every pack listed,
+        not just the first one, and leaves an untouched pack alone."""
+        _, household_id = owner_session
+
+        client.post(
+            "/api/recipe-packs/import",
+            json={"packIds": ["pack_chicken", "pack_pork", "pack_salads"]},
+        )
+
+        resp = client.post(
+            "/api/recipe-packs/remove",
+            json={"pack_ids": ["pack_chicken", "pack_pork"]},
+        )
+        assert resp.status_code == 200
+        body = resp.get_json()
+        assert body["success"] is True
+        assert body["removed_count"] > 0
+        assert set(body["removed_packs"]) == {"pack_chicken", "pack_pork"}
+
+        from database.database import SessionLocal
+        from database.models import Household
+
+        db = SessionLocal()
+        try:
+            household = db.query(Household).filter(Household.id == household_id).first()
+            imported = household.imported_packs or {}
+            assert "pack_chicken" not in imported
+            assert "pack_pork" not in imported
+            # pack_salads wasn't in the removal request - must survive untouched
+            assert "pack_salads" in imported
+        finally:
+            db.close()
+
+        resp = client.get("/api/recipe-packs/imported")
+        packs = {p["pack_id"] for p in resp.get_json()["packs"]}
+        assert "pack_chicken" not in packs
+        assert "pack_pork" not in packs
+        assert "pack_salads" in packs

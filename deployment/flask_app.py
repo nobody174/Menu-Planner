@@ -187,18 +187,12 @@ def shopping_list():
         recipe_ids = [d["recipe_id"] for d in menu.get("dinners", [])]
 
         all_recipes_raw = []
-        # Load from all sources: sample recipes, imported/custom recipes
-        # (DB-backed - B61, 2026-07-09: this used to read
-        # households/<id>/recipes_db.json directly via
-        # core.household_paths.recipes_db_file(), a file real households
-        # never actually write to, so imported/custom recipes' ingredients
-        # silently never contributed a Norwegian name here), and recipe packs
-        if (SEED_DIR / "sample_recipes.json").exists():
-            try:
-                with open(SEED_DIR / "sample_recipes.json", "r", encoding="utf-8") as f:
-                    all_recipes_raw.extend(json.load(f))
-            except Exception:
-                pass
+        # Load from all sources: imported/custom recipes (DB-backed - B61,
+        # 2026-07-09: this used to read households/<id>/recipes_db.json
+        # directly via core.household_paths.recipes_db_file(), a file real
+        # households never actually write to, so imported/custom recipes'
+        # ingredients silently never contributed a Norwegian name here), and
+        # recipe packs
         all_recipes_raw.extend(load_recipes_db())
         # Also load from recipe packs (which have bilingual data)
         packs_dir = SEED_DIR / "recipe-packs"
@@ -409,17 +403,11 @@ def add_recipe_page():
 @app.route("/all-recipes")
 def all_recipes_page():
     lang = _get_lang()
-    # Load both household recipes AND shared sample recipes (same as MenuGenerator does)
-    all_recipes = []
-    sample_recipes_path = SEED_DIR / "sample_recipes.json"
-    if sample_recipes_path.exists():
-        try:
-            with open(sample_recipes_path, "r", encoding="utf-8") as f:
-                all_recipes.extend(json.load(f))
-        except Exception:
-            pass
-    all_recipes.extend(load_recipes_db())
-    recipes = [_normalize_recipe(r, lang) for r in all_recipes]
+    # Every household is seeded with a default starter recipe set at
+    # creation (core/default_recipe_seeding.py), so its own recipes_db is
+    # the whole picture now - no more merging in the standing global
+    # data/sample_recipes.json fallback on top.
+    recipes = [_normalize_recipe(r, lang) for r in load_recipes_db()]
     return render_template("all-recipes.html", recipes=recipes)
 
 

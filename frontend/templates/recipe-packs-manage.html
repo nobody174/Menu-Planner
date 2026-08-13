@@ -32,6 +32,13 @@
             <span class="details-arrow" style="font-size:0.85rem;">▸</span>
             {{ t.imported_packs }}
         </summary>
+        <div id="importedPacksToolbar" style="display:none; align-items:center; gap:12px; margin-top:12px;">
+            <label style="display:flex; align-items:center; gap:6px; cursor:pointer; font-weight:normal;">
+                <input type="checkbox" id="selectAllPacksCheckbox" onchange="toggleSelectAllPacks(this.checked)">
+                <span id="selectAllPacksLabel">Select all</span>
+            </label>
+            <button id="removeSelectedPacksBtn" onclick="removeSelectedPacks()" class="btn btn-danger" disabled style="white-space:nowrap;">🗑️ Remove selected (<span id="selectedPacksCount">0</span>)</button>
+        </div>
         <div id="importedPacksContainer" class="packs-container" style="margin-top:12px;">
             <p style="color: #999;">{{ t.loading_packs }}</p>
         </div>
@@ -337,8 +344,12 @@ function _esc(str) {
     return String(str || '').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
 }
 
+var selectedPackIds = {};
+
 async function loadImportedPacks() {
     var container = document.getElementById('importedPacksContainer');
+    var toolbar = document.getElementById('importedPacksToolbar');
+    selectedPackIds = {};
     try {
         var resp = await fetch('/api/recipe-packs/imported');
         if (!resp.ok) throw new Error('HTTP ' + resp.status);
@@ -346,17 +357,20 @@ async function loadImportedPacks() {
         var packs = result.packs || [];
 
         if (packs.length === 0) {
+            toolbar.style.display = 'none';
             container.innerHTML = '<p style="text-align:center;color:#999;padding:20px;">No packs imported yet.</p>';
             return;
         }
 
+        toolbar.style.display = 'flex';
         container.innerHTML = '';
         packs.forEach(function(pack) {
             var card = document.createElement('div');
             card.className = 'imported-pack-card';
             card.innerHTML =
                 '<div style="display:flex;justify-content:space-between;align-items:center;gap:12px;">' +
-                    '<div>' +
+                    '<div style="display:flex;align-items:center;gap:12px;">' +
+                        '<input type="checkbox" class="pack-select-checkbox" data-pack-id="' + _esc(pack.pack_id) + '" onchange="togglePackSelected(\'' + _esc(pack.pack_id) + '\', this.checked)">' +
                         '<span style="font-size:1.2em;margin-right:8px;">' + _esc(pack.icon) + '</span>' +
                         '<strong>' + _esc(pack.category_name) + '</strong>' +
                         '<span style="color:#999;margin-left:12px;">(' + pack.recipe_count + ' ' + STR.recipes_in_pack + ')</span>' +
@@ -365,36 +379,88 @@ async function loadImportedPacks() {
                 '</div>';
             container.appendChild(card);
         });
+        updateSelectedPacksToolbar();
     } catch(err) {
         console.error('Pack load error:', err);
+        toolbar.style.display = 'none';
         container.innerHTML = '<p style="color:red;">' + STR.error_loading + '</p>';
     }
+}
+
+function togglePackSelected(packId, checked) {
+    if (checked) {
+        selectedPackIds[packId] = true;
+    } else {
+        delete selectedPackIds[packId];
+    }
+    var allBoxes = document.querySelectorAll('.pack-select-checkbox');
+    var selectAllBox = document.getElementById('selectAllPacksCheckbox');
+    selectAllBox.checked = allBoxes.length > 0 && Object.keys(selectedPackIds).length === allBoxes.length;
+    updateSelectedPacksToolbar();
+}
+
+function toggleSelectAllPacks(checked) {
+    var allBoxes = document.querySelectorAll('.pack-select-checkbox');
+    allBoxes.forEach(function(box) {
+        box.checked = checked;
+        var packId = box.getAttribute('data-pack-id');
+        if (checked) {
+            selectedPackIds[packId] = true;
+        } else {
+            delete selectedPackIds[packId];
+        }
+    });
+    updateSelectedPacksToolbar();
+}
+
+function updateSelectedPacksToolbar() {
+    var count = Object.keys(selectedPackIds).length;
+    document.getElementById('selectedPacksCount').textContent = count;
+    document.getElementById('removeSelectedPacksBtn').disabled = count === 0;
+}
+
+function removeSelectedPacks() {
+    var packIds = Object.keys(selectedPackIds);
+    if (packIds.length === 0) return;
+
+    var msg = packIds.length === 1
+        ? 'Remove this pack and all its recipes? This cannot be undone.'
+        : 'Remove these ' + packIds.length + ' packs and all their recipes? This cannot be undone.';
+
+    pmConfirm('🗑️', 'Remove Selected Packs?', msg, 'Remove', 'pm-btn-danger')
+        .then(function(confirmed) {
+            if (!confirmed) return;
+            _submitPackRemoval(packIds);
+        });
 }
 
 function removeImportedPack(packId, displayName) {
     pmConfirm('🗑️', 'Remove Pack?', 'Remove ' + displayName + ' and all its recipes? This cannot be undone.', 'Remove', 'pm-btn-danger')
         .then(function(confirmed) {
             if (!confirmed) return;
-
-            fetch('/api/recipe-packs/remove', {
-                method: 'POST',
-                headers: { 'Content-Type': 'application/json' },
-                body: JSON.stringify({ pack_id: packId })
-            })
-            .then(function(r) { return r.json(); })
-            .then(function(data) {
-                if (data.success) {
-                    showExportStatus('✅ Removed ' + data.removed_count + ' recipes', 'success');
-                    setTimeout(function() { location.reload(); }, 1500);
-                } else {
-                    showExportStatus('❌ ' + (data.message || 'Failed to remove pack'), 'error');
-                }
-            })
-            .catch(function(err) {
-                console.error('Remove error:', err);
-                showExportStatus('❌ Error removing pack', 'error');
-            });
+            _submitPackRemoval([packId]);
         });
+}
+
+function _submitPackRemoval(packIds) {
+    fetch('/api/recipe-packs/remove', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ pack_ids: packIds })
+    })
+    .then(function(r) { return r.json(); })
+    .then(function(data) {
+        if (data.success) {
+            showExportStatus('✅ Removed ' + data.removed_count + ' recipes', 'success');
+            setTimeout(function() { location.reload(); }, 1500);
+        } else {
+            showExportStatus('❌ ' + (data.message || 'Failed to remove pack(s)'), 'error');
+        }
+    })
+    .catch(function(err) {
+        console.error('Remove error:', err);
+        showExportStatus('❌ Error removing pack(s)', 'error');
+    });
 }
 
 document.addEventListener('DOMContentLoaded', function() {

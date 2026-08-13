@@ -34,7 +34,6 @@ SEED_DIR = Path(__file__).parent.parent / "data-seed"
 if not SEED_DIR.exists():
     SEED_DIR = DATA_DIR
 
-RECIPES_DB_FILE = SEED_DIR / "sample_recipes.json"
 RECIPES_IMPORTED_FILE = DATA_DIR / "recipes_db.json"
 MENU_OUTPUT_FILE = DATA_DIR / "weekly_menu.json"
 
@@ -164,17 +163,18 @@ class MenuGenerator:
         self.filtered_recipes = []
 
     def load_recipes(self) -> bool:
-        """Load recipes from the shared base sample_recipes.json plus this household's imported recipes, filter by selected categories or favorites."""
+        """Load this household's own recipes (seeded with a default starter
+        set at household creation - see core/default_recipe_seeding.py -
+        plus anything imported/added/edited since), filter by selected
+        categories or favorites.
+
+        Used to also unconditionally merge in data/sample_recipes.json as a
+        standing global fallback on top of every household's own recipes.
+        Retired once every household gets real starter recipes at creation
+        time instead - the fallback was redundant with pack content and
+        never actually went away even for households with real recipes."""
         self.recipes_db = []
         all_recipes = []
-
-        # Load base sample recipes (shared starter content across all households)
-        if RECIPES_DB_FILE.exists():
-            try:
-                with open(RECIPES_DB_FILE, "r", encoding="utf-8") as f:
-                    all_recipes.extend(json.load(f))
-            except Exception as e:
-                logger.error(f"Error loading {RECIPES_DB_FILE}: {e}")
 
         # Load household's imported recipes from database (primary) or file (fallback)
         if self.household_id:
@@ -630,8 +630,12 @@ class MenuGenerator:
         # Pass all loaded recipes directly to deduplicator
         if self.recipes_db:
             self.deduplicator.recipes_db = self.recipes_db
-        elif not self.deduplicator.load_recipes(RECIPES_DB_FILE):
-            logger.warning("Deduplicator could not load recipes")
+        else:
+            logger.warning(
+                "No recipes available for this household - nothing for the "
+                "deduplicator to load (see scripts/backfill_default_recipes.py "
+                "for households that predate default-pack seeding)"
+            )
 
         self.filter_recipes()
 
