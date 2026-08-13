@@ -4,9 +4,11 @@ B59 (audit 2026-07-07): /api/regenerate, /api/swap-recipe, and
 highest-risk mutation routes in the app (row-locked via locked_household(),
 history of real production bugs - B53's silent shortfall, B63's SQLite
 concurrency corruption, the swap-day flag_modified() bug). These tests
-exercise real menu generation/mutation against the shared base
-sample_recipes.json (10 recipes across exactly the 3 categories these routes
-default to), not a fully custom household recipe set.
+exercise real menu generation/mutation against create_household()'s default
+starter recipe set (core/default_recipe_seeding.py - 53 recipes across
+several categories), not a fully custom household recipe set. Previously
+exercised against the old shared sample_recipes.json (10 recipes, 3
+categories) before that was retired in favor of per-household seeding.
 """
 
 import pytest
