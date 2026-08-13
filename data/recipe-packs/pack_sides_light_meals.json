@@ -166,8 +166,8 @@
       "ingredients": [
         {
           "name": {
-            "no": "brød",
-            "en": "bread"
+            "no": "brød, 2 skiver",
+            "en": "bread, 2 slices"
           },
           "amount": 50,
           "unit": {
@@ -207,20 +207,33 @@
             "no": "gram",
             "en": "g"
           }
+        },
+        {
+          "name": {
+            "no": "agurk, tynne skiver",
+            "en": "cucumber, thin slices"
+          },
+          "amount": 4,
+          "unit": {
+            "no": "skiver",
+            "en": "slices"
+          }
         }
       ],
       "instructions": {
         "no": [
-          "1. Påsmør brødet",
+          "1. Skjær brødet i skiver og smør tynt med smør",
           "2. Legg brunost på",
           "3. Dryss syltetøy",
-          "4. Server straks"
+          "4. Legg tynne agurkskiver ved siden av eller oppå osten",
+          "5. Server straks"
         ],
         "en": [
-          "1. Butter bread",
+          "1. Slice bread and spread thinly with butter",
           "2. Place brown cheese on",
           "3. Drizzle jam",
-          "4. Serve immediately"
+          "4. Arrange thin cucumber slices alongside or on top of the cheese",
+          "5. Serve immediately"
         ]
       }
     },
@@ -253,8 +266,8 @@
       "ingredients": [
         {
           "name": {
-            "no": "brød",
-            "en": "bread"
+            "no": "brød, 2 skiver",
+            "en": "bread, 2 slices"
           },
           "amount": 50,
           "unit": {
@@ -305,6 +318,17 @@
             "no": "gram",
             "en": "g"
           }
+        },
+        {
+          "name": {
+            "no": "sitron",
+            "en": "lemon"
+          },
+          "amount": 0.25,
+          "unit": {
+            "no": "stykk",
+            "en": "piece"
+          }
         }
       ],
       "instructions": {
@@ -351,8 +375,8 @@
       "ingredients": [
         {
           "name": {
-            "no": "brød",
-            "en": "bread"
+            "no": "brød, 2 skiver",
+            "en": "bread, 2 slices"
           },
           "amount": 50,
           "unit": {
@@ -402,6 +426,17 @@
           "unit": {
             "no": "gram",
             "en": "g"
+          }
+        },
+        {
+          "name": {
+            "no": "frisk persille",
+            "en": "fresh parsley"
+          },
+          "amount": 1,
+          "unit": {
+            "no": "kvist",
+            "en": "sprig"
           }
         }
       ],
@@ -501,6 +536,17 @@
             "no": "stykk",
             "en": "piece"
           }
+        },
+        {
+          "name": {
+            "no": "agurk, tynne skiver, og dill",
+            "en": "cucumber, thin slices, and dill"
+          },
+          "amount": 4,
+          "unit": {
+            "no": "skiver",
+            "en": "slices"
+          }
         }
       ],
       "instructions": {
@@ -509,14 +555,16 @@
           "2. Påfør fløte",
           "3. Topp med kaviar",
           "4. Dryss sitron",
-          "5. Server straks"
+          "5. Legg tynne agurkskiver ved siden av og pynt med frisk dill",
+          "6. Server straks"
         ],
         "en": [
           "1. Butter bread",
           "2. Spread sour cream",
           "3. Top with caviar",
           "4. Drizzle lemon",
-          "5. Serve immediately"
+          "5. Arrange thin cucumber slices alongside and garnish with fresh dill",
+          "6. Serve immediately"
         ]
       }
     },
@@ -629,7 +677,7 @@
         "en": "Classic cured meat arrangement"
       },
       "difficulty": "easy",
-      "cookTimeMinutes": 0,
+      "cookTimeMinutes": 15,
       "servings": 6,
       "category": "Light Meals",
       "tags": [
@@ -688,10 +736,21 @@
         },
         {
           "name": {
-            "no": "brød",
-            "en": "bread"
+            "no": "brød, ca. 12 skiver",
+            "en": "bread, ~12 slices"
           },
           "amount": 200,
+          "unit": {
+            "no": "gram",
+            "en": "g"
+          }
+        },
+        {
+          "name": {
+            "no": "sylteagurk",
+            "en": "pickled cucumber"
+          },
+          "amount": 150,
           "unit": {
             "no": "gram",
             "en": "g"
@@ -703,15 +762,17 @@
           "1. Skjær spekatten i tynne skiver",
           "2. Ordne på brett",
           "3. Tilsett brunost",
-          "4. Server med brød",
-          "5. Drikkpaus og nytelse"
+          "4. Skjær sylteagurken i skiver og legg på platten",
+          "5. Server med brød",
+          "6. Server og nyt"
         ],
         "en": [
           "1. Slice cured meats thinly",
           "2. Arrange on board",
           "3. Add brown cheese",
-          "4. Serve with bread",
-          "5. Enjoy with drink"
+          "4. Slice the pickled cucumber and add it to the platter",
+          "5. Serve with bread",
+          "6. Serve and enjoy"
         ]
       }
     },
@@ -796,21 +857,21 @@
       ],
       "instructions": {
         "no": [
-          "1. Vask og rist potet (ikke skal de pelings)",
-          "2. Rist poteten fint på samme måte som gulerød",
+          "1. Vask potetene og la skallet være på",
+          "2. Riv poteten fint på samme måte som gulerot",
           "3. Hakk løken veldig fint",
           "4. Bland potet og løk, krydre med salt og pepper",
-          "5. Varm olje og smør i en stekepanne",
-          "6. Trykk potetblandingen ned i pannen og steak på høy varme",
-          "7. Når bunnen er gyllene og sprø, vend hele eller del i biter",
-          "8. Steak ytterligere 5-7 minutter på annen side"
+          "5. Varm olje og smør i en 24-26cm stekepanne",
+          "6. Trykk potetblandingen ned i pannen og stek på høy varme",
+          "7. Når bunnen er gyllen og sprø, vend hele eller del i biter",
+          "8. Stek ytterligere 5-7 minutter på annen side"
         ],
         "en": [
-          "1. Wash and grate potato (leave skin on)",
+          "1. Wash the potatoes and leave the skin on",
           "2. Grate potato finely like you would carrot",
           "3. Chop onion very finely",
           "4. Mix potato and onion, season with salt and pepper",
-          "5. Heat oil and butter in a skillet",
+          "5. Heat oil and butter in a 24-26cm skillet",
           "6. Press potato mixture into pan and fry on high heat",
           "7. When bottom is golden and crispy, flip whole or break into pieces",
           "8. Fry another 5-7 minutes on other side"
@@ -949,7 +1010,7 @@
           "2. Brun pølsene i olje i en stekepanne",
           "3. Hakk løk, steke i samme panne til myk",
           "4. Strø mel over løken, rør godt",
-          "5. Tilsett vann og buljong, koke litt",
+          "5. Tilsett 300ml vann og buljongterningen, la det småkoke i 5 minutter til sausen tykner",
           "6. Knus poteter med smør og melk",
           "7. Serv pølser og potetmos med løkgravy"
         ],
@@ -958,7 +1019,7 @@
           "2. Brown sausages in oil in a skillet",
           "3. Chop onion, cook in same pan until soft",
           "4. Sprinkle flour over onion, stir well",
-          "5. Add water and broth cube, simmer",
+          "5. Add 300ml water and the broth cube, simmer for 5 minutes until the gravy thickens",
           "6. Mash potatoes with butter and milk",
           "7. Serve sausages and mash with onion gravy"
         ]
@@ -1460,8 +1521,8 @@
           "2. Legg den røkte fisken på en av skivene og garnér med karse.",
           "3. Legg eggeskiver på en annen skive og topp med litt remoulade.",
           "4. Legg roastbiff på den tredje skiven og garnér med reddikskiver.",
-          "5. Fortsett å variere pålegg etter smak på resten av brødskivene.",
-          "6. Pynt alle smørrebrødene med urter eller en skive sitron.",
+          "5. På den siste skiven, kombiner de resterende ingrediensene etter smak, eller bruk ekstra roastbiff og reddik.",
+          "6. Pynt alle smørrebrødene med resten av karse eller persille.",
           "7. Server umiddelbart, åpne og uten lokk, på et fat."
         ],
         "en": [
@@ -1469,8 +1530,8 @@
           "2. Place the smoked fish on one slice and garnish with cress.",
           "3. Arrange sliced egg on another slice and top with a little remoulade.",
           "4. Lay roast beef on the third slice and garnish with sliced radishes.",
-          "5. Continue varying the toppings to taste on the remaining slices.",
-          "6. Garnish all the sandwiches with herbs or a lemon slice.",
+          "5. On the last slice, combine leftover toppings to taste, or use extra roast beef and radish.",
+          "6. Garnish all the sandwiches with the remaining cress or parsley.",
           "7. Serve immediately, open-faced, arranged on a platter."
         ]
       }
@@ -1702,6 +1763,17 @@
             "no": "ss",
             "en": "tbsp"
           }
+        },
+        {
+          "name": {
+            "no": "Agurk, gulrot og paprika i strimler",
+            "en": "Cucumber, carrot and bell pepper sticks"
+          },
+          "amount": 250,
+          "unit": {
+            "no": "gram",
+            "en": "g"
+          }
         }
       ],
       "instructions": {
@@ -1710,16 +1782,18 @@
           "2. Legg den myke osten hel eller skåret i kile på fatet.",
           "3. Rull eller legg spekeskinke og salami pent på fatet.",
           "4. Fyll opp tomme felt med druer, crackers og brødskiver.",
-          "5. Sett frem sennep eller syltetøy i små skåler.",
-          "6. Server ved romtemperatur sammen med kaldt drikke til piknik eller hagefest."
+          "5. Skjær agurk, gulrot og paprika i strimler og legg dem friskt ved siden av pålegget.",
+          "6. Sett frem sennep eller syltetøy i små skåler.",
+          "7. Server ved romtemperatur sammen med kaldt drikke til piknik eller hagefest."
         ],
         "en": [
           "1. Slice the hard cheeses into slices or cubes.",
           "2. Place the soft cheese whole or cut into a wedge on the platter.",
           "3. Arrange the cured ham and salami neatly on the platter, rolled or folded.",
           "4. Fill the empty spaces with grapes, crackers and bread slices.",
-          "5. Set out mustard or jam in small bowls.",
-          "6. Serve at room temperature with cold drinks for a picnic or garden party."
+          "5. Cut the cucumber, carrot and bell pepper into sticks and arrange them fresh alongside the cold cuts.",
+          "6. Set out mustard or jam in small bowls.",
+          "7. Serve at room temperature with cold drinks for a picnic or garden party."
         ]
       }
     },
@@ -1846,13 +1920,14 @@
       ],
       "allergens": [
         "sesame",
-        "nuts"
+        "nuts",
+        "gluten"
       ],
       "ingredients": [
         {
           "name": {
-            "no": "Kikerter",
-            "en": "Chickpeas"
+            "no": "Kikerter (hermetiske, avrent)",
+            "en": "Chickpeas (canned, drained)"
           },
           "amount": 400,
           "unit": {
@@ -1873,7 +1948,7 @@
         },
         {
           "name": {
-            "no": "Lime",
+            "no": "Sitronsaft",
             "en": "Lemon juice"
           },
           "amount": 60,
@@ -1903,22 +1978,48 @@
             "no": "ml",
             "en": "ml"
           }
+        },
+        {
+          "name": {
+            "no": "Salt",
+            "en": "Salt"
+          },
+          "amount": 0.5,
+          "unit": {
+            "no": "ts",
+            "en": "teaspoon"
+          }
+        },
+        {
+          "name": {
+            "no": "Pitabrød",
+            "en": "Pita bread"
+          },
+          "amount": 4,
+          "unit": {
+            "no": "stykk",
+            "en": "piece"
+          }
         }
       ],
       "instructions": {
         "no": [
           "1. Bland kikerter",
-          "2. Tilsett tahini",
-          "3. Tilsett lime",
+          "2. Tilsett tahini og finhakket hvitløk",
+          "3. Tilsett sitronsaft",
           "4. Blend til glatt",
-          "5. Dryss med olje"
+          "5. Smak til med salt",
+          "6. Dryss med olje",
+          "7. Varm pitabrødene i ovn eller stekepanne til de er myke og lett gyllne, og server dem i biter ved siden av hummusen"
         ],
         "en": [
           "1. Blend chickpeas",
-          "2. Add tahini",
-          "3. Add lemon",
+          "2. Add tahini and chopped garlic",
+          "3. Add lemon juice",
           "4. Blend until smooth",
-          "5. Drizzle with oil"
+          "5. Season to taste with salt",
+          "6. Drizzle with oil",
+          "7. Warm the pita breads in the oven or a dry skillet until soft and lightly golden, then serve them cut into wedges alongside the hummus"
         ]
       }
     }

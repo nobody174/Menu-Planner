@@ -10,7 +10,7 @@
   },
   "packImage": "🔥",
   "packColor": "#999999",
-  "recipeCount": 22,
+  "recipeCount": 21,
   "estimatedCookTime": "varies",
   "difficulty": "varies",
   "recipes": [
@@ -104,20 +104,35 @@
             "no": "etter smak",
             "en": "to taste"
           }
+        },
+        {
+          "name": {
+            "no": "Pommes frites (frossen)",
+            "en": "French fries (frozen)"
+          },
+          "amount": 500,
+          "unit": {
+            "no": "gram",
+            "en": "g"
+          }
         }
       ],
       "instructions": {
         "no": [
           "1. Grille pølsene på medium varme til de er gyldne på alle sider",
-          "2. Blande curryketchup, paprikapulver og cayennepepperrot",
-          "3. Plassere pølsene på tallerken og strø currysausen over",
-          "4. Servere varmt med frityrkjeks"
+          "2. Stek pommes frites i ovn eller frityr etter anvisning på pakken til de er gyldne og sprø",
+          "3. Smelt smøret i en liten kasserolle på svak varme",
+          "4. Tilsett curryketchup, paprikapulver og cayennepepperrot i smøret og la det småkoke 2-3 minutter",
+          "5. Plassere pølsene på tallerken og strø currysausen over",
+          "6. Servere varmt med pommes frites ved siden av"
         ],
         "en": [
           "1. Grill sausages over medium heat until golden on all sides",
-          "2. Mix curry ketchup, paprika powder and cayenne pepper",
-          "3. Place sausages on plate and drizzle curry sauce over",
-          "4. Serve hot with french fries"
+          "2. Bake or fry the french fries according to package instructions until golden and crisp",
+          "3. Melt the butter in a small saucepan over low heat",
+          "4. Add curry ketchup, paprika powder and cayenne pepper to the butter and simmer 2-3 minutes",
+          "5. Place sausages on plate and drizzle curry sauce over",
+          "6. Serve hot with the french fries on the side"
         ]
       }
     },
@@ -220,6 +235,17 @@
             "no": "stk",
             "en": "pcs"
           }
+        },
+        {
+          "name": {
+            "no": "Pitabrød",
+            "en": "Pita bread"
+          },
+          "amount": 4,
+          "unit": {
+            "no": "stk",
+            "en": "pcs"
+          }
         }
       ],
       "instructions": {
@@ -229,7 +255,8 @@
           "3. Marinér kjøttet i 2-4 timer",
           "4. Tredd kjøtt på pidd",
           "5. Grill på høy varme 3-4 minutter på hver side",
-          "6. Serv med gresk salat og tzatziki"
+          "6. Varm pitabrødene på grillen de siste 1-2 minuttene til de er myke og lett gyldne",
+          "7. Serv med gresk salat, tzatziki og de varme pitabrødene"
         ],
         "en": [
           "1. Soak wooden skewers in water for 30 minutes",
@@ -237,7 +264,8 @@
           "3. Marinate meat for 2-4 hours",
           "4. Thread meat onto skewers",
           "5. Grill on high heat 3-4 minutes on each side",
-          "6. Serve with Greek salad and tzatziki"
+          "6. Warm the pita breads on the grill for the last 1-2 minutes until soft and lightly golden",
+          "7. Serve with Greek salad, tzatziki and the warm pita bread"
         ]
       }
     },
@@ -293,10 +321,10 @@
             "no": "Løk",
             "en": "Onion"
           },
-          "amount": 1,
+          "amount": 2,
           "unit": {
             "no": "stk",
-            "en": "pc"
+            "en": "pcs"
           }
         },
         {
@@ -342,22 +370,37 @@
             "no": "ss",
             "en": "tbsp"
           }
+        },
+        {
+          "name": {
+            "no": "Lepinja (flatbrød)",
+            "en": "Lepinja flatbread"
+          },
+          "amount": 4,
+          "unit": {
+            "no": "stk",
+            "en": "pcs"
+          }
         }
       ],
       "instructions": {
         "no": [
-          "1. Blend svin- og oksekjøtt, løk, hvitløk, paprika, salt og pepper",
+          "1. Finhakk én løk og bland med svin- og oksekjøtt, hvitløk, paprika, salt og pepper",
           "2. Former kjøttblandingen til små pølser",
           "3. Varm olje i stekepanne eller på grill",
           "4. Steak ćevapi 3-4 minutter på hver side",
-          "5. Serv varmt med løk, brød og ajvar"
+          "5. Skjær den andre løken i tynne skiver til servering",
+          "6. Varm flatbrødene raskt på grillen de siste minuttene til de er myke",
+          "7. Serv varmt med rå løkskiver, det varme flatbrødet og ajvar"
         ],
         "en": [
-          "1. Mix pork and beef, onion, garlic, paprika, salt and pepper",
+          "1. Finely chop one onion and mix with pork and beef, garlic, paprika, salt and pepper",
           "2. Shape meat mixture into small sausages",
           "3. Heat oil in skillet or on grill",
           "4. Fry ćevapi 3-4 minutes on each side",
-          "5. Serve hot with onion, bread and ajvar"
+          "5. Thinly slice the second onion for serving",
+          "6. Briefly warm the flatbreads on the grill in the last few minutes until soft",
+          "7. Serve hot with raw sliced onion, the warm flatbread and ajvar"
         ]
       }
     },
@@ -452,24 +495,61 @@
             "no": "etter smak",
             "en": "to taste"
           }
+        },
+        {
+          "name": {
+            "no": "Agurk",
+            "en": "Cucumber"
+          },
+          "amount": 1,
+          "unit": {
+            "no": "stk",
+            "en": "piece"
+          }
+        },
+        {
+          "name": {
+            "no": "Eddik",
+            "en": "Vinegar"
+          },
+          "amount": 2,
+          "unit": {
+            "no": "ss",
+            "en": "tbsp"
+          }
+        },
+        {
+          "name": {
+            "no": "Sukker",
+            "en": "Sugar"
+          },
+          "amount": 1,
+          "unit": {
+            "no": "ts",
+            "en": "tsp"
+          }
         }
       ],
       "instructions": {
         "no": [
           "1. Varme opp grillen til medium-høy varme.",
-          "2. Gnid fisken med olivenolje, salt og pepper.",
-          "3. Legg dill og persille på grillen eller inne i fisken.",
-          "4. Grill fisken 4-5 minutter på hver side.",
-          "5. Server varmt med sitronskiver.",
-          "6. Garner med ferske krydder."
+          "2. Skjær agurken i tynne skiver og bland med eddik, sukker og litt salt; la trekke mens fisken tilberedes.",
+          "3. Gnid fisken med olivenolje, salt og pepper.",
+          "4. Olje grillristen godt, eller bruk en fiskekurv/aluminiumsfolie, for å unngå at fiskefiléene setter seg fast.",
+          "5. Legg fisken på grillen og topp med dill og persille.",
+          "6. Grill fisken 4-5 minutter på hver side.",
+          "7. Server varmt med sitronskiver og den syltede agurksalaten.",
+          "8. Garner med ferske krydder."
         ],
         "en": [
           "1. Preheat grill to medium-high heat.",
-          "2. Rub fish with olive oil, salt and pepper.",
-          "3. Place dill and parsley on grill or inside fish.",
-          "4. Grill fish 4-5 minutes on each side.",
-          "5. Serve hot with lemon slices.",
-          "6. Garnish with fresh herbs."
+          "2. Thinly slice the cucumber and toss with vinegar, sugar and a pinch of salt; let sit while the fish cooks.",
+          "3. Rub fish with olive oil, salt and pepper.",
+          "4. Oil the grill grate well, or use a fish basket/foil, to prevent the fillets from sticking.",
+          "5. Place the fish on the grill and top with dill and parsley.",
+          "6. Grill fish 4-5 minutes on each side.",
+          "7. Serve hot with lemon slices and the quick-pickled cucumber salad.",
+          "8. Garnish with fresh herbs."
         ]
       }
     },
@@ -579,20 +659,20 @@
         "no": [
           "1. Kutt kjøttet i terninger på ca. 4x4 cm.",
           "2. Kutt paprika, løk og tomat i like store stykker.",
-          "3. Steik kjøttet i en panne med olivenolje og hvitløk.",
+          "3. Bland det rå kjøttet med olivenolje og presset hvitløk.",
           "4. Thread kjøtt og grønnsaker alternativt på spidder.",
           "5. Varme opp grillen til medium-høy.",
-          "6. Grill spidderne 8-10 minutter, vend ofte.",
+          "6. Grill spidderne 8-10 minutter, vend ofte, til kjøttet er gjennomstekt.",
           "7. Garner med frisk rosmarin.",
           "8. Server varmt med poteter eller brød."
         ],
         "en": [
           "1. Cut meat into 4x4 cm cubes.",
           "2. Cut bell pepper, onion and tomato into equal pieces.",
-          "3. Brown meat in a pan with olive oil and garlic.",
+          "3. Toss the raw meat with olive oil and crushed garlic.",
           "4. Thread meat and vegetables alternately on skewers.",
           "5. Preheat grill to medium-high.",
-          "6. Grill skewers 8-10 minutes, turning frequently.",
+          "6. Grill skewers 8-10 minutes, turning frequently, until meat is cooked through.",
           "7. Garnish with fresh rosemary.",
           "8. Serve hot with potatoes or bread."
         ]
@@ -686,26 +766,39 @@
             "no": "etter smak",
             "en": "to taste"
           }
+        },
+        {
+          "name": {
+            "no": "Ris",
+            "en": "Rice"
+          },
+          "amount": 300,
+          "unit": {
+            "no": "gram",
+            "en": "g"
+          }
         }
       ],
       "instructions": {
         "no": [
           "1. Blend olivenolje med pressede hvitløk og timen.",
-          "2. Tilsett juice fra en sitron.",
+          "2. Tilsett juice fra en sitron, og krydre med salt og pepper.",
           "3. Marinér kyllingbilene i 30 minutter.",
-          "4. Varme opp grillen til medium-høy.",
-          "5. Grill kyllingbilene 6-8 minutter på hver side.",
-          "6. Sjekk at kjøttet er gjennomstekt.",
-          "7. Serve med sitronskiver og frisk salat."
+          "4. Kok risen etter anvisning på pakken til den er mør.",
+          "5. Varme opp grillen til medium-høy.",
+          "6. Grill kyllingbilene 6-8 minutter på hver side.",
+          "7. Sjekk at kjøttet er gjennomstekt.",
+          "8. Serve med kokt ris, sitronskiver og frisk salat."
         ],
         "en": [
           "1. Mix olive oil with crushed garlic and thyme.",
-          "2. Add juice from one lemon.",
+          "2. Add juice from one lemon, and season with salt and pepper.",
           "3. Marinate chicken thighs for 30 minutes.",
-          "4. Preheat grill to medium-high.",
-          "5. Grill chicken 6-8 minutes on each side.",
-          "6. Check that meat is cooked through.",
-          "7. Serve with lemon slices and fresh salad."
+          "4. Cook the rice according to package instructions until tender.",
+          "5. Preheat grill to medium-high.",
+          "6. Grill chicken 6-8 minutes on each side.",
+          "7. Check that meat is cooked through.",
+          "8. Serve with the steamed rice, lemon slices and fresh salad."
         ]
       }
     },
@@ -789,6 +882,28 @@
             "no": "etter smak",
             "en": "to taste"
           }
+        },
+        {
+          "name": {
+            "no": "Blandet salat",
+            "en": "Mixed salad greens"
+          },
+          "amount": 150,
+          "unit": {
+            "no": "gram",
+            "en": "g"
+          }
+        },
+        {
+          "name": {
+            "no": "Olivenolje (til dressing)",
+            "en": "Olive oil (for dressing)"
+          },
+          "amount": 1,
+          "unit": {
+            "no": "ss",
+            "en": "tbsp"
+          }
         }
       ],
       "instructions": {
@@ -799,7 +914,8 @@
           "4. Grill laksen hud-siden ned i 5-6 minutter.",
           "5. Vend og grill 4-5 minutter til.",
           "6. Laksen skal være myk og rosa innvendig.",
-          "7. Serve med sitronskiver og frisk dill."
+          "7. Vend salaten med litt olivenolje, salt og pepper rett før servering.",
+          "8. Serve med sitronskiver, frisk dill og den grønne salaten."
         ],
         "en": [
           "1. Preheat grill to medium-high.",
@@ -808,7 +924,8 @@
           "4. Grill salmon skin side down for 5-6 minutes.",
           "5. Turn and grill 4-5 more minutes.",
           "6. Salmon should be soft and pink inside.",
-          "7. Serve with lemon slices and fresh dill."
+          "7. Toss the salad greens with a little olive oil, salt and pepper just before serving.",
+          "8. Serve with lemon slices, fresh dill and the green salad."
         ]
       }
     },
@@ -892,24 +1009,39 @@
             "no": "etter smak",
             "en": "to taste"
           }
+        },
+        {
+          "name": {
+            "no": "Ris",
+            "en": "Rice"
+          },
+          "amount": 300,
+          "unit": {
+            "no": "gram",
+            "en": "g"
+          }
         }
       ],
       "instructions": {
         "no": [
           "1. Varme opp grillen til medium.",
-          "2. Gnid fiskne med olivenolje, salt og pepper.",
-          "3. Grill filen 4-5 minutter på hver side.",
-          "4. Fisken skal være hvit og lett å flke.",
-          "5. Serve med sitronskiver og hvitløk.",
-          "6. Garner med friske krydder."
+          "2. Kok risen etter anvisning på pakken til den er mør.",
+          "3. Press hvitløken og bland den med olivenolje.",
+          "4. Gnid fisken med hvitløksoljen, salt og pepper.",
+          "5. Grill filéene 4-5 minutter på hver side.",
+          "6. Fisken skal være hvit og lett å flake.",
+          "7. Serve med kokt ris og sitronskiver.",
+          "8. Garner med friske krydder."
         ],
         "en": [
           "1. Preheat grill to medium.",
-          "2. Rub fish with olive oil, salt and pepper.",
-          "3. Grill fillet 4-5 minutes on each side.",
-          "4. Fish should be white and flake easily.",
-          "5. Serve with lemon slices and garlic.",
-          "6. Garnish with fresh herbs."
+          "2. Cook the rice according to package instructions until tender.",
+          "3. Crush the garlic and mix it with the olive oil.",
+          "4. Rub the fish with the garlic oil, salt and pepper.",
+          "5. Grill fillets 4-5 minutes on each side.",
+          "6. Fish should be white and flake easily.",
+          "7. Serve with the steamed rice and lemon slices.",
+          "8. Garnish with fresh herbs."
         ]
       }
     },
@@ -1011,19 +1143,21 @@
           "1. Rens og sjekk blåskjellene, fjern skadede.",
           "2. Blend olivenolje med pressede hvitløk, salt og pepper.",
           "3. Varme opp grillen til medium-høy.",
-          "4. Grill blåskjellene i ca. 5-8 minutter til de åpner seg.",
-          "5. Fjern alle som ikke åpner seg.",
-          "6. Dryss med persille og sitron-saft.",
-          "7. Serve varmt som en elegant forrett."
+          "4. Pensle blåskjellene med hvitløksoljen.",
+          "5. Grill blåskjellene i ca. 5-8 minutter til de åpner seg.",
+          "6. Fjern alle som ikke åpner seg.",
+          "7. Dryss med persille og sitron-saft.",
+          "8. Serve varmt som en elegant forrett."
         ],
         "en": [
           "1. Clean and check mussels, remove damaged ones.",
           "2. Mix olive oil with crushed garlic, salt and pepper.",
           "3. Preheat grill to medium-high.",
-          "4. Grill mussels for about 5-8 minutes until they open.",
-          "5. Remove any that don't open.",
-          "6. Sprinkle with parsley and lemon juice.",
-          "7. Serve hot as an elegant starter."
+          "4. Brush the mussels with the garlic oil.",
+          "5. Grill mussels for about 5-8 minutes until they open.",
+          "6. Remove any that don't open.",
+          "7. Sprinkle with parsley and lemon juice.",
+          "8. Serve hot as an elegant starter."
         ]
       }
     },
@@ -1107,26 +1241,50 @@
             "no": "etter smak",
             "en": "to taste"
           }
+        },
+        {
+          "name": {
+            "no": "Blandet salat",
+            "en": "Mixed salad greens"
+          },
+          "amount": 150,
+          "unit": {
+            "no": "gram",
+            "en": "g"
+          }
+        },
+        {
+          "name": {
+            "no": "Olivenolje (til dressing)",
+            "en": "Olive oil (for dressing)"
+          },
+          "amount": 1,
+          "unit": {
+            "no": "ss",
+            "en": "tbsp"
+          }
         }
       ],
       "instructions": {
         "no": [
-          "1. Rens ørretene innsiden og utsiden.",
+          "1. Rens ørretene innsiden og utsiden (ca. 10 minutter forberedelse). Hvis fiskene er større eller mindre enn ca. 350 g stykket, juster grilltiden tilsvarende.",
           "2. Fylt med dill og sitron-skiver.",
           "3. Gnid utsiden med olivenolje, salt og pepper.",
-          "4. Varme opp grillen til medium-høy.",
-          "5. Grill ørreten 5-6 minutter på hver side.",
-          "6. Ørreten skal være gjennomstekt.",
-          "7. Serve varmt som en klassisk sommerrett."
+          "4. Varme opp grillen til medium-høy og olje grillristen godt, eller bruk en fiskekurv, for å unngå at fisken setter seg fast (ca. 10 minutter).",
+          "5. Grill ørreten 5-6 minutter på hver side (aktiv grilltid ca. 10-12 minutter).",
+          "6. Ørreten skal være gjennomstekt og kjøttet løsner lett fra bena.",
+          "7. Vend salaten med litt olivenolje, salt og pepper rett før servering.",
+          "8. Serve varmt som en klassisk sommerrett, sammen med den friske salaten."
         ],
         "en": [
-          "1. Clean trout inside and outside.",
+          "1. Clean trout inside and outside (about 10 minutes prep). If the fish are larger or smaller than about 350 g each, adjust the grilling time accordingly.",
           "2. Fill with dill and lemon slices.",
           "3. Rub outside with olive oil, salt and pepper.",
-          "4. Preheat grill to medium-high.",
-          "5. Grill trout 5-6 minutes on each side.",
-          "6. Trout should be cooked through.",
-          "7. Serve hot as a classic summer dish."
+          "4. Preheat grill to medium-high and oil the grill grate well, or use a fish basket, to prevent the fish from sticking (about 10 minutes).",
+          "5. Grill trout 5-6 minutes on each side (active grilling time about 10-12 minutes).",
+          "6. Trout should be cooked through and the flesh should flake easily from the bones.",
+          "7. Toss the salad greens with a little olive oil, salt and pepper just before serving.",
+          "8. Serve hot as a classic summer dish, alongside the fresh salad."
         ]
       }
     },
@@ -1229,28 +1387,41 @@
             "no": "fedd",
             "en": "cloves"
           }
+        },
+        {
+          "name": {
+            "no": "Ris",
+            "en": "Rice"
+          },
+          "amount": 300,
+          "unit": {
+            "no": "gram",
+            "en": "g"
+          }
         }
       ],
       "instructions": {
         "no": [
           "1. Bland ananassaft, eddik, sukker, ketchup, soyasaus og hvitløk.",
           "2. Marinér kyllingbilene i halve blandingen i 30 minutter.",
-          "3. Varme opp grillen til medium-høy.",
-          "4. Grill kyllingbilene 6-8 minutter på hver side.",
-          "5. Sjekk at kjøttet er gjennomstekt.",
-          "6. Varm den gjenværende sausen.",
-          "7. Hell sausen over kyllingen.",
-          "8. Serve varmt med ris eller noodles."
+          "3. Kok risen etter anvisning på pakken til den er mør.",
+          "4. Varme opp grillen til medium-høy.",
+          "5. Grill kyllingbilene 6-8 minutter på hver side.",
+          "6. Sjekk at kjøttet er gjennomstekt.",
+          "7. Varm den gjenværende sausen.",
+          "8. Hell sausen over kyllingen.",
+          "9. Serve varmt med den kokte risen."
         ],
         "en": [
           "1. Mix pineapple juice, vinegar, sugar, ketchup, soy sauce and garlic.",
           "2. Marinate chicken in half mixture for 30 minutes.",
-          "3. Preheat grill to medium-high.",
-          "4. Grill chicken 6-8 minutes on each side.",
-          "5. Check that meat is cooked through.",
-          "6. Warm remaining sauce.",
-          "7. Pour sauce over chicken.",
-          "8. Serve hot with rice or noodles."
+          "3. Cook the rice according to package instructions until tender.",
+          "4. Preheat grill to medium-high.",
+          "5. Grill chicken 6-8 minutes on each side.",
+          "6. Check that meat is cooked through.",
+          "7. Warm remaining sauce.",
+          "8. Pour sauce over chicken.",
+          "9. Serve hot with the steamed rice."
         ]
       }
     },
@@ -1365,6 +1536,17 @@
             "no": "etter smak",
             "en": "to taste"
           }
+        },
+        {
+          "name": {
+            "no": "Pitabrød",
+            "en": "Pita bread"
+          },
+          "amount": 4,
+          "unit": {
+            "no": "stk",
+            "en": "pcs"
+          }
         }
       ],
       "instructions": {
@@ -1374,7 +1556,8 @@
           "3. Vend kyllingterningene i marinaden og la marinere i minst 30 minutter, gjerne lenger i kjøleskap.",
           "4. Skjær paprika og rødløk i biter på størrelse med kyllingen.",
           "5. Tre kylling, paprika og løk på grillspyd.",
-          "6. Grill spydene på middels høy varme i 10-12 minutter, vend regelmessig, til kyllingen er gjennomstekt."
+          "6. Grill spydene på middels høy varme i 10-12 minutter, vend regelmessig, til kyllingen er gjennomstekt.",
+          "7. Varm pitabrødene på grillen de siste 1-2 minuttene og server ved siden av spydene."
         ],
         "en": [
           "1. Cut the chicken breast into roughly 3 cm cubes.",
@@ -1382,7 +1565,8 @@
           "3. Toss the chicken in the marinade and let it sit for at least 30 minutes, longer in the fridge if possible.",
           "4. Cut the bell pepper and red onion into pieces similar in size to the chicken.",
           "5. Thread chicken, pepper and onion onto skewers.",
-          "6. Grill the skewers over medium-high heat for 10-12 minutes, turning regularly, until the chicken is cooked through."
+          "6. Grill the skewers over medium-high heat for 10-12 minutes, turning regularly, until the chicken is cooked through.",
+          "7. Warm the pita breads on the grill for the last 1-2 minutes and serve alongside the skewers."
         ]
       }
     },
@@ -1488,24 +1672,37 @@
             "no": "etter smak",
             "en": "to taste"
           }
+        },
+        {
+          "name": {
+            "no": "Ris",
+            "en": "Rice"
+          },
+          "amount": 300,
+          "unit": {
+            "no": "gram",
+            "en": "g"
+          }
         }
       ],
       "instructions": {
         "no": [
           "1. Bland olivenolje, hvitløk, sitronsaft, chiliflak, salt og pepper i en bolle.",
           "2. Vend rekene i marinaden og la stå i 15-20 minutter.",
-          "3. Tre rekene på grillspyd.",
-          "4. Grill spydene på høy varme i 2-3 minutter per side til rekene er rosa og faste.",
-          "5. Legg sitronskiver på grillen de siste minuttene for ekstra smak.",
-          "6. Strø over fersk persille og server spydene varme med grillet sitron."
+          "3. Kok risen etter anvisning på pakken til den er mør.",
+          "4. Tre rekene på grillspyd.",
+          "5. Grill spydene på høy varme i 2-3 minutter per side til rekene er rosa og faste.",
+          "6. Legg sitronskiver på grillen de siste minuttene for ekstra smak.",
+          "7. Strø over fersk persille og server spydene varme med kokt ris og grillet sitron."
         ],
         "en": [
           "1. Mix olive oil, garlic, lemon juice, chili flakes, salt and pepper in a bowl.",
           "2. Toss the shrimp in the marinade and let sit for 15-20 minutes.",
-          "3. Thread the shrimp onto skewers.",
-          "4. Grill over high heat for 2-3 minutes per side until the shrimp are pink and firm.",
-          "5. Add lemon slices to the grill for the last few minutes for extra flavor.",
-          "6. Sprinkle with fresh parsley and serve the skewers hot with the grilled lemon."
+          "3. Cook the rice according to package instructions until tender.",
+          "4. Thread the shrimp onto skewers.",
+          "5. Grill over high heat for 2-3 minutes per side until the shrimp are pink and firm.",
+          "6. Add lemon slices to the grill for the last few minutes for extra flavor.",
+          "7. Sprinkle with fresh parsley and serve the skewers hot with the steamed rice and grilled lemon."
         ]
       }
     },
@@ -1620,6 +1817,17 @@
             "no": "etter smak",
             "en": "to taste"
           }
+        },
+        {
+          "name": {
+            "no": "Couscous",
+            "en": "Couscous"
+          },
+          "amount": 250,
+          "unit": {
+            "no": "gram",
+            "en": "g"
+          }
         }
       ],
       "instructions": {
@@ -1627,17 +1835,19 @@
           "1. Skjær squash, aubergine og paprika i tykke skiver eller strimler.",
           "2. Skjær rødløken i tykke ringer.",
           "3. Pensle alle grønnsakene med olivenolje og krydre med salt og pepper.",
-          "4. Grill grønnsakene i porsjoner på middels høy varme til de er møre og har fine grillmerker, ca. 3-5 minutter per side.",
-          "5. Grill cherrytomatene kort til skinnet begynner å sprekke.",
-          "6. Legg alt på et fat, dryss over hakket basilikum og litt ekstra olivenolje før servering."
+          "4. Kok couscous etter anvisning på pakken og fluff opp med en gaffel.",
+          "5. Grill grønnsakene i porsjoner på middels høy varme til de er møre og har fine grillmerker, ca. 3-5 minutter per side.",
+          "6. Grill cherrytomatene kort til skinnet begynner å sprekke.",
+          "7. Legg couscousen på et fat, topp med de grillede grønnsakene, dryss over hakket basilikum og litt ekstra olivenolje før servering."
         ],
         "en": [
           "1. Slice the zucchini, eggplant and bell peppers into thick slices or strips.",
           "2. Cut the red onion into thick rings.",
           "3. Brush all the vegetables with olive oil and season with salt and pepper.",
-          "4. Grill the vegetables in batches over medium-high heat until tender with nice char marks, about 3-5 minutes per side.",
-          "5. Briefly grill the cherry tomatoes until the skins start to split.",
-          "6. Arrange everything on a platter, sprinkle with chopped basil and a little extra olive oil before serving."
+          "4. Cook the couscous according to package instructions and fluff with a fork.",
+          "5. Grill the vegetables in batches over medium-high heat until tender with nice char marks, about 3-5 minutes per side.",
+          "6. Briefly grill the cherry tomatoes until the skins start to split.",
+          "7. Spread the couscous on a platter, top with the grilled vegetables, sprinkle with chopped basil and a little extra olive oil before serving."
         ]
       }
     },
@@ -1795,8 +2005,8 @@
       "ingredients": [
         {
           "name": {
-            "no": "Kyllingbryst",
-            "en": "Chicken breasts"
+            "no": "Kyllingbryst, skåret i strimler",
+            "en": "Chicken breasts, cut into strips"
           },
           "amount": 600,
           "unit": {
@@ -1847,20 +2057,59 @@
             "no": "stk",
             "en": "pc"
           }
+        },
+        {
+          "name": {
+            "no": "Salt og pepper",
+            "en": "Salt and pepper"
+          },
+          "amount": 1,
+          "unit": {
+            "no": "etter smak",
+            "en": "to taste"
+          }
+        },
+        {
+          "name": {
+            "no": "Olje",
+            "en": "Oil"
+          },
+          "amount": 2,
+          "unit": {
+            "no": "ss",
+            "en": "tbsp"
+          }
+        },
+        {
+          "name": {
+            "no": "Ris",
+            "en": "Rice"
+          },
+          "amount": 300,
+          "unit": {
+            "no": "gram",
+            "en": "g"
+          }
         }
       ],
       "instructions": {
         "no": [
           "1. Hakk sitronssgras og hvitløk",
-          "2. Bland med fisjesaus og lime",
-          "3. Marinér kylingen i 30 minutter",
-          "4. Grill i 12-15 minutter"
+          "2. Bland med fisjesaus, lime, olje, salt og pepper",
+          "3. Marinér kyllingstrimlene i 30 minutter",
+          "4. Kok risen etter anvisning på pakken til den er mør",
+          "5. Grill kyllingstrimlene 12-15 minutter, snu jevnlig, til de er gyldne på alle sider",
+          "6. Sjekk at kjøttet har en kjernetemperatur på minst 74°C før servering",
+          "7. Server kyllingen varm sammen med den kokte risen"
         ],
         "en": [
           "1. Chop lemongrass and garlic",
-          "2. Mix with fish sauce and lime",
-          "3. Marinate chicken for 30 minutes",
-          "4. Grill for 12-15 minutes"
+          "2. Mix with fish sauce, lime, oil, salt and pepper",
+          "3. Marinate chicken strips for 30 minutes",
+          "4. Cook the rice according to package instructions until tender",
+          "5. Grill chicken strips for 12-15 minutes, turning regularly, until golden on all sides",
+          "6. Check that the meat has reached an internal temperature of at least 74°C before serving",
+          "7. Serve the chicken hot alongside the steamed rice"
         ]
       }
     },
@@ -1902,7 +2151,7 @@
         {
           "name": {
             "no": "Jordnøttsaus",
-            "en": "Peanut butter"
+            "en": "Peanut sauce"
           },
           "amount": 150,
           "unit": {
@@ -1942,20 +2191,81 @@
             "no": "stk",
             "en": "pc"
           }
+        },
+        {
+          "name": {
+            "no": "Salt og pepper",
+            "en": "Salt and pepper"
+          },
+          "amount": 1,
+          "unit": {
+            "no": "etter smak",
+            "en": "to taste"
+          }
+        },
+        {
+          "name": {
+            "no": "Trespidder (bløtlegg i vann 30 min før bruk hvis du bruker tre)",
+            "en": "Wooden skewers (soak in water 30 min before use if wooden)"
+          },
+          "amount": 12,
+          "unit": {
+            "no": "stk",
+            "en": "pcs"
+          }
+        },
+        {
+          "name": {
+            "no": "Agurk",
+            "en": "Cucumber"
+          },
+          "amount": 1,
+          "unit": {
+            "no": "stk",
+            "en": "piece"
+          }
+        },
+        {
+          "name": {
+            "no": "Rødløk (tynne skiver)",
+            "en": "Red onion (thinly sliced)"
+          },
+          "amount": 0.5,
+          "unit": {
+            "no": "stk",
+            "en": "piece"
+          }
+        },
+        {
+          "name": {
+            "no": "Riseddik",
+            "en": "Rice vinegar"
+          },
+          "amount": 2,
+          "unit": {
+            "no": "ss",
+            "en": "tbsp"
+          }
         }
       ],
       "instructions": {
         "no": [
-          "1. Setter kjøtt på stikker",
-          "2. Grill i 10-12 minutter",
-          "3. Bland jordnøttsaus med kokosmelk og chili",
-          "4. Server med sausen"
+          "1. Skjær svinekjøttet i strimler og bland med salt, pepper og litt av limejuicen",
+          "2. La kjøttet marinere i kjøleskap i minst 30 minutter",
+          "3. Skjær agurken i tynne skiver og bland med rødløk og riseddik; sett kjølig til servering",
+          "4. Sett kjøttet på de bløtlagte trespiddene",
+          "5. Grill i 10-12 minutter, snu jevnlig, til kjøttet har en kjernetemperatur på minst 71°C",
+          "6. Bland jordnøttsaus med kokosmelk, chili og resten av limejuicen",
+          "7. Server med sausen, agurksalaten og limebåter ved siden av"
         ],
         "en": [
-          "1. Thread meat on skewers",
-          "2. Grill for 10-12 minutes",
-          "3. Mix peanut butter with coconut milk and chili",
-          "4. Serve with sauce"
+          "1. Cut the pork into strips and toss with salt, pepper and some of the lime juice",
+          "2. Let the meat marinate in the fridge for at least 30 minutes",
+          "3. Thinly slice the cucumber and toss with the red onion and rice vinegar; chill until serving",
+          "4. Thread the meat onto the soaked wooden skewers",
+          "5. Grill for 10-12 minutes, turning regularly, until the meat reaches an internal temperature of at least 71°C",
+          "6. Mix peanut sauce with coconut milk, chili and the remaining lime juice",
+          "7. Serve with the sauce, cucumber salad and lime wedges on the side"
         ]
       }
     },
@@ -1996,8 +2306,8 @@
         },
         {
           "name": {
-            "no": "Grilllagd kykling",
-            "en": "Grilled chicken"
+            "no": "Kyllinglår, uten bein",
+            "en": "Boneless chicken thighs"
           },
           "amount": 300,
           "unit": {
@@ -2037,20 +2347,48 @@
             "no": "ml",
             "en": "ml"
           }
+        },
+        {
+          "name": {
+            "no": "Hvitløk",
+            "en": "Garlic"
+          },
+          "amount": 2,
+          "unit": {
+            "no": "fedd",
+            "en": "cloves"
+          }
+        },
+        {
+          "name": {
+            "no": "Sukker",
+            "en": "Sugar"
+          },
+          "amount": 1,
+          "unit": {
+            "no": "ss",
+            "en": "tbsp"
+          }
         }
       ],
       "instructions": {
         "no": [
-          "1. Kok brutt ris",
-          "2. Server med grilllagd kykling",
-          "3. Tilsett marinert agurk og tomat",
-          "4. Drys med fisk-saus"
+          "1. Lag marinade av halvparten av fisk-sausen, presset hvitløk og sukker, og marinér kyllinglårene i minst 30 minutter",
+          "2. Grill kyllinglårene over medium-høy varme 6-8 minutter på hver side, til kjernetemperaturen er minst 74°C",
+          "3. Kok brutt ris i vann (forhold ca. 1:1,5 ris til vann) i 15-18 minutter til risen er mør og væsken er absorbert",
+          "4. Skjær agurken i tynne skiver og la den syltes i litt eddik, sukker og salt i minst 15 minutter mens du forbereder resten",
+          "5. Skjær tomaten i skiver eller båter",
+          "6. Server risen med den grillede kyllingen, syltet agurk og tomat",
+          "7. Drys med resten av fisk-sausen"
         ],
         "en": [
-          "1. Cook broken rice",
-          "2. Serve with grilled chicken",
-          "3. Add pickled cucumber and tomato",
-          "4. Drizzle with fish sauce"
+          "1. Make a marinade from half the fish sauce, crushed garlic and sugar, and marinate the chicken thighs for at least 30 minutes",
+          "2. Grill the chicken thighs over medium-high heat for 6-8 minutes per side, until the internal temperature reaches at least 74°C",
+          "3. Cook the broken rice in water (about 1:1.5 rice to water ratio) for 15-18 minutes until tender and the liquid is absorbed",
+          "4. Thinly slice the cucumber and let it pickle in a little vinegar, sugar and salt for at least 15 minutes while you prepare the rest",
+          "5. Slice or wedge the tomato",
+          "6. Serve the rice with the grilled chicken, pickled cucumber and tomato",
+          "7. Drizzle with the remaining fish sauce"
         ]
       }
     },
@@ -2133,20 +2471,59 @@
             "no": "gram",
             "en": "g"
           }
+        },
+        {
+          "name": {
+            "no": "Poteter (faste)",
+            "en": "Potatoes (waxy)"
+          },
+          "amount": 600,
+          "unit": {
+            "no": "gram",
+            "en": "g"
+          }
+        },
+        {
+          "name": {
+            "no": "Tomat",
+            "en": "Tomato"
+          },
+          "amount": 3,
+          "unit": {
+            "no": "middels",
+            "en": "medium"
+          }
+        },
+        {
+          "name": {
+            "no": "Rødløk (tynne skiver)",
+            "en": "Red onion (thinly sliced)"
+          },
+          "amount": 0.5,
+          "unit": {
+            "no": "stk",
+            "en": "piece"
+          }
         }
       ],
       "instructions": {
         "no": [
-          "1. Rengjør sardiner",
-          "2. Dryss med olje, salt",
-          "3. Grill i 5-7 minutter hver side",
-          "4. Server med sitron og persille"
+          "1. Kok potetene i saltet vann i 15-20 minutter til de er møre, skjær i skiver",
+          "2. Skjær tomatene i skiver eller båter og bland med rødløk, litt olje og salt til en enkel tomatsalat",
+          "3. Rens sardinene ved å ta ut innvollene og skjære av finnene; skjellene beholdes på, da de er små og myke og bidrar til å holde fisken hel under grilling",
+          "4. Dryss med olje og salt",
+          "5. Varm opp grillen til medium-høy varme (ca. 200°C) og olje grillristen godt for å unngå at fisken setter seg fast",
+          "6. Grill i 5-7 minutter per side, til skinnet er sprøtt og kjøttet er ugjennomsiktig og løsner lett fra beina",
+          "7. Server med sitron, persille, de kokte potetene og tomatsalaten"
         ],
         "en": [
-          "1. Clean sardines",
-          "2. Drizzle with oil, salt",
-          "3. Grill for 5-7 minutes per side",
-          "4. Serve with lemon and parsley"
+          "1. Boil the potatoes in salted water for 15-20 minutes until tender, then slice",
+          "2. Slice the tomatoes or cut into wedges and toss with the red onion, a little oil and salt for a simple tomato salad",
+          "3. Clean the sardines by removing the innards and trimming the fins; leave the scales on, as they are small and soft and help hold the fish together on the grill",
+          "4. Drizzle with oil and salt",
+          "5. Preheat the grill to medium-high heat (about 200°C) and oil the grill grate well to prevent sticking",
+          "6. Grill for 5-7 minutes per side, until the skin is crisp and the flesh is opaque and flakes easily from the bones",
+          "7. Serve with lemon, parsley, the boiled potatoes and the tomato salad"
         ]
       }
     },
@@ -2228,100 +2605,13 @@
             "no": "stk",
             "en": "pc"
           }
-        }
-      ],
-      "instructions": {
-        "no": [
-          "1. Kok blekkspruten til mørt",
-          "2. Skjær i biter",
-          "3. Grill med olje",
-          "4. Dryss med paprika",
-          "5. Server med sitron"
-        ],
-        "en": [
-          "1. Cook octopus until tender",
-          "2. Cut into pieces",
-          "3. Grill with oil",
-          "4. Sprinkle with paprika",
-          "5. Serve with lemon"
-        ]
-      }
-    },
-    {
-      "id": "sum_104",
-      "title": {
-        "no": "Midtøst Grilllagd Halloumi",
-        "en": "Middle Eastern Grilled Halloumi"
-      },
-      "subtitle": {
-        "no": "Grill-stekt ferskt ost",
-        "en": "Grilled fresh cheese"
-      },
-      "difficulty": "easy",
-      "cookTimeMinutes": 15,
-      "servings": 4,
-      "category": "Grill",
-      "tags": [
-        "middle eastern",
-        "grilled",
-        "cheese",
-        "quick",
-        "cuisine:middle_eastern"
-      ],
-      "allergens": [
-        "milk"
-      ],
-      "ingredients": [
-        {
-          "name": {
-            "no": "Halloumi",
-            "en": "Halloumi cheese"
-          },
-          "amount": 400,
-          "unit": {
-            "no": "gram",
-            "en": "g"
-          }
         },
         {
           "name": {
-            "no": "Sitron",
-            "en": "Lemon"
+            "no": "Poteter (faste)",
+            "en": "Potatoes (waxy)"
           },
-          "amount": 2,
-          "unit": {
-            "no": "stk",
-            "en": "pcs"
-          }
-        },
-        {
-          "name": {
-            "no": "Olje",
-            "en": "Olive oil"
-          },
-          "amount": 30,
-          "unit": {
-            "no": "ml",
-            "en": "ml"
-          }
-        },
-        {
-          "name": {
-            "no": "Oregano",
-            "en": "Oregano"
-          },
-          "amount": 5,
-          "unit": {
-            "no": "gram",
-            "en": "g"
-          }
-        },
-        {
-          "name": {
-            "no": "Salt",
-            "en": "Salt"
-          },
-          "amount": 2,
+          "amount": 600,
           "unit": {
             "no": "gram",
             "en": "g"
@@ -2330,16 +2620,20 @@
       ],
       "instructions": {
         "no": [
-          "1. Skjær halloumi",
-          "2. Brush med olje",
-          "3. Grill i 3-4 minutter hver side",
-          "4. Server med sitron og oregano"
+          "1. Kok blekkspruten i en stor kjele med rikelig saltet vann i 45-60 minutter til den er mør (test med en gaffel)",
+          "2. Kok potetene i saltet vann i 15-20 minutter til de er møre, og skjær i tykke skiver",
+          "3. Skjær blekkspruten i biter",
+          "4. Grill med olje",
+          "5. Dryss med paprika",
+          "6. Legg de kokte potetskivene på et fat, legg blekkspruten oppå og server med sitron"
         ],
         "en": [
-          "1. Cut halloumi",
-          "2. Brush with oil",
-          "3. Grill for 3-4 minutes per side",
-          "4. Serve with lemon and oregano"
+          "1. Boil the octopus in a large pot of well-salted water for 45-60 minutes until tender (test with a fork)",
+          "2. Boil the potatoes in salted water for 15-20 minutes until tender, then cut into thick slices",
+          "3. Cut the octopus into pieces",
+          "4. Grill with oil",
+          "5. Sprinkle with paprika",
+          "6. Arrange the boiled potato slices on a platter, top with the octopus and serve with lemon"
         ]
       }
     },
@@ -2369,8 +2663,8 @@
       "ingredients": [
         {
           "name": {
-            "no": "Kykling",
-            "en": "Chicken pieces"
+            "no": "Kylling (lår med bein)",
+            "en": "Chicken (bone-in thighs)"
           },
           "amount": 800,
           "unit": {
@@ -2421,20 +2715,46 @@
             "no": "ml",
             "en": "ml"
           }
+        },
+        {
+          "name": {
+            "no": "Salt og pepper",
+            "en": "Salt and pepper"
+          },
+          "amount": 1,
+          "unit": {
+            "no": "etter smak",
+            "en": "to taste"
+          }
+        },
+        {
+          "name": {
+            "no": "Ris",
+            "en": "Rice"
+          },
+          "amount": 300,
+          "unit": {
+            "no": "gram",
+            "en": "g"
+          }
         }
       ],
       "instructions": {
         "no": [
           "1. Blend peri peri chili med hvitløk",
-          "2. Blend med lime og olje",
-          "3. Marinér kylingen",
-          "4. Grill i 20-25 minutter"
+          "2. Blend med lime, olje, salt og pepper",
+          "3. Marinér kyllinglårene i minst 2 timer, gjerne over natten, i kjøleskap",
+          "4. Kok risen etter anvisning på pakken til den er mør",
+          "5. Grill kyllinglårene i 20-25 minutter over medium varme, snu jevnlig, til kjernetemperaturen er minst 74°C",
+          "6. Server kyllingen varm sammen med den kokte risen"
         ],
         "en": [
           "1. Blend peri peri peppers with garlic",
-          "2. Mix with lime and oil",
-          "3. Marinate chicken",
-          "4. Grill for 20-25 minutes"
+          "2. Mix with lime, oil, salt and pepper",
+          "3. Marinate the chicken thighs for at least 2 hours, preferably overnight, in the fridge",
+          "4. Cook the rice according to package instructions until tender",
+          "5. Grill the chicken thighs for 20-25 minutes over medium heat, turning regularly, until the internal temperature reaches at least 74°C",
+          "6. Serve the chicken hot alongside the steamed rice"
         ]
       }
     }

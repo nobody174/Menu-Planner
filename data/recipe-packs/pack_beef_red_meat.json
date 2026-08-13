@@ -86,7 +86,7 @@
         "no": [
           "1. Bløtlegg pinnekjøttet i kaldt vann i 1-2 timer.",
           "2. Kok pinnekjøttet i ferskt vann i ca. 1,5 time.",
-          "3. Fjern ribbenene fra vannet de siste 30 minuttene.",
+          "3. De siste 30 minuttene: løft ribbenene opp av vannet og la dem dampe over vannet (ikke koke) til kjøttet er mørt og løsner lett fra beinet.",
           "4. Kok poteter og rutabaga separat.",
           "5. Server varmt med poteter, rutabaga og brunsaus.",
           "6. Server med akavit som tradisjon sier."
@@ -94,7 +94,7 @@
         "en": [
           "1. Soak pinnekjøtt in cold water for 1-2 hours.",
           "2. Boil pinnekjøtt in fresh water for about 1.5 hours.",
-          "3. Remove ribs from water during last 30 minutes.",
+          "3. For the last 30 minutes: lift the ribs above the water and steam them there (not boiling) until the meat is tender and pulls easily from the bone.",
           "4. Boil potatoes and rutabaga separately.",
           "5. Serve hot with potatoes, rutabaga and brown sauce.",
           "6. Serve with aquavit as tradition dictates."
@@ -191,6 +191,39 @@
             "no": "ss",
             "en": "tablespoons"
           }
+        },
+        {
+          "name": {
+            "no": "Poteter",
+            "en": "Potatoes"
+          },
+          "amount": 800,
+          "unit": {
+            "no": "gram",
+            "en": "g"
+          }
+        },
+        {
+          "name": {
+            "no": "Agurk",
+            "en": "Cucumber"
+          },
+          "amount": 1,
+          "unit": {
+            "no": "stk",
+            "en": "piece"
+          }
+        },
+        {
+          "name": {
+            "no": "Eddik og sukker (til agurksalat)",
+            "en": "Vinegar and sugar (for cucumber salad)"
+          },
+          "amount": 1,
+          "unit": {
+            "no": "porsjon",
+            "en": "batch"
+          }
         }
       ],
       "instructions": {
@@ -201,7 +234,9 @@
           "4. Ta steken ut og la den hvile innpakket i folie i 15 minutter.",
           "5. Bruk stekesjyen til å lage saus: spe med kjøttbuljong og fløte, og kok opp under omrøring.",
           "6. Smak sausen til med salt, pepper og tyttebærsyltetøy.",
-          "7. Skjær steken i skiver og server med sausen."
+          "7. Skjær steken i skiver og server med sausen.",
+          "8. Skrell og kok potetene i saltet vann til de er møre, ca. 15-20 minutter.",
+          "9. Skjær agurken i tynne skiver og bland med eddik og sukker til en rask agurksalat, server som tilbehør."
         ],
         "en": [
           "1. Let the roast come to room temperature and season generously with salt and pepper.",
@@ -210,7 +245,9 @@
           "4. Remove the roast and let it rest wrapped in foil for 15 minutes.",
           "5. Use the pan drippings to make a sauce: add stock and cream, and bring to a boil while stirring.",
           "6. Season the sauce with salt, pepper, and lingonberry jam.",
-          "7. Slice the roast and serve with the sauce."
+          "7. Slice the roast and serve with the sauce.",
+          "8. Peel and boil the potatoes in salted water until tender, about 15-20 minutes.",
+          "9. Thinly slice the cucumber and toss with vinegar and sugar for a quick cucumber salad, serve alongside."
         ]
       }
     },
@@ -417,26 +454,39 @@
             "no": "gram",
             "en": "g"
           }
+        },
+        {
+          "name": {
+            "no": "Gulrøtter",
+            "en": "Carrots"
+          },
+          "amount": 4,
+          "unit": {
+            "no": "stk",
+            "en": "pieces"
+          }
         }
       ],
       "instructions": {
         "no": [
           "1. Riv potetene fint og press ut litt av væsken.",
           "2. Bland inn mel og salt til en fast, klebrig deig.",
-          "3. Form deigen til runde klubb med en klump saltet svinekjøtt i midten av hver.",
+          "3. Form deigen til runde klubb med en klump saltet svinekjøtt i midten av hver, ca. 8 klubb på størrelse med en appelsin.",
           "4. Kok opp godt saltet vann i en stor gryte.",
           "5. Legg klubbene forsiktig i det kokende vannet og la dem koke i 45-60 minutter til de er gjennomkokte.",
           "6. Ta klubbene opp med en hullsleiv og la dem dryppe av.",
-          "7. Server varme med smeltet smør."
+          "7. Server varme med smeltet smør.",
+          "8. Skrell gulrøttene, kutt i staver og kok møre i lettsaltet vann i 8-10 minutter, server som tilbehør."
         ],
         "en": [
           "1. Grate the potatoes finely and press out some of the liquid.",
           "2. Mix in flour and salt to form a firm, sticky dough.",
-          "3. Shape the dough into round dumplings with a piece of salted pork tucked in the center of each.",
+          "3. Shape the dough into round dumplings with a piece of salted pork tucked in the center of each, forming about 8 dumplings the size of an orange.",
           "4. Bring well-salted water to a boil in a large pot.",
           "5. Gently lower the dumplings into the boiling water and cook for 45-60 minutes until cooked through.",
           "6. Lift the dumplings out with a slotted spoon and let them drain.",
-          "7. Serve hot with melted butter."
+          "7. Serve hot with melted butter.",
+          "8. Peel the carrots, cut into batons and boil until tender in lightly salted water for 8-10 minutes, serve alongside."
         ]
       }
     },
@@ -524,19 +574,19 @@
         "no": [
           "1. Ta lammelåret ut av kjølskåp",
           "2. Bring til romtemperatur",
-          "3. Smelt smør i panne",
+          "3. Smelt smør i en ovnsfast stekepanne",
           "4. Stekt kjøttet raskt på alle sider",
           "5. Tilsett hvitløk og rosmarin",
-          "6. Bak på 160°C til ønsket gjennomstekehet",
+          "6. Sett pannen i ovnen og bak på 160°C i 20-25 minutter til kjernetemperaturen er 58-60°C for rosa kjøtt",
           "7. Serv med poteter"
         ],
         "en": [
           "1. Remove lamb leg from fridge",
           "2. Bring to room temperature",
-          "3. Melt butter in pan",
+          "3. Melt butter in an oven-safe pan",
           "4. Fry meat quickly on all sides",
           "5. Add garlic and rosemary",
-          "6. Bake at 160°C to desired doneness",
+          "6. Transfer the pan to the oven and bake at 160°C for 20-25 minutes until internal temperature reaches 58-60°C for pink meat",
           "7. Serve with potatoes"
         ]
       }
@@ -619,6 +669,17 @@
             "no": "gram",
             "en": "g"
           }
+        },
+        {
+          "name": {
+            "no": "Poteter",
+            "en": "Potatoes"
+          },
+          "amount": 1200,
+          "unit": {
+            "no": "gram",
+            "en": "g"
+          }
         }
       ],
       "instructions": {
@@ -626,17 +687,19 @@
           "1. Gni lammen med salt, pepper og rosmarin",
           "2. Plasser på brettstein",
           "3. Påfør smør",
-          "4. Bak på 160°C 1,5 time",
+          "4. Bak på 160°C i 1,5 time til kjernetemperaturen er 65-70°C",
           "5. La hvile 15 minutter",
-          "6. Skjær og servér"
+          "6. Skjær og servér",
+          "7. Skrell potetene, del i biter og kok eller stek i ovnen sammen med lammet de siste 40 minuttene til de er møre og gyllne"
         ],
         "en": [
           "1. Rub lamb with salt, pepper and rosemary",
           "2. Place on roasting pan",
           "3. Brush with butter",
-          "4. Bake at 160°C 1.5 hours",
+          "4. Bake at 160°C for 1.5 hours until internal temperature reaches 65-70°C",
           "5. Rest 15 minutes",
-          "6. Slice and serve"
+          "6. Slice and serve",
+          "7. Peel the potatoes, cut into chunks, and boil or roast alongside the lamb for the last 40 minutes until tender and golden"
         ]
       }
     },
@@ -651,7 +714,7 @@
         "en": "Traditional cured meat"
       },
       "difficulty": "hard",
-      "cookTimeMinutes": 0,
+      "cookTimeMinutes": 40,
       "servings": 8,
       "category": "Beef & Red Meat",
       "tags": [
@@ -707,24 +770,46 @@
             "no": "gram",
             "en": "g"
           }
+        },
+        {
+          "name": {
+            "no": "agurk (til agurksalat)",
+            "en": "cucumber (for cucumber salad)"
+          },
+          "amount": 2,
+          "unit": {
+            "no": "stk",
+            "en": "pieces"
+          }
+        },
+        {
+          "name": {
+            "no": "eddik og sukker (til agurksalat)",
+            "en": "vinegar and sugar (for cucumber salad)"
+          },
+          "amount": 1,
+          "unit": {
+            "no": "porsjon",
+            "en": "batch"
+          }
         }
       ],
       "instructions": {
         "no": [
-          "1. Blend salt, sukker og nitratsalt",
-          "2. Gni kjøttet godt",
-          "3. Legg i kjølskåp",
-          "4. Drenasj væske daglig",
-          "5. Etter 2 uker henges å tørke",
-          "6. Server tynn skåret"
+          "1. Bland salt, sukker og nitratsalt",
+          "2. Gni kjøttet godt inn med saltblandingen",
+          "3. Legg kjøttet i en egnet spekekasse eller ikke-reaktiv beholder og sett i kjøleskap (~4°C) i 2 uker, drener av væske daglig",
+          "4. Etter 2 uker: heng kjøttet til tørk på kroker eller i et tørkestativ, på et kjølig og luftig sted (8-12°C, 65-75% luftfuktighet) i 2-3 måneder til det er fast i konsistensen",
+          "5. Server tynt skåret",
+          "6. Skjær agurken i tynne skiver og bland med eddik og sukker, la trekke minst 15 minutter og server kaldt som tilbehør til det spekede kjøttet"
         ],
         "en": [
           "1. Mix salt, sugar and nitrate salt",
-          "2. Rub meat well",
-          "3. Place in fridge",
-          "4. Drain liquid daily",
-          "5. After 2 weeks hang to dry",
-          "6. Serve sliced thinly"
+          "2. Rub the meat thoroughly with the salt mixture",
+          "3. Place in a suitable curing container or non-reactive vessel and set in the fridge (~4°C) for 2 weeks, draining liquid daily",
+          "4. After 2 weeks: hang the meat to dry on hooks or a drying rack, in a cool, airy place (8-12°C, 65-75% humidity) for 2-3 months until firm to the touch",
+          "5. Serve sliced thinly",
+          "6. Thinly slice the cucumber and toss with vinegar and sugar, let sit for at least 15 minutes and serve cold alongside the cured meat"
         ]
       }
     },
@@ -850,7 +935,7 @@
           "3. Tilsett tomat og la det småkoke.",
           "4. Smak til med salt, pepper og oregano.",
           "5. Lag béchamel-sausen.",
-          "6. I en ildfast form: aubergine, kjøttsaus, aubergine osv.",
+          "6. I en ildfast form (~25x35cm): aubergine, kjøttsaus, aubergine osv.",
           "7. Hell béchamel over og strø ost på toppen.",
           "8. Bak på 180°C i 45 minutter."
         ],
@@ -860,7 +945,7 @@
           "3. Add tomato and simmer.",
           "4. Season with salt, pepper and oregano.",
           "5. Make béchamel sauce.",
-          "6. In a baking dish: eggplant, meat sauce, eggplant etc.",
+          "6. In a baking dish (~25x35cm/10x14in): eggplant, meat sauce, eggplant etc.",
           "7. Pour béchamel over and sprinkle cheese on top.",
           "8. Bake at 180°C for 45 minutes."
         ]
@@ -969,6 +1054,28 @@
             "no": "stk",
             "en": "piece"
           }
+        },
+        {
+          "name": {
+            "no": "Blandet grønn salat",
+            "en": "Mixed green salad"
+          },
+          "amount": 150,
+          "unit": {
+            "no": "gram",
+            "en": "g"
+          }
+        },
+        {
+          "name": {
+            "no": "Olje og eddik (til dressing)",
+            "en": "Oil and vinegar (for dressing)"
+          },
+          "amount": 2,
+          "unit": {
+            "no": "ss",
+            "en": "tbsp"
+          }
         }
       ],
       "instructions": {
@@ -979,7 +1086,8 @@
           "4. Heat smør i en stekepanne.",
           "5. Steik schnitzelene 3-4 minutter på hver side til de er gylne.",
           "6. Server med sitronskiver og poteter.",
-          "7. Tradisjonelt serveres med sitron-saus eller syltetøy."
+          "7. Tradisjonelt serveres med sitron-saus eller syltetøy.",
+          "8. Vend den grønne salaten med olje og eddik, og server frisk salat ved siden av schnitzelen."
         ],
         "en": [
           "1. Place meat between plastic wrap and pound with a meat mallet.",
@@ -988,7 +1096,8 @@
           "4. Heat butter in a frying pan.",
           "5. Fry schnitzel 3-4 minutes on each side until golden.",
           "6. Serve with lemon slices and potatoes.",
-          "7. Traditionally served with lemon sauce or jam."
+          "7. Traditionally served with lemon sauce or jam.",
+          "8. Toss the green salad with oil and vinegar, and serve a fresh salad alongside the schnitzel."
         ]
       }
     },
@@ -1135,7 +1244,7 @@
           "2. Stek kjøttdeig med løk og hvitløk til kjøttet er brunet.",
           "3. Tilsett tomat og kanel, la kjøttsausen småkoke i 15 minutter.",
           "4. Lag en hvit saus av smør, mel og melk, kok til den tykner og rør inn halvparten av osten.",
-          "5. Legg aubergine og kjøttsaus i lag i en ildfast form.",
+          "5. Legg aubergine og kjøttsaus i lag i en ildfast form (~25x35cm).",
           "6. Hell hvit saus over toppen og strø resten av osten over.",
           "7. Stek i ovnen på 180°C i 35-40 minutter til gratinen er gyllen."
         ],
@@ -1144,7 +1253,7 @@
           "2. Brown the ground meat with onion and garlic.",
           "3. Add tomato and cinnamon, and let the meat sauce simmer for 15 minutes.",
           "4. Make a white sauce from butter, flour and milk, cook until thickened and stir in half the cheese.",
-          "5. Layer the eggplant and meat sauce in a baking dish.",
+          "5. Layer the eggplant and meat sauce in a baking dish (~25x35cm/10x14in).",
           "6. Pour the white sauce over the top and sprinkle with the remaining cheese.",
           "7. Bake at 180°C (355°F) for 35-40 minutes until golden."
         ]
@@ -1252,6 +1361,28 @@
             "no": "stk",
             "en": "pc"
           }
+        },
+        {
+          "name": {
+            "no": "Poteter (til potetmos)",
+            "en": "Potatoes (for mashed potatoes)"
+          },
+          "amount": 800,
+          "unit": {
+            "no": "gram",
+            "en": "g"
+          }
+        },
+        {
+          "name": {
+            "no": "Melk (til potetmos)",
+            "en": "Milk (for mashed potatoes)"
+          },
+          "amount": 150,
+          "unit": {
+            "no": "ml",
+            "en": "ml"
+          }
         }
       ],
       "instructions": {
@@ -1262,7 +1393,8 @@
           "4. Legg fileten på toppen og rull det hele tett sammen med plastfolien, kjøl ned 20 minutter.",
           "5. Pakk den kjølte rullen inn i butterdeig og pensle med sammenpisket egg.",
           "6. Stek i forvarmet ovn på 200°C i 25-30 minutter til deigen er gyllen.",
-          "7. La kjøttet hvile 10 minutter før det skjæres i skiver."
+          "7. La kjøttet hvile 10 minutter før det skjæres i skiver.",
+          "8. Kok potetene møre, mos dem med melk og litt smør til en jevn potetmos, smak til med salt og server ved siden av."
         ],
         "en": [
           "1. Quickly sear the beef fillet on all sides in a hot pan, then brush with mustard and let it cool.",
@@ -1271,7 +1403,8 @@
           "4. Place the fillet on top and roll it all tightly together using the plastic wrap, then chill for 20 minutes.",
           "5. Wrap the chilled roll in puff pastry and brush with beaten egg.",
           "6. Bake in a preheated oven at 200°C (390°F) for 25-30 minutes until the pastry is golden.",
-          "7. Let the meat rest for 10 minutes before slicing."
+          "7. Let the meat rest for 10 minutes before slicing.",
+          "8. Boil the potatoes until tender, mash with milk and a little butter until smooth, season with salt and serve alongside."
         ]
       }
     },
@@ -1547,7 +1680,7 @@
           "3. Tilsett tomatsaus, buljong, salt og pepper, simrer 15 minutter",
           "4. Tilsett erter",
           "5. Koke poteter til møre, knus med smør og melk",
-          "6. Legg kjøttblanding i gratengform",
+          "6. Legg kjøttblanding i en gratengform (~2L/25x33cm)",
           "7. Topp med potetmoset",
           "8. Bak 20-25 minutter til toppen er gyllene"
         ],
@@ -1557,7 +1690,7 @@
           "3. Add tomato sauce, broth, salt and pepper, simmer 15 minutes",
           "4. Add peas",
           "5. Boil potatoes until tender, mash with butter and milk",
-          "6. Place meat mixture in casserole dish",
+          "6. Place meat mixture in a casserole dish (~2L/9x13in)",
           "7. Top with mashed potatoes",
           "8. Bake 20-25 minutes until top is golden"
         ]
@@ -1716,7 +1849,7 @@
           "3. Tilsett tomat og buljong, simrer 20 minutter",
           "4. Tilsett erter",
           "5. Koke poteter, knus med smør og melk",
-          "6. Legg kjøttblandingen i form",
+          "6. Legg kjøttblandingen i en form (~2L/25x33cm)",
           "7. Topp med potetmoset",
           "8. Bak 25-30 minutter til gyllene"
         ],
@@ -1726,7 +1859,7 @@
           "3. Add tomato and broth, simmer 20 minutes",
           "4. Add peas",
           "5. Boil potatoes, mash with butter and milk",
-          "6. Place meat mixture in dish",
+          "6. Place meat mixture in a dish (~2L/9x13in)",
           "7. Top with mashed potatoes",
           "8. Bake 25-30 minutes until golden"
         ]
@@ -1847,7 +1980,7 @@
         },
         {
           "name": {
-            "no": "Egg (for brsj)",
+            "no": "Egg (til pensling)",
             "en": "Egg (for brush)"
           },
           "amount": 1,
@@ -1870,15 +2003,15 @@
       ],
       "instructions": {
         "no": [
-          "1. Kuttet kjøtt og nyre i terninger",
-          "2. Steak kjøtt og nyre i olje til mørt",
-          "3. Fjern kjøtt, steak løk og sopp i samme panne",
-          "4. Tilbake kjøtt, tilsett buljong og tomat",
-          "5. Simrer dekkert 1 time",
-          "6. La fylle kjøle seg helt",
-          "7. Varmeovnen til 200C",
-          "8. Fyll form med fylling",
-          "9. Dekk med bakst, brush med slått egg",
+          "1. Kutt kjøtt og nyre i terninger",
+          "2. Stek kjøtt og nyre i olje til mørt",
+          "3. Fjern kjøttet, stek løk og sopp i samme panne",
+          "4. Ha kjøttet tilbake i pannen, tilsett buljong og tomat",
+          "5. Simre tildekket i 1 time",
+          "6. La fyllet kjøle seg helt ned",
+          "7. Varm ovnen til 200C",
+          "8. Fyll en pai form (~25cm i diameter) med fyllingen",
+          "9. Dekk med butterdeig, pensle med sammenpisket egg",
           "10. Bak 30-40 minutter til baksten er gyllene"
         ],
         "en": [
@@ -1889,7 +2022,7 @@
           "5. Simmer covered for 1 hour",
           "6. Let filling cool completely",
           "7. Preheat oven to 200C",
-          "8. Fill dish with filling",
+          "8. Fill a pie dish (~25cm/10in diameter) with the filling",
           "9. Cover with pastry, brush with beaten egg",
           "10. Bake 30-40 minutes until pastry is golden"
         ]
@@ -2024,7 +2157,7 @@
           "3. Sett 1 tbsp fylling på hver blad",
           "4. Rull og fold sidene inn",
           "5. Legg rullene seam-down i kasserolle",
-          "6. Hell buljong og sitron over",
+          "6. Hell buljong og saften av sitronen over",
           "7. Dekk med aluminiumsfolie",
           "8. Kok på medium varme i 40-45 minutter",
           "9. Serv varmt med sitronsaus"
@@ -2035,7 +2168,7 @@
           "3. Place 1 tbsp filling on each leaf",
           "4. Roll and fold sides in",
           "5. Place rolls seam-down in casserole",
-          "6. Pour broth and lemon over",
+          "6. Pour broth and the juice of the lemon over",
           "7. Cover with foil",
           "8. Simmer on medium heat for 40-45 minutes",
           "9. Serve hot with lemon sauce"
@@ -2173,7 +2306,7 @@
           "3. Legg fylling på hvert kål blad",
           "4. Rull og fold sidene",
           "5. Legg rullene i kasserolle",
-          "6. Lage tomat buljong dressing",
+          "6. Lag tomat-buljong-saus: bland tomat og buljong, smak til med salt og pepper",
           "7. Hell over rullene",
           "8. Dekk og simrer 1 time",
           "9. Serv varmt"
@@ -2184,7 +2317,7 @@
           "3. Place filling on each cabbage leaf",
           "4. Roll and fold sides",
           "5. Place rolls in casserole",
-          "6. Make tomato broth dressing",
+          "6. Make tomato-broth sauce: mix tomato and broth, season with salt and pepper",
           "7. Pour over rolls",
           "8. Cover and simmer 1 hour",
           "9. Serve hot"
@@ -2315,6 +2448,17 @@
             "no": "etter smak",
             "en": "to taste"
           }
+        },
+        {
+          "name": {
+            "no": "Ferskt brød",
+            "en": "Crusty bread"
+          },
+          "amount": 1,
+          "unit": {
+            "no": "brød",
+            "en": "loaf"
+          }
         }
       ],
       "instructions": {
@@ -2322,23 +2466,25 @@
           "1. Varmeovnen til 180C",
           "2. Brun kjøtt og løk",
           "3. Bland kjøtt, feta, egg, paprika, salt og pepper",
-          "4. Smelt smør",
-          "5. Lag lag av yufka med smør mellom",
+          "4. Smelt smør og bland det med mjølken til en pensle-blanding",
+          "5. Legg lag av yufka i en ildfast form (~25x35cm) og pensle mellom hvert lag med smør-mjølk-blandingen",
           "6. Fordel kjøttfyllinge på deigen",
-          "7. Lag lag av yufka over med smør",
+          "7. Legg lag av yufka over, pensle mellom hvert lag med smør-mjølk-blandingen",
           "8. Bak 40-50 minutter til gyllene",
-          "9. Serv varm"
+          "9. Serv varm",
+          "10. Skjær brødet i skiver og server ved siden av bureken"
         ],
         "en": [
           "1. Preheat oven to 180C",
           "2. Brown meat and onion",
           "3. Mix meat, feta, eggs, paprika, salt and pepper",
-          "4. Melt butter",
-          "5. Make layers of yufka with butter between",
+          "4. Melt the butter and mix it with the milk for brushing between the layers",
+          "5. Layer the yufka in a baking dish (~25x35cm/10x14in), brushing the butter-milk mixture between each layer",
           "6. Spread meat filling on dough",
-          "7. Make layers of yufka over with butter",
+          "7. Layer yufka on top, brushing the butter-milk mixture between each layer",
           "8. Bake 40-50 minutes until golden",
-          "9. Serve hot"
+          "9. Serve hot",
+          "10. Slice the bread and serve alongside the burek"
         ]
       }
     },
@@ -2473,7 +2619,7 @@
           "3. Legg fylling på hvert kål blad",
           "4. Rull og fold sidene",
           "5. Legg rullene i kasserolle",
-          "6. Lage tomat buljong dressing",
+          "6. Lag tomat-buljong-saus: bland tomat og buljong, smak til med salt og pepper",
           "7. Hell over rullene",
           "8. Dekk og simrer 45-60 minutter",
           "9. Serv varmt"
@@ -2484,7 +2630,7 @@
           "3. Place filling on each cabbage leaf",
           "4. Roll and fold sides",
           "5. Place rolls in casserole",
-          "6. Make tomato broth dressing",
+          "6. Make tomato-broth sauce: mix tomato and broth, season with salt and pepper",
           "7. Pour over rolls",
           "8. Cover and simmer 45-60 minutes",
           "9. Serve hot"
@@ -2697,14 +2843,14 @@
         "no": [
           "1. Skjær poteter i kuber og kok i saltet vann",
           "2. Del blomkål i buketter og kok sammen med poteter",
-          "3. Brun svinekjøttet i et pannelett",
+          "3. Krydre svinekoteletter med salt og pepper og brun dem i en stekepanne i 4-5 minutter per side til gjennomstekt",
           "4. Dren potetene og blomkålen",
           "5. Server kjøttet med grønnsaker og smør"
         ],
         "en": [
           "1. Cut potatoes into cubes and boil in salted water",
           "2. Divide cauliflower into florets and cook with potatoes",
-          "3. Brown pork chops in a skillet",
+          "3. Season pork chops with salt and pepper and brown in a skillet 4-5 minutes per side until cooked through",
           "4. Drain potatoes and cauliflower",
           "5. Serve meat with vegetables and butter"
         ]
@@ -2820,7 +2966,7 @@
           "5. Bak på 200°C i ca. 45-60 minutter (tilleggstime for middels rosé).",
           "6. Hell over noe buljong i pannen.",
           "7. La lammen hvile i 15 minutter før servering.",
-          "8. Server med sprøllet hull og nye poteter."
+          "8. Server med sprø poteter og nypoteter."
         ],
         "en": [
           "1. Take lamb rack out of refrigerator 30 minutes before cooking.",
@@ -2830,7 +2976,7 @@
           "5. Roast at 200°C for about 45-60 minutes (longer for medium-rare).",
           "6. Pour some broth in the pan.",
           "7. Let lamb rest 15 minutes before serving.",
-          "8. Serve with crispy potatoes and new potatoes."
+          "8. Serve with crispy roast potatoes and boiled new potatoes."
         ]
       }
     },
@@ -2946,7 +3092,7 @@
           "7. Tilbakesett kjøttet og dekk.",
           "8. Bak på 160°C i ca. 45-60 minutter for medium-rare.",
           "9. La kjøttet hvile i 15 minutter.",
-          "10. Server med sprøllet hull, grønnsaker og saus fra pannen."
+          "10. Server med stekte grønnsaker og saus fra pannen."
         ],
         "en": [
           "1. Remove meat from refrigerator 1 hour before cooking.",
@@ -3063,6 +3209,28 @@
             "no": "stk",
             "en": "piece"
           }
+        },
+        {
+          "name": {
+            "no": "Poteter (til potetmos)",
+            "en": "Potatoes (for mashed potatoes)"
+          },
+          "amount": 800,
+          "unit": {
+            "no": "gram",
+            "en": "g"
+          }
+        },
+        {
+          "name": {
+            "no": "Melk (til potetmos)",
+            "en": "Milk (for mashed potatoes)"
+          },
+          "amount": 150,
+          "unit": {
+            "no": "ml",
+            "en": "ml"
+          }
         }
       ],
       "instructions": {
@@ -3073,7 +3241,8 @@
           "4. Legg parmaskinkeskiver overlappende på plastfolie, smør på duxellesen og legg kjøttet på toppen, rull tett og kjøl i 20 minutter.",
           "5. Rull ut butterdeigen, legg den innpakkede filéten i midten og pakk inn deigen tett rundt.",
           "6. Pensle med egg og stek i ovnen på 200°C i 25-30 minutter til deigen er gyllen.",
-          "7. La retten hvile i 10 minutter før den skjæres i skiver."
+          "7. La retten hvile i 10 minutter før den skjæres i skiver.",
+          "8. Kok potetene møre, mos dem med melk og litt smør til en jevn potetmos, smak til med salt og server ved siden av."
         ],
         "en": [
           "1. Sear the beef quickly on all sides in a very hot pan, season, and let it cool.",
@@ -3082,7 +3251,8 @@
           "4. Lay overlapping slices of prosciutto on plastic wrap, spread the duxelles over it, place the beef on top, roll tightly, and chill for 20 minutes.",
           "5. Roll out the puff pastry, place the wrapped fillet in the center, and fold the pastry snugly around it.",
           "6. Brush with egg and bake in the oven at 200°C for 25-30 minutes until the pastry is golden.",
-          "7. Let the dish rest for 10 minutes before slicing."
+          "7. Let the dish rest for 10 minutes before slicing.",
+          "8. Boil the potatoes until tender, mash with milk and a little butter until smooth, season with salt and serve alongside."
         ]
       }
     },
@@ -3264,22 +3434,35 @@
             "no": "gram",
             "en": "g"
           }
+        },
+        {
+          "name": {
+            "no": "Bacon eller skinke (i terninger)",
+            "en": "Bacon or ham (diced)"
+          },
+          "amount": 200,
+          "unit": {
+            "no": "gram",
+            "en": "g"
+          }
         }
       ],
       "instructions": {
         "no": [
-          "1. Kok blomkål og poteter",
-          "2. Lag lag i en form",
-          "3. Helle fløte over",
-          "4. Topp med ost",
-          "5. Bak på 200°C i 30 minutter"
+          "1. Skjær potetene i tynne skiver (~3mm) og del blomkålen i små buketter, forvell begge i 5 minutter",
+          "2. Stek baconterningene sprø i en panne og la renne av på tørkepapir",
+          "3. Lag lag i en form, og strø baconterningene mellom lagene med potet og blomkål",
+          "4. Helle fløte over",
+          "5. Topp med ost",
+          "6. Bak på 200°C i 30 minutter"
         ],
         "en": [
-          "1. Cook cauliflower and potatoes",
-          "2. Layer in a baking dish",
-          "3. Pour cream over",
-          "4. Top with cheese",
-          "5. Bake at 200°C for 30 minutes"
+          "1. Slice potatoes thinly (~3mm) and cut cauliflower into small florets, parboil both for 5 minutes",
+          "2. Fry the diced bacon until crisp and drain on paper towels",
+          "3. Layer in a baking dish, scattering the bacon between the layers of potato and cauliflower",
+          "4. Pour cream over",
+          "5. Top with cheese",
+          "6. Bake at 200°C for 30 minutes"
         ]
       }
     },
@@ -3342,6 +3525,28 @@
         },
         {
           "name": {
+            "no": "Smør",
+            "en": "Butter"
+          },
+          "amount": 30,
+          "unit": {
+            "no": "gram",
+            "en": "g"
+          }
+        },
+        {
+          "name": {
+            "no": "Salt og pepper",
+            "en": "Salt and pepper"
+          },
+          "amount": 1,
+          "unit": {
+            "no": "etter smak",
+            "en": "to taste"
+          }
+        },
+        {
+          "name": {
             "no": "Rødvin",
             "en": "Red wine"
           },
@@ -3361,22 +3566,35 @@
             "no": "ml",
             "en": "ml"
           }
+        },
+        {
+          "name": {
+            "no": "Poteter",
+            "en": "Potatoes"
+          },
+          "amount": 1000,
+          "unit": {
+            "no": "gram",
+            "en": "g"
+          }
         }
       ],
       "instructions": {
         "no": [
-          "1. Brown kjøttet",
+          "1. Krydre kjøttet med salt og pepper, brun det i smør på alle sider, ca. 8-10 minutter",
           "2. Tilsett grønnsakene",
           "3. Helle vin og buljong over",
           "4. Dekk og brait i 60 minutter",
-          "5. Server med brun saus"
+          "5. Server med brun saus",
+          "6. Skrell og kok potetene møre i saltet vann i 15-20 minutter, server som tilbehør"
         ],
         "en": [
-          "1. Brown meat",
+          "1. Season the meat with salt and pepper, brown in butter on all sides, about 8-10 minutes",
           "2. Add vegetables",
           "3. Pour wine and broth over",
           "4. Cover and braise for 60 minutes",
-          "5. Serve with brown sauce"
+          "5. Serve with brown sauce",
+          "6. Peel and boil the potatoes in salted water until tender, 15-20 minutes, serve alongside"
         ]
       }
     },
@@ -3458,24 +3676,59 @@
             "no": "ml",
             "en": "ml"
           }
+        },
+        {
+          "name": {
+            "no": "Smør",
+            "en": "Butter"
+          },
+          "amount": 30,
+          "unit": {
+            "no": "gram",
+            "en": "g"
+          }
+        },
+        {
+          "name": {
+            "no": "Salt og pepper",
+            "en": "Salt and pepper"
+          },
+          "amount": 1,
+          "unit": {
+            "no": "etter smak",
+            "en": "to taste"
+          }
+        },
+        {
+          "name": {
+            "no": "Poteter",
+            "en": "Potatoes"
+          },
+          "amount": 1000,
+          "unit": {
+            "no": "gram",
+            "en": "g"
+          }
         }
       ],
       "instructions": {
         "no": [
           "1. Marinér kjøtt i rødvin",
-          "2. Brown kjøttet",
+          "2. Krydre kjøttet med salt og pepper og brun det i smør på alle sider, ca. 8-10 minutter",
           "3. Tilsett løk",
           "4. Helle marinade over",
           "5. Brait i 70 minutter",
-          "6. Tilsett ripsebær og rømme"
+          "6. Tilsett ripsebær og rømme",
+          "7. Skrell og kok potetene møre i saltet vann i 15-20 minutter, server som tilbehør"
         ],
         "en": [
           "1. Marinate meat in red wine",
-          "2. Brown meat",
+          "2. Season the meat with salt and pepper and brown in butter on all sides, about 8-10 minutes",
           "3. Add onion",
           "4. Pour marinade over",
           "5. Braise for 70 minutes",
-          "6. Add redcurrants and sour cream"
+          "6. Add redcurrants and sour cream",
+          "7. Peel and boil the potatoes in salted water until tender, 15-20 minutes, serve alongside"
         ]
       }
     },
@@ -3539,7 +3792,7 @@
         },
         {
           "name": {
-            "no": "Salat",
+            "no": "Kål",
             "en": "Cabbage"
           },
           "amount": 150,
@@ -3558,22 +3811,35 @@
             "no": "ml",
             "en": "ml"
           }
+        },
+        {
+          "name": {
+            "no": "Jasminris",
+            "en": "Jasmine rice"
+          },
+          "amount": 300,
+          "unit": {
+            "no": "gram",
+            "en": "g"
+          }
         }
       ],
       "instructions": {
         "no": [
-          "1. Sterk kjøtt med løk",
-          "2. Tilsett salat",
-          "3. Legg på lumpiske skal",
-          "4. Rull og forseal",
-          "5. Dypsterk i olje"
+          "1. Stek kjøtt med løk",
+          "2. Tilsett kål",
+          "3. Legg ca. 2 ss fyll på hvert lumpia-skall",
+          "4. Rull og forsegl",
+          "5. Dypstek i olje ved ca. 175°C til gyllenbrun, 3-4 minutter",
+          "6. Kok risen i lettsaltet vann etter anvisning på pakken, ca. 15 minutter, og server dampet ris som tilbehør til lumpiaen"
         ],
         "en": [
           "1. Fry meat with onion",
           "2. Add cabbage",
-          "3. Place on lumpia wrapper",
+          "3. Place about 2 tbsp filling on each lumpia wrapper",
           "4. Roll and seal",
-          "5. Deep fry in oil"
+          "5. Deep fry in oil at ~175°C until golden brown, 3-4 minutes",
+          "6. Cook the rice in lightly salted water according to package instructions, about 15 minutes, and serve steamed rice alongside the lumpia"
         ]
       }
     }

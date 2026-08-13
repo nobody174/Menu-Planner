@@ -1,6 +1,6 @@
 {
   "_note": "Desserts, cakes, cookies, waffles, and sweet buns removed from the dinner recipe packs on 2026-06-30. Kept here intact (full ingredients + instructions) for the future Dessert system feature (see BACKLOG_2026-06-30.md item F2) instead of being deleted outright.",
-  "recipeCount": 89,
+  "recipeCount": 106,
   "recipes": [
     {
       "id": "no_014",
@@ -10064,6 +10064,2237 @@
         ]
       },
       "source_pack_origin": "pack_other"
+    },
+    {
+      "id": "no_006",
+      "title": {
+        "no": "Brunost-og-vafler",
+        "en": "Brown Cheese Waffles"
+      },
+      "subtitle": {
+        "no": "Tradisjonelle norske vafler med brunost",
+        "en": "Traditional Norwegian waffles with brown cheese"
+      },
+      "difficulty": "easy",
+      "cookTimeMinutes": 30,
+      "servings": 4,
+      "category": "Popular Norwegian Recipes",
+      "tags": [
+        "norwegian",
+        "breakfast",
+        "snack",
+        "traditional"
+      ],
+      "allergens": [
+        "dairy",
+        "gluten",
+        "eggs"
+      ],
+      "ingredients": [
+        {
+          "name": {
+            "no": "Mel",
+            "en": "Flour"
+          },
+          "amount": 300,
+          "unit": {
+            "no": "gram",
+            "en": "g"
+          }
+        },
+        {
+          "name": {
+            "no": "Egg",
+            "en": "Eggs"
+          },
+          "amount": 3,
+          "unit": {
+            "no": "stk",
+            "en": "pieces"
+          }
+        },
+        {
+          "name": {
+            "no": "Melk",
+            "en": "Milk"
+          },
+          "amount": 500,
+          "unit": {
+            "no": "ml",
+            "en": "ml"
+          }
+        },
+        {
+          "name": {
+            "no": "Smør (smeltet)",
+            "en": "Butter (melted)"
+          },
+          "amount": 100,
+          "unit": {
+            "no": "gram",
+            "en": "g"
+          }
+        },
+        {
+          "name": {
+            "no": "Brunost (riven)",
+            "en": "Brown cheese (grated)"
+          },
+          "amount": 100,
+          "unit": {
+            "no": "gram",
+            "en": "g"
+          }
+        },
+        {
+          "name": {
+            "no": "Sukker",
+            "en": "Sugar"
+          },
+          "amount": 2,
+          "unit": {
+            "no": "ss",
+            "en": "tbsp"
+          }
+        },
+        {
+          "name": {
+            "no": "Bakepulver",
+            "en": "Baking powder"
+          },
+          "amount": 1,
+          "unit": {
+            "no": "ts",
+            "en": "tsp"
+          }
+        }
+      ],
+      "instructions": {
+        "no": [
+          "1. Bland mel, bakepulver og sukker.",
+          "2. Visp egg og melk sammen.",
+          "3. Bland tørre og våte ingredienser, tilsett smeltet smør.",
+          "4. Fold inn brunost.",
+          "5. Bak vafler i en vaffelsteke til de er gyllent brune.",
+          "6. Server varme med brunost og syltetøy."
+        ],
+        "en": [
+          "1. Mix flour, baking powder and sugar.",
+          "2. Whisk eggs and milk together.",
+          "3. Combine dry and wet ingredients, add melted butter.",
+          "4. Fold in brown cheese.",
+          "5. Bake waffles in a waffle iron until golden brown.",
+          "6. Serve hot with brown cheese and jam."
+        ]
+      },
+      "packIcon": "🌅",
+      "time_minutes": 30,
+      "_original_pack": "recipes_db.json (moved from dinner set — miscategorized as a dinner main)"
+    },
+    {
+      "id": "no_013",
+      "title": {
+        "no": "Søteboller",
+        "en": "Sweet Buns"
+      },
+      "subtitle": {
+        "no": "Norske søte rundstykker",
+        "en": "Norwegian sweet rolls"
+      },
+      "difficulty": "medium",
+      "cookTimeMinutes": 90,
+      "servings": 12,
+      "category": "Popular Norwegian Recipes",
+      "tags": [
+        "norwegian",
+        "baking",
+        "sweet",
+        "traditional"
+      ],
+      "allergens": [
+        "gluten",
+        "dairy",
+        "eggs"
+      ],
+      "ingredients": [
+        {
+          "name": {
+            "no": "Hvetemel",
+            "en": "Wheat flour"
+          },
+          "amount": 500,
+          "unit": {
+            "no": "gram",
+            "en": "g"
+          }
+        },
+        {
+          "name": {
+            "no": "Melk (lunkken)",
+            "en": "Milk (lukewarm)"
+          },
+          "amount": 250,
+          "unit": {
+            "no": "ml",
+            "en": "ml"
+          }
+        },
+        {
+          "name": {
+            "no": "Fersk gjær (eller 17 g tørrgjær)",
+            "en": "Fresh yeast (or 17g active dry yeast)"
+          },
+          "amount": 50,
+          "unit": {
+            "no": "gram",
+            "en": "g"
+          }
+        },
+        {
+          "name": {
+            "no": "Sukker",
+            "en": "Sugar"
+          },
+          "amount": 50,
+          "unit": {
+            "no": "gram",
+            "en": "g"
+          }
+        },
+        {
+          "name": {
+            "no": "Salt",
+            "en": "Salt"
+          },
+          "amount": 1,
+          "unit": {
+            "no": "ts",
+            "en": "tsp"
+          }
+        },
+        {
+          "name": {
+            "no": "Smør",
+            "en": "Butter"
+          },
+          "amount": 50,
+          "unit": {
+            "no": "gram",
+            "en": "g"
+          }
+        },
+        {
+          "name": {
+            "no": "Egg",
+            "en": "Egg"
+          },
+          "amount": 1,
+          "unit": {
+            "no": "stk",
+            "en": "piece"
+          }
+        }
+      ],
+      "instructions": {
+        "no": [
+          "1. Løs gjæren i lunkken melk med sukker.",
+          "2. Tilsett mel, salt og smør.",
+          "3. Trill deigen godt i ca. 10 minutter.",
+          "4. La deigen heve i 1 time under et handklæ.",
+          "5. Del deigen i 12 like deler og rull til boller. Legg dem på en bakepapirkledd stekeplate.",
+          "6. La bollene heve i 30 minutter på stekeplaten.",
+          "7. Pensl med slått egg.",
+          "8. Bak på 200°C i ca. 15-20 minutter."
+        ],
+        "en": [
+          "1. Dissolve yeast in lukewarm milk with sugar.",
+          "2. Add flour, salt and butter.",
+          "3. Knead dough well for about 10 minutes.",
+          "4. Let dough rise for 1 hour under a towel.",
+          "5. Divide dough into 12 equal parts and roll into balls. Place them on a parchment-lined baking sheet.",
+          "6. Let buns rise for 30 minutes on the baking sheet.",
+          "7. Brush with beaten egg.",
+          "8. Bake at 200°C for about 15-20 minutes."
+        ]
+      },
+      "packIcon": "🌅",
+      "time_minutes": 90,
+      "_original_pack": "recipes_db.json (moved from dinner set — miscategorized as a dinner main)"
+    },
+    {
+      "id": "no_014",
+      "title": {
+        "no": "Sjokoladekake",
+        "en": "Chocolate Cake"
+      },
+      "subtitle": {
+        "no": "Klassisk norsk sjokoladekake",
+        "en": "Classic Norwegian chocolate cake"
+      },
+      "difficulty": "easy",
+      "cookTimeMinutes": 45,
+      "servings": 8,
+      "category": "Popular Norwegian Recipes",
+      "tags": [
+        "norwegian",
+        "baking",
+        "dessert",
+        "chocolate"
+      ],
+      "allergens": [
+        "gluten",
+        "dairy",
+        "eggs"
+      ],
+      "ingredients": [
+        {
+          "name": {
+            "no": "Smør",
+            "en": "Butter"
+          },
+          "amount": 200,
+          "unit": {
+            "no": "gram",
+            "en": "g"
+          }
+        },
+        {
+          "name": {
+            "no": "Sukker",
+            "en": "Sugar"
+          },
+          "amount": 200,
+          "unit": {
+            "no": "gram",
+            "en": "g"
+          }
+        },
+        {
+          "name": {
+            "no": "Egg",
+            "en": "Eggs"
+          },
+          "amount": 3,
+          "unit": {
+            "no": "stk",
+            "en": "pieces"
+          }
+        },
+        {
+          "name": {
+            "no": "Hvetemel",
+            "en": "Wheat flour"
+          },
+          "amount": 300,
+          "unit": {
+            "no": "gram",
+            "en": "g"
+          }
+        },
+        {
+          "name": {
+            "no": "Kakao (usøtet)",
+            "en": "Cocoa (unsweetened)"
+          },
+          "amount": 50,
+          "unit": {
+            "no": "gram",
+            "en": "g"
+          }
+        },
+        {
+          "name": {
+            "no": "Bakepulver",
+            "en": "Baking powder"
+          },
+          "amount": 1.5,
+          "unit": {
+            "no": "ts",
+            "en": "tsp"
+          }
+        },
+        {
+          "name": {
+            "no": "Melk",
+            "en": "Milk"
+          },
+          "amount": 200,
+          "unit": {
+            "no": "ml",
+            "en": "ml"
+          }
+        },
+        {
+          "name": {
+            "no": "Vaniljeekstrakt",
+            "en": "Vanilla extract"
+          },
+          "amount": 1,
+          "unit": {
+            "no": "ts",
+            "en": "tsp"
+          }
+        }
+      ],
+      "instructions": {
+        "no": [
+          "1. Smelt smør og blanda det med sukker.",
+          "2. Visp inn egg en om gangen.",
+          "3. Bland mel, kakao og bakepulver.",
+          "4. Veksla mellom å tilsette tørre ingredienser og melk.",
+          "5. Tilsett vaniljeekstrakt.",
+          "6. Hell deigen i en smurt og melstøvet springform (24 cm i diameter).",
+          "7. Bak på 180°C i ca. 25-30 minutter, til en tannpirker stukket i midten kommer ren ut.",
+          "8. La den kjøle før du dekorerer med glasur."
+        ],
+        "en": [
+          "1. Melt butter and mix with sugar.",
+          "2. Whisk in eggs one at a time.",
+          "3. Mix flour, cocoa and baking powder.",
+          "4. Alternate adding dry ingredients and milk.",
+          "5. Add vanilla extract.",
+          "6. Pour batter into a greased and floured 24cm/9.5in springform pan.",
+          "7. Bake at 180°C for about 25-30 minutes, until a toothpick inserted in the center comes out clean.",
+          "8. Let cool before decorating with frosting."
+        ]
+      },
+      "packIcon": "🌅",
+      "time_minutes": 45,
+      "_original_pack": "recipes_db.json (moved from dinner set — miscategorized as a dinner main)"
+    },
+    {
+      "id": "no_015",
+      "title": {
+        "no": "Krumkake",
+        "en": "Krumkake (Thin Cookies)"
+      },
+      "subtitle": {
+        "no": "Tradisjonelle norske tynne kaker",
+        "en": "Traditional Norwegian thin waffle cookies"
+      },
+      "difficulty": "medium",
+      "cookTimeMinutes": 60,
+      "servings": 24,
+      "category": "Popular Norwegian Recipes",
+      "tags": [
+        "norwegian",
+        "baking",
+        "traditional",
+        "cookies"
+      ],
+      "allergens": [
+        "gluten",
+        "dairy",
+        "eggs"
+      ],
+      "ingredients": [
+        {
+          "name": {
+            "no": "Smør",
+            "en": "Butter"
+          },
+          "amount": 200,
+          "unit": {
+            "no": "gram",
+            "en": "g"
+          }
+        },
+        {
+          "name": {
+            "no": "Sukker",
+            "en": "Sugar"
+          },
+          "amount": 200,
+          "unit": {
+            "no": "gram",
+            "en": "g"
+          }
+        },
+        {
+          "name": {
+            "no": "Egg",
+            "en": "Eggs"
+          },
+          "amount": 2,
+          "unit": {
+            "no": "stk",
+            "en": "pieces"
+          }
+        },
+        {
+          "name": {
+            "no": "Hvetemel",
+            "en": "Wheat flour"
+          },
+          "amount": 200,
+          "unit": {
+            "no": "gram",
+            "en": "g"
+          }
+        },
+        {
+          "name": {
+            "no": "Kartoffelstivelse",
+            "en": "Potato starch"
+          },
+          "amount": 100,
+          "unit": {
+            "no": "gram",
+            "en": "g"
+          }
+        },
+        {
+          "name": {
+            "no": "Vaniljeekstrakt",
+            "en": "Vanilla extract"
+          },
+          "amount": 1,
+          "unit": {
+            "no": "ts",
+            "en": "tsp"
+          }
+        }
+      ],
+      "instructions": {
+        "no": [
+          "1. Smelt smør og blanda det med sukker.",
+          "2. Visp inn egg.",
+          "3. Bland mel, kartoffelstivelse og vaniljeekstrakt.",
+          "4. Tilsett tørre ingredienser til smørblanden.",
+          "5. Varm opp krumkakejernet.",
+          "6. Legg en tesked deig i jernet og bak til den er gyllent.",
+          "7. Rull kakene mens de er varme rundt en kjegle (krumkakekjegle eller en tresleiv/kjevle).",
+          "8. La dem kjøle og stive.",
+          "9. Server med sjokolade eller fylling etter ønske."
+        ],
+        "en": [
+          "1. Melt butter and mix with sugar.",
+          "2. Whisk in eggs.",
+          "3. Mix flour, potato starch and vanilla extract.",
+          "4. Add dry ingredients to butter mixture.",
+          "5. Heat krumkake iron.",
+          "6. Put a teaspoon of dough in iron and bake until golden.",
+          "7. Roll cookies while warm around a cone (krumkake cone or a wooden dowel).",
+          "8. Let cool and harden.",
+          "9. Serve with chocolate or filling if desired."
+        ]
+      },
+      "packIcon": "🌅",
+      "time_minutes": 60,
+      "_original_pack": "recipes_db.json (moved from dinner set — miscategorized as a dinner main)"
+    },
+    {
+      "id": "eu_012",
+      "title": {
+        "no": "Crème Brûlée",
+        "en": "Crème Brûlée"
+      },
+      "subtitle": {
+        "no": "Fransk kullglassert fløte-dessert",
+        "en": "French caramelized cream dessert"
+      },
+      "difficulty": "medium",
+      "cookTimeMinutes": 90,
+      "servings": 4,
+      "category": "European Classics",
+      "tags": [
+        "french",
+        "dessert",
+        "elegant",
+        "creamy"
+      ],
+      "allergens": [
+        "dairy",
+        "eggs"
+      ],
+      "ingredients": [
+        {
+          "name": {
+            "no": "Fløte (tykk)",
+            "en": "Cream (heavy)"
+          },
+          "amount": 400,
+          "unit": {
+            "no": "ml",
+            "en": "ml"
+          }
+        },
+        {
+          "name": {
+            "no": "Melk",
+            "en": "Milk"
+          },
+          "amount": 100,
+          "unit": {
+            "no": "ml",
+            "en": "ml"
+          }
+        },
+        {
+          "name": {
+            "no": "Eggeplommer",
+            "en": "Egg yolks"
+          },
+          "amount": 5,
+          "unit": {
+            "no": "stk",
+            "en": "pieces"
+          }
+        },
+        {
+          "name": {
+            "no": "Sukker (hvitt)",
+            "en": "Sugar (white)"
+          },
+          "amount": 100,
+          "unit": {
+            "no": "gram",
+            "en": "g"
+          }
+        },
+        {
+          "name": {
+            "no": "Vaniljeekstrakt",
+            "en": "Vanilla extract"
+          },
+          "amount": 1,
+          "unit": {
+            "no": "ts",
+            "en": "tsp"
+          }
+        },
+        {
+          "name": {
+            "no": "Sukker (til crusting)",
+            "en": "Sugar (for crusting)"
+          },
+          "amount": 4,
+          "unit": {
+            "no": "ts",
+            "en": "tsp"
+          }
+        }
+      ],
+      "instructions": {
+        "no": [
+          "1. Heat fløten og melk til det er varmt men ikke kokende.",
+          "2. Visp eggeplommer med sukker til det er lett og gult.",
+          "3. Hell fløten langsomt i eggeplommen mens du rører konstant.",
+          "4. Tilsett vaniljeekstrakt.",
+          "5. Sil blandingen gjennom en fin sil.",
+          "6. Hell i små ramekiner eller kopjer.",
+          "7. Sett dem i et vannbad og stek på 160°C i 25-30 minutter.",
+          "8. Kjøl i minst 4 timer.",
+          "9. Rett før servering, sprinkle sukker på toppen og kullglasér med en brenner."
+        ],
+        "en": [
+          "1. Heat cream and milk until warm but not boiling.",
+          "2. Whisk egg yolks with sugar until light and pale.",
+          "3. Slowly pour cream into yolks while stirring constantly.",
+          "4. Add vanilla extract.",
+          "5. Strain mixture through a fine sieve.",
+          "6. Pour into small ramekins or cups.",
+          "7. Bake in a water bath at 160°C for 25-30 minutes.",
+          "8. Chill for at least 4 hours.",
+          "9. Just before serving, sprinkle sugar on top and caramelize with a torch."
+        ]
+      },
+      "packIcon": "🌍",
+      "time_minutes": 90,
+      "_original_pack": "recipes_db.json (moved from dinner set — miscategorized as a dinner main)"
+    },
+    {
+      "id": "eu_013",
+      "title": {
+        "no": "Tiramisu",
+        "en": "Tiramisu"
+      },
+      "subtitle": {
+        "no": "Italiensk lagdessert med kaffe og mascarpone",
+        "en": "Italian layered dessert with coffee and mascarpone"
+      },
+      "difficulty": "medium",
+      "cookTimeMinutes": 60,
+      "servings": 6,
+      "category": "European Classics",
+      "tags": [
+        "italian",
+        "dessert",
+        "layered",
+        "coffee"
+      ],
+      "allergens": [
+        "dairy",
+        "eggs",
+        "gluten"
+      ],
+      "ingredients": [
+        {
+          "name": {
+            "no": "Mascarpone",
+            "en": "Mascarpone"
+          },
+          "amount": 500,
+          "unit": {
+            "no": "gram",
+            "en": "g"
+          }
+        },
+        {
+          "name": {
+            "no": "Sukker",
+            "en": "Sugar"
+          },
+          "amount": 100,
+          "unit": {
+            "no": "gram",
+            "en": "g"
+          }
+        },
+        {
+          "name": {
+            "no": "Egg (eller pasteuriserte)",
+            "en": "Eggs (or pasteurized)"
+          },
+          "amount": 4,
+          "unit": {
+            "no": "stk",
+            "en": "pieces"
+          }
+        },
+        {
+          "name": {
+            "no": "Kaffe (sterk)",
+            "en": "Coffee (strong)"
+          },
+          "amount": 300,
+          "unit": {
+            "no": "ml",
+            "en": "ml"
+          }
+        },
+        {
+          "name": {
+            "no": "Kakao-pulver",
+            "en": "Cocoa powder"
+          },
+          "amount": 30,
+          "unit": {
+            "no": "gram",
+            "en": "g"
+          }
+        },
+        {
+          "name": {
+            "no": "Savoiardi-kaker",
+            "en": "Savoiardi cookies"
+          },
+          "amount": 400,
+          "unit": {
+            "no": "gram",
+            "en": "g"
+          }
+        },
+        {
+          "name": {
+            "no": "Likør (valgfritt)",
+            "en": "Liqueur (optional)"
+          },
+          "amount": 3,
+          "unit": {
+            "no": "ss",
+            "en": "tbsp"
+          }
+        }
+      ],
+      "instructions": {
+        "no": [
+          "1. Visp eggeplommer med sukker til det er kremete.",
+          "2. Fold in mascarpone forsiktig.",
+          "3. Visp eggehviter stivt og fold inn i blandingen.",
+          "4. Bland kaffen sammen med likør hvis brukt.",
+          "5. Dipp savoiardi-kakene raskt i kaffeblanden.",
+          "6. Lag lag: savoiardi, mascarpone-creme, savoiardi, mascarpone-creme.",
+          "7. Kjøl i minst 6 timer (bedre over natten).",
+          "8. Strø kakao-pulver på toppen rett før servering."
+        ],
+        "en": [
+          "1. Whisk egg yolks with sugar until creamy.",
+          "2. Fold in mascarpone carefully.",
+          "3. Beat egg whites stiff and fold into mixture.",
+          "4. Combine coffee with liqueur if using.",
+          "5. Quickly dip savoiardi cookies in coffee mixture.",
+          "6. Layer: savoiardi, mascarpone cream, savoiardi, mascarpone cream.",
+          "7. Chill for at least 6 hours (better overnight).",
+          "8. Dust with cocoa powder just before serving."
+        ]
+      },
+      "packIcon": "🌍",
+      "time_minutes": 60,
+      "_original_pack": "recipes_db.json (moved from dinner set — miscategorized as a dinner main)"
+    },
+    {
+      "id": "nd_005",
+      "title": {
+        "no": "Prinsessekake",
+        "en": "Princess Cake"
+      },
+      "subtitle": {
+        "no": "Svensk festkake med grønn fondant",
+        "en": "Swedish celebration cake with green fondant"
+      },
+      "difficulty": "hard",
+      "cookTimeMinutes": 120,
+      "servings": 8,
+      "category": "Nordic Classics",
+      "tags": [
+        "swedish",
+        "cake",
+        "elegant",
+        "celebration"
+      ],
+      "allergens": [
+        "gluten",
+        "dairy",
+        "eggs"
+      ],
+      "ingredients": [
+        {
+          "name": {
+            "no": "Biskvi-kake (ferdig bakket)",
+            "en": "Sponge cake (pre-baked)"
+          },
+          "amount": 1,
+          "unit": {
+            "no": "stk",
+            "en": "piece"
+          }
+        },
+        {
+          "name": {
+            "no": "Fløte (tykk)",
+            "en": "Cream (heavy)"
+          },
+          "amount": 500,
+          "unit": {
+            "no": "ml",
+            "en": "ml"
+          }
+        },
+        {
+          "name": {
+            "no": "Stivelse eller pudringssukker",
+            "en": "Cornstarch or powdered sugar"
+          },
+          "amount": 2,
+          "unit": {
+            "no": "ss",
+            "en": "tbsp"
+          }
+        },
+        {
+          "name": {
+            "no": "Sukker",
+            "en": "Sugar"
+          },
+          "amount": 50,
+          "unit": {
+            "no": "gram",
+            "en": "g"
+          }
+        },
+        {
+          "name": {
+            "no": "Vaniljeekstrakt",
+            "en": "Vanilla extract"
+          },
+          "amount": 1,
+          "unit": {
+            "no": "ts",
+            "en": "tsp"
+          }
+        },
+        {
+          "name": {
+            "no": "Fondant (grønn)",
+            "en": "Fondant (green)"
+          },
+          "amount": 400,
+          "unit": {
+            "no": "gram",
+            "en": "g"
+          }
+        },
+        {
+          "name": {
+            "no": "Syltetøy (for midt-lag)",
+            "en": "Jam (for middle layer)"
+          },
+          "amount": 200,
+          "unit": {
+            "no": "gram",
+            "en": "g"
+          }
+        },
+        {
+          "name": {
+            "no": "Rosenbär (til toppen)",
+            "en": "Marzipan rose"
+          },
+          "amount": 1,
+          "unit": {
+            "no": "stk",
+            "en": "piece"
+          }
+        }
+      ],
+      "instructions": {
+        "no": [
+          "1. Del kaken i tre lag horisontalt.",
+          "2. Visp fløten stivt med stivelse, sukker og vaniljeekstrakt.",
+          "3. Lag lag med kake, syltetøy, og fløtecreme.",
+          "4. Dekk hele kaken med det siste laget av fløtecreme.",
+          "5. Rull ut fondanten og dekk kaken på samme måte som en baldakin.",
+          "6. Garner toppen med en rosenbær og en lite palmeblad.",
+          "7. Kjøl i minst 2 timer før servering.",
+          "8. Server som en klassisk svensk festkake."
+        ],
+        "en": [
+          "1. Slice cake into three horizontal layers.",
+          "2. Whip cream stiff with cornstarch, sugar and vanilla extract.",
+          "3. Layer cake, jam, and whipped cream.",
+          "4. Cover entire cake with final layer of whipped cream.",
+          "5. Roll out fondant and cover cake like a dome.",
+          "6. Garnish top with a marzipan rose and a small palm leaf.",
+          "7. Chill for at least 2 hours before serving.",
+          "8. Serve as a classic Swedish celebration cake."
+        ]
+      },
+      "packIcon": "❄️",
+      "time_minutes": 120,
+      "_original_pack": "recipes_db.json (moved from dinner set — miscategorized as a dinner main)"
+    },
+    {
+      "id": "nd_008",
+      "title": {
+        "no": "Rødgrød med fløde",
+        "en": "Red Fruit Compote with Cream"
+      },
+      "subtitle": {
+        "no": "Dansk dessert med bær og fløte",
+        "en": "Danish dessert with berries and cream"
+      },
+      "difficulty": "easy",
+      "cookTimeMinutes": 30,
+      "servings": 4,
+      "category": "Nordic Classics",
+      "tags": [
+        "danish",
+        "dessert",
+        "berries",
+        "summer"
+      ],
+      "allergens": [
+        "dairy"
+      ],
+      "ingredients": [
+        {
+          "name": {
+            "no": "Jordbær",
+            "en": "Strawberries"
+          },
+          "amount": 300,
+          "unit": {
+            "no": "gram",
+            "en": "g"
+          }
+        },
+        {
+          "name": {
+            "no": "Kirsebær",
+            "en": "Cherries"
+          },
+          "amount": 200,
+          "unit": {
+            "no": "gram",
+            "en": "g"
+          }
+        },
+        {
+          "name": {
+            "no": "Rabarber",
+            "en": "Rhubarb"
+          },
+          "amount": 300,
+          "unit": {
+            "no": "gram",
+            "en": "g"
+          }
+        },
+        {
+          "name": {
+            "no": "Sukker",
+            "en": "Sugar"
+          },
+          "amount": 100,
+          "unit": {
+            "no": "gram",
+            "en": "g"
+          }
+        },
+        {
+          "name": {
+            "no": "Vann",
+            "en": "Water"
+          },
+          "amount": 300,
+          "unit": {
+            "no": "ml",
+            "en": "ml"
+          }
+        },
+        {
+          "name": {
+            "no": "Stivelse (maiskorn)",
+            "en": "Cornstarch"
+          },
+          "amount": 2,
+          "unit": {
+            "no": "ss",
+            "en": "tbsp"
+          }
+        },
+        {
+          "name": {
+            "no": "Fløte",
+            "en": "Cream"
+          },
+          "amount": 300,
+          "unit": {
+            "no": "ml",
+            "en": "ml"
+          }
+        }
+      ],
+      "instructions": {
+        "no": [
+          "1. Kutt rabaraberen i biter.",
+          "2. Kok fruktene med vann og sukker i ca. 10 minutter.",
+          "3. Bland stivelsen med litt kaldt vann.",
+          "4. Tilsett stivelsespasta til det kokte frukten.",
+          "5. Rør godt og kok et minutt til for å la det stivne.",
+          "6. Sil blandingen hvis du ønsker en glatt tekstur.",
+          "7. Kjøl før servering.",
+          "8. Server i glass eller skål med kald fløte på toppen."
+        ],
+        "en": [
+          "1. Cut rhubarb into pieces.",
+          "2. Cook fruits with water and sugar for about 10 minutes.",
+          "3. Mix cornstarch with a little cold water.",
+          "4. Add starch paste to cooked fruit.",
+          "5. Stir well and cook one more minute to thicken.",
+          "6. Strain mixture if smooth texture is desired.",
+          "7. Chill before serving.",
+          "8. Serve in glass or bowl with cold cream on top."
+        ]
+      },
+      "packIcon": "❄️",
+      "time_minutes": 30,
+      "_original_pack": "recipes_db.json (moved from dinner set — miscategorized as a dinner main)"
+    },
+    {
+      "id": "nd_012",
+      "title": {
+        "no": "Søt-Suppe",
+        "en": "Sweet Fruit Soup"
+      },
+      "subtitle": {
+        "no": "Nordisk dessert-suppe med frukter",
+        "en": "Nordic dessert soup with fruit"
+      },
+      "difficulty": "easy",
+      "cookTimeMinutes": 30,
+      "servings": 4,
+      "category": "Nordic Classics",
+      "tags": [
+        "scandinavian",
+        "soup",
+        "dessert",
+        "fruit"
+      ],
+      "allergens": [],
+      "ingredients": [
+        {
+          "name": {
+            "no": "Tørket frukt (blandede)",
+            "en": "Dried fruit (mixed)"
+          },
+          "amount": 400,
+          "unit": {
+            "no": "gram",
+            "en": "g"
+          }
+        },
+        {
+          "name": {
+            "no": "Sukker",
+            "en": "Sugar"
+          },
+          "amount": 50,
+          "unit": {
+            "no": "gram",
+            "en": "g"
+          }
+        },
+        {
+          "name": {
+            "no": "Vann",
+            "en": "Water"
+          },
+          "amount": 1,
+          "unit": {
+            "no": "liter",
+            "en": "liter"
+          }
+        },
+        {
+          "name": {
+            "no": "Kanelstang",
+            "en": "Cinnamon stick"
+          },
+          "amount": 1,
+          "unit": {
+            "no": "stk",
+            "en": "piece"
+          }
+        },
+        {
+          "name": {
+            "no": "Nellik",
+            "en": "Cloves"
+          },
+          "amount": 3,
+          "unit": {
+            "no": "stk",
+            "en": "pieces"
+          }
+        },
+        {
+          "name": {
+            "no": "Sitron (saft og skall)",
+            "en": "Lemon (juice and zest)"
+          },
+          "amount": 1,
+          "unit": {
+            "no": "stk",
+            "en": "piece"
+          }
+        }
+      ],
+      "instructions": {
+        "no": [
+          "1. Kok tørket frukt i vann med sukker i 20 minutter.",
+          "2. Tilsett kanelstang, nellik og sitronskall.",
+          "3. Kok ytterligere 5 minutter.",
+          "4. Fjern kanelstang og nellik.",
+          "5. Tilsett sitrojus.",
+          "6. Server varmt eller kaldt etter smak.",
+          "7. Kan serveres som dessert-suppe eller brennevin."
+        ],
+        "en": [
+          "1. Boil dried fruit in water with sugar for 20 minutes.",
+          "2. Add cinnamon stick, cloves and lemon zest.",
+          "3. Cook another 5 minutes.",
+          "4. Remove cinnamon stick and cloves.",
+          "5. Add lemon juice.",
+          "6. Serve hot or cold to taste.",
+          "7. Can be served as dessert soup or as a compote."
+        ]
+      },
+      "packIcon": "❄️",
+      "time_minutes": 30,
+      "_original_pack": "recipes_db.json (moved from dinner set — miscategorized as a dinner main)"
+    },
+    {
+      "id": "nd_015",
+      "title": {
+        "no": "Serinakake",
+        "en": "Serina Cake"
+      },
+      "subtitle": {
+        "no": "Islandsk lagkake",
+        "en": "Icelandic layer cake"
+      },
+      "difficulty": "medium",
+      "cookTimeMinutes": 60,
+      "servings": 8,
+      "category": "Nordic Classics",
+      "tags": [
+        "icelandic",
+        "cake",
+        "layered"
+      ],
+      "allergens": [
+        "gluten",
+        "dairy",
+        "eggs"
+      ],
+      "ingredients": [
+        {
+          "name": {
+            "no": "Hvetemel",
+            "en": "Wheat flour"
+          },
+          "amount": 300,
+          "unit": {
+            "no": "gram",
+            "en": "g"
+          }
+        },
+        {
+          "name": {
+            "no": "Smør",
+            "en": "Butter"
+          },
+          "amount": 200,
+          "unit": {
+            "no": "gram",
+            "en": "g"
+          }
+        },
+        {
+          "name": {
+            "no": "Sukker",
+            "en": "Sugar"
+          },
+          "amount": 200,
+          "unit": {
+            "no": "gram",
+            "en": "g"
+          }
+        },
+        {
+          "name": {
+            "no": "Egg",
+            "en": "Eggs"
+          },
+          "amount": 3,
+          "unit": {
+            "no": "stk",
+            "en": "pieces"
+          }
+        },
+        {
+          "name": {
+            "no": "Bakepulver",
+            "en": "Baking powder"
+          },
+          "amount": 2,
+          "unit": {
+            "no": "ts",
+            "en": "tsp"
+          }
+        },
+        {
+          "name": {
+            "no": "Melk",
+            "en": "Milk"
+          },
+          "amount": 100,
+          "unit": {
+            "no": "ml",
+            "en": "ml"
+          }
+        },
+        {
+          "name": {
+            "no": "Syltetøy",
+            "en": "Jam"
+          },
+          "amount": 300,
+          "unit": {
+            "no": "gram",
+            "en": "g"
+          }
+        },
+        {
+          "name": {
+            "no": "Fløte (tykk)",
+            "en": "Cream (heavy)"
+          },
+          "amount": 500,
+          "unit": {
+            "no": "ml",
+            "en": "ml"
+          }
+        }
+      ],
+      "instructions": {
+        "no": [
+          "1. Lag to kaker: blend smør og sukker, visp inn egg, tilsett mel, bakepulver og melk.",
+          "2. Fordel i to bakeplater.",
+          "3. Bak på 180°C i ca. 25-30 minutter.",
+          "4. La kakene kjøle helt.",
+          "5. Spreik kaken horisontalt.",
+          "6. Bland syltetøy mellom lagene.",
+          "7. Visp fløten stivt og bruk som topping.",
+          "8. Dekorasjon med frukter eller konfekt."
+        ],
+        "en": [
+          "1. Make two cakes: cream butter and sugar, whisk in eggs, add flour, baking powder and milk.",
+          "2. Divide into two baking pans.",
+          "3. Bake at 180°C for about 25-30 minutes.",
+          "4. Let cakes cool completely.",
+          "5. Split cake horizontally.",
+          "6. Spread jam between layers.",
+          "7. Whip cream stiff and use as topping.",
+          "8. Decorate with fruit or candies."
+        ]
+      },
+      "packIcon": "❄️",
+      "time_minutes": 60,
+      "_original_pack": "recipes_db.json (moved from dinner set — miscategorized as a dinner main)"
+    },
+    {
+      "id": "hol_003",
+      "title": {
+        "no": "Risengrynssgrytt",
+        "en": "Rice Pudding"
+      },
+      "subtitle": {
+        "no": "Tradisjonell juledessert",
+        "en": "Traditional Christmas pudding"
+      },
+      "difficulty": "easy",
+      "cookTimeMinutes": 45,
+      "servings": 6,
+      "category": "Holiday Recipes",
+      "tags": [
+        "christmas",
+        "pudding",
+        "dessert",
+        "traditional"
+      ],
+      "allergens": [
+        "dairy"
+      ],
+      "ingredients": [
+        {
+          "name": {
+            "no": "Risengryns",
+            "en": "Short grain rice"
+          },
+          "amount": 200,
+          "unit": {
+            "no": "gram",
+            "en": "g"
+          }
+        },
+        {
+          "name": {
+            "no": "Melk",
+            "en": "Milk"
+          },
+          "amount": 1,
+          "unit": {
+            "no": "liter",
+            "en": "liter"
+          }
+        },
+        {
+          "name": {
+            "no": "Sukker",
+            "en": "Sugar"
+          },
+          "amount": 50,
+          "unit": {
+            "no": "gram",
+            "en": "g"
+          }
+        },
+        {
+          "name": {
+            "no": "Salt",
+            "en": "Salt"
+          },
+          "amount": 1,
+          "unit": {
+            "no": "ts",
+            "en": "tsp"
+          }
+        },
+        {
+          "name": {
+            "no": "Vaniljeekstrakt",
+            "en": "Vanilla extract"
+          },
+          "amount": 1,
+          "unit": {
+            "no": "ts",
+            "en": "tsp"
+          }
+        },
+        {
+          "name": {
+            "no": "Mandler (hakket)",
+            "en": "Almonds (chopped)"
+          },
+          "amount": 50,
+          "unit": {
+            "no": "gram",
+            "en": "g"
+          }
+        },
+        {
+          "name": {
+            "no": "Rosiner",
+            "en": "Raisins"
+          },
+          "amount": 75,
+          "unit": {
+            "no": "gram",
+            "en": "g"
+          }
+        },
+        {
+          "name": {
+            "no": "Fløte",
+            "en": "Cream"
+          },
+          "amount": 200,
+          "unit": {
+            "no": "ml",
+            "en": "ml"
+          }
+        }
+      ],
+      "instructions": {
+        "no": [
+          "1. Kok melk i en gryte.",
+          "2. Tilsett risen og salt, la det småkoke i 25-30 minutter.",
+          "3. Rør av og til så risen ikke setter seg på bunnen.",
+          "4. Når risen er myk, tilsett sukker og vaniljeekstrakt.",
+          "5. Tilsett mandler og rosiner.",
+          "6. La det kjøle.",
+          "7. Visp fløten og fold den inn like før servering.",
+          "8. Server med rød syltetøy eller jordbær-syltetøy."
+        ],
+        "en": [
+          "1. Boil milk in a pot.",
+          "2. Add rice and salt, let simmer 25-30 minutes.",
+          "3. Stir occasionally so rice doesn't stick to bottom.",
+          "4. When rice is soft, add sugar and vanilla extract.",
+          "5. Add almonds and raisins.",
+          "6. Let cool.",
+          "7. Whip cream and fold in just before serving.",
+          "8. Serve with red jam or strawberry jam."
+        ]
+      },
+      "packIcon": "🎄",
+      "time_minutes": 45,
+      "_original_pack": "recipes_db.json (moved from dinner set — miscategorized as a dinner main)"
+    },
+    {
+      "id": "hol_004",
+      "title": {
+        "no": "Julerollekake",
+        "en": "Christmas Roll Cake"
+      },
+      "subtitle": {
+        "no": "Norsk julerullet med fløte og jam",
+        "en": "Norwegian Christmas roll with cream and jam"
+      },
+      "difficulty": "medium",
+      "cookTimeMinutes": 60,
+      "servings": 8,
+      "category": "Holiday Recipes",
+      "tags": [
+        "christmas",
+        "cake",
+        "roll",
+        "festive"
+      ],
+      "allergens": [
+        "gluten",
+        "dairy",
+        "eggs"
+      ],
+      "ingredients": [
+        {
+          "name": {
+            "no": "Egg",
+            "en": "Eggs"
+          },
+          "amount": 4,
+          "unit": {
+            "no": "stk",
+            "en": "pieces"
+          }
+        },
+        {
+          "name": {
+            "no": "Sukker",
+            "en": "Sugar"
+          },
+          "amount": 100,
+          "unit": {
+            "no": "gram",
+            "en": "g"
+          }
+        },
+        {
+          "name": {
+            "no": "Hvetemel",
+            "en": "Wheat flour"
+          },
+          "amount": 100,
+          "unit": {
+            "no": "gram",
+            "en": "g"
+          }
+        },
+        {
+          "name": {
+            "no": "Bakepulver",
+            "en": "Baking powder"
+          },
+          "amount": 1,
+          "unit": {
+            "no": "ts",
+            "en": "tsp"
+          }
+        },
+        {
+          "name": {
+            "no": "Fløte (tykk)",
+            "en": "Cream (heavy)"
+          },
+          "amount": 400,
+          "unit": {
+            "no": "ml",
+            "en": "ml"
+          }
+        },
+        {
+          "name": {
+            "no": "Syltetøy (til fylling)",
+            "en": "Jam (for filling)"
+          },
+          "amount": 200,
+          "unit": {
+            "no": "gram",
+            "en": "g"
+          }
+        },
+        {
+          "name": {
+            "no": "Pudringssukker",
+            "en": "Powdered sugar"
+          },
+          "amount": 50,
+          "unit": {
+            "no": "gram",
+            "en": "g"
+          }
+        },
+        {
+          "name": {
+            "no": "Sukker (til pisket krem)",
+            "en": "Sugar (for whipped cream)"
+          },
+          "amount": 1,
+          "unit": {
+            "no": "ss",
+            "en": "tbsp"
+          }
+        }
+      ],
+      "instructions": {
+        "no": [
+          "1. Visp egg og sukker til det er luftig og lyst.",
+          "2. Bland mel og bakepulver, fold inn i eggeblandingen.",
+          "3. Hell på en bakeplate (ca. 30x40 cm) dekket med bakepapir.",
+          "4. Bak på 200°C i ca. 10-12 minutter, til kaken er gyllen og fjærer tilbake når du trykker lett på den.",
+          "5. Legg kaken ut på et nytt bakepapir mens det er varmt.",
+          "6. Spredt syltetøy på kaken.",
+          "7. Rull sammen mens den er varm.",
+          "8. Visp fløten med sukkeret til pisket krem.",
+          "9. Spredt fløte på hele rollen.",
+          "10. Dryss med melis.",
+          "11. Kjøl før servering."
+        ],
+        "en": [
+          "1. Whisk eggs and sugar until fluffy and pale.",
+          "2. Mix flour and baking powder, fold into egg mixture.",
+          "3. Spread on a baking tray (about 30x40cm/12x16in) lined with parchment.",
+          "4. Bake at 200°C for about 10-12 minutes, until the sponge is golden and springs back to the touch.",
+          "5. Turn cake out on new parchment while hot.",
+          "6. Spread jam on cake.",
+          "7. Roll together while hot.",
+          "8. Whip the cream with the sugar until whipped.",
+          "9. Spread cream on entire roll.",
+          "10. Dust with powdered sugar.",
+          "11. Chill before serving."
+        ]
+      },
+      "packIcon": "🎄",
+      "time_minutes": 60,
+      "_original_pack": "recipes_db.json (moved from dinner set — miscategorized as a dinner main)"
+    },
+    {
+      "id": "hol_010",
+      "title": {
+        "no": "Dessert: Sjokolade Mousse",
+        "en": "Dessert: Chocolate Mousse"
+      },
+      "subtitle": {
+        "no": "Elegant og lys sjokolade-mousse",
+        "en": "Elegant light chocolate mousse"
+      },
+      "difficulty": "easy",
+      "cookTimeMinutes": 30,
+      "servings": 4,
+      "category": "Holiday Recipes",
+      "tags": [
+        "dessert",
+        "chocolate",
+        "elegant",
+        "holiday"
+      ],
+      "allergens": [
+        "dairy",
+        "eggs"
+      ],
+      "ingredients": [
+        {
+          "name": {
+            "no": "Sjokolade (mørk)",
+            "en": "Chocolate (dark)"
+          },
+          "amount": 200,
+          "unit": {
+            "no": "gram",
+            "en": "g"
+          }
+        },
+        {
+          "name": {
+            "no": "Egg (eller pasteurisert)",
+            "en": "Eggs (or pasteurized)"
+          },
+          "amount": 4,
+          "unit": {
+            "no": "stk",
+            "en": "pieces"
+          }
+        },
+        {
+          "name": {
+            "no": "Fløte (tykk)",
+            "en": "Cream (heavy)"
+          },
+          "amount": 300,
+          "unit": {
+            "no": "ml",
+            "en": "ml"
+          }
+        },
+        {
+          "name": {
+            "no": "Sukker",
+            "en": "Sugar"
+          },
+          "amount": 50,
+          "unit": {
+            "no": "gram",
+            "en": "g"
+          }
+        },
+        {
+          "name": {
+            "no": "Kaffe (sterk)",
+            "en": "Coffee (strong)"
+          },
+          "amount": 2,
+          "unit": {
+            "no": "ss",
+            "en": "tbsp"
+          }
+        },
+        {
+          "name": {
+            "no": "Vaniljeekstrakt",
+            "en": "Vanilla extract"
+          },
+          "amount": 1,
+          "unit": {
+            "no": "ts",
+            "en": "tsp"
+          }
+        }
+      ],
+      "instructions": {
+        "no": [
+          "1. Smelt sjokoladen i en bolle over dampbad.",
+          "2. Del egg: eggeplommer i en bolle, egg-hviter i en annen.",
+          "3. Visp eggeplommer med sukker til det er kremete.",
+          "4. Fold in smeltet sjokolade.",
+          "5. Tilsett kaffe og vaniljeekstrakt.",
+          "6. Visp egg-hviter stivt og fold forsiktig inn.",
+          "7. Visp fløten stivt og fold forsiktig inn.",
+          "8. Fordel i glass eller skåler.",
+          "9. Kjøl minst 2 timer.",
+          "10. Server med kakaopulver eller sjokoladeflak."
+        ],
+        "en": [
+          "1. Melt chocolate in a bowl over double boiler.",
+          "2. Separate eggs: yolks in one bowl, whites in another.",
+          "3. Whisk yolks with sugar until creamy.",
+          "4. Fold in melted chocolate.",
+          "5. Add coffee and vanilla extract.",
+          "6. Beat egg whites stiff and fold in carefully.",
+          "7. Whip cream stiff and fold in carefully.",
+          "8. Divide into glasses or bowls.",
+          "9. Chill at least 2 hours.",
+          "10. Serve with cocoa powder or chocolate flakes."
+        ]
+      },
+      "packIcon": "🎄",
+      "time_minutes": 30,
+      "_original_pack": "recipes_db.json (moved from dinner set — miscategorized as a dinner main)"
+    },
+    {
+      "id": "hol_011",
+      "title": {
+        "no": "Juletradisjon: Pepper Nuts",
+        "en": "Christmas Tradition: Pepper Nuts"
+      },
+      "subtitle": {
+        "no": "Tradisjonelle små krydderkaker",
+        "en": "Traditional small spice cookies"
+      },
+      "difficulty": "easy",
+      "cookTimeMinutes": 90,
+      "servings": 30,
+      "category": "Holiday Recipes",
+      "tags": [
+        "christmas",
+        "cookies",
+        "spice",
+        "traditional"
+      ],
+      "allergens": [
+        "gluten"
+      ],
+      "ingredients": [
+        {
+          "name": {
+            "no": "Hvetemel",
+            "en": "Wheat flour"
+          },
+          "amount": 250,
+          "unit": {
+            "no": "gram",
+            "en": "g"
+          }
+        },
+        {
+          "name": {
+            "no": "Smør",
+            "en": "Butter"
+          },
+          "amount": 100,
+          "unit": {
+            "no": "gram",
+            "en": "g"
+          }
+        },
+        {
+          "name": {
+            "no": "Brunsukkert",
+            "en": "Brown sugar"
+          },
+          "amount": 150,
+          "unit": {
+            "no": "gram",
+            "en": "g"
+          }
+        },
+        {
+          "name": {
+            "no": "Egg",
+            "en": "Eggs"
+          },
+          "amount": 2,
+          "unit": {
+            "no": "stk",
+            "en": "pieces"
+          }
+        },
+        {
+          "name": {
+            "no": "Anise-frø",
+            "en": "Anise seeds"
+          },
+          "amount": 1,
+          "unit": {
+            "no": "ts",
+            "en": "tsp"
+          }
+        },
+        {
+          "name": {
+            "no": "Kanelstang (pulver)",
+            "en": "Cinnamon (powder)"
+          },
+          "amount": 1,
+          "unit": {
+            "no": "ts",
+            "en": "tsp"
+          }
+        },
+        {
+          "name": {
+            "no": "Pepper (sort, malt)",
+            "en": "Black pepper (ground)"
+          },
+          "amount": 0.5,
+          "unit": {
+            "no": "ts",
+            "en": "tsp"
+          }
+        },
+        {
+          "name": {
+            "no": "Nellik (pulver)",
+            "en": "Cloves (powder)"
+          },
+          "amount": 0.5,
+          "unit": {
+            "no": "ts",
+            "en": "tsp"
+          }
+        }
+      ],
+      "instructions": {
+        "no": [
+          "1. Blend smør og brunsukkert.",
+          "2. Visp inn egg.",
+          "3. Bland mel, anise-frø, kanel, pepper og nellik.",
+          "4. Tilsett til smørblanden.",
+          "5. Form små kuler.",
+          "6. Legg på en bakeplatt.",
+          "7. Bak på 170°C i ca. 10-12 minutter.",
+          "8. La dem kjøle på pannen før de flyttes.",
+          "9. Store i en hermetisk beholder."
+        ],
+        "en": [
+          "1. Cream butter and brown sugar.",
+          "2. Whisk in eggs.",
+          "3. Mix flour, anise seeds, cinnamon, pepper and cloves.",
+          "4. Add to butter mixture.",
+          "5. Form small balls.",
+          "6. Place on baking sheet.",
+          "7. Bake at 170°C for about 10-12 minutes.",
+          "8. Let cool on pan before moving.",
+          "9. Store in an airtight container."
+        ]
+      },
+      "packIcon": "🎄",
+      "time_minutes": 90,
+      "_original_pack": "recipes_db.json (moved from dinner set — miscategorized as a dinner main)"
+    },
+    {
+      "id": "hol_012",
+      "title": {
+        "no": "Julebakst: Gingerbread House",
+        "en": "Christmas Baking: Gingerbread House"
+      },
+      "subtitle": {
+        "no": "Tradisjonell leikateklubb",
+        "en": "Traditional gingerbread house"
+      },
+      "difficulty": "hard",
+      "cookTimeMinutes": 240,
+      "servings": 8,
+      "category": "Holiday Recipes",
+      "tags": [
+        "christmas",
+        "gingerbread",
+        "building",
+        "festive"
+      ],
+      "allergens": [
+        "gluten",
+        "dairy",
+        "eggs"
+      ],
+      "ingredients": [
+        {
+          "name": {
+            "no": "Hvetemel",
+            "en": "Wheat flour"
+          },
+          "amount": 500,
+          "unit": {
+            "no": "gram",
+            "en": "g"
+          }
+        },
+        {
+          "name": {
+            "no": "Smør",
+            "en": "Butter"
+          },
+          "amount": 200,
+          "unit": {
+            "no": "gram",
+            "en": "g"
+          }
+        },
+        {
+          "name": {
+            "no": "Brunsukkert",
+            "en": "Brown sugar"
+          },
+          "amount": 200,
+          "unit": {
+            "no": "gram",
+            "en": "g"
+          }
+        },
+        {
+          "name": {
+            "no": "Egg",
+            "en": "Eggs"
+          },
+          "amount": 2,
+          "unit": {
+            "no": "stk",
+            "en": "pieces"
+          }
+        },
+        {
+          "name": {
+            "no": "Ingefær (malt)",
+            "en": "Ginger (ground)"
+          },
+          "amount": 2,
+          "unit": {
+            "no": "ts",
+            "en": "tsp"
+          }
+        },
+        {
+          "name": {
+            "no": "Kanel",
+            "en": "Cinnamon"
+          },
+          "amount": 2,
+          "unit": {
+            "no": "ts",
+            "en": "tsp"
+          }
+        },
+        {
+          "name": {
+            "no": "Nellik (malt)",
+            "en": "Cloves (ground)"
+          },
+          "amount": 1,
+          "unit": {
+            "no": "ts",
+            "en": "tsp"
+          }
+        },
+        {
+          "name": {
+            "no": "Glasur (til dekorasjon)",
+            "en": "Icing (for decoration)"
+          },
+          "amount": 500,
+          "unit": {
+            "no": "gram",
+            "en": "g"
+          }
+        },
+        {
+          "name": {
+            "no": "Godteri (til dekorasjon)",
+            "en": "Candies (for decoration)"
+          },
+          "amount": 200,
+          "unit": {
+            "no": "gram",
+            "en": "g"
+          }
+        }
+      ],
+      "instructions": {
+        "no": [
+          "1. Blend smør og brunsukkert.",
+          "2. Visp inn egg.",
+          "3. Bland mel, ingefær, kanel og nellik.",
+          "4. Tilsett tørre ingredienser til smørblanden.",
+          "5. La deigen kjøle i minst 1 time.",
+          "6. Rull ut deigen på bakepapir.",
+          "7. Skjær hus-delene (vegger, tak, dør, vinduer) ved hjelp av en papirmal/skjæremønster.",
+          "8. Bak på 180°C i ca. 10-12 minutter.",
+          "9. La delene kjøle helt.",
+          "10. Bruk hvit glasur (i en sprøytepose) til å samle og dekorere huset.",
+          "11. Dekoré med godteri og andre detaljer.",
+          "12. La glasuren herdes før servering."
+        ],
+        "en": [
+          "1. Cream butter and brown sugar.",
+          "2. Whisk in eggs.",
+          "3. Mix flour, ginger, cinnamon and cloves.",
+          "4. Add dry ingredients to butter mixture.",
+          "5. Let dough cool for at least 1 hour.",
+          "6. Roll out dough on parchment paper.",
+          "7. Cut house pieces (walls, roof, door, windows) using a paper template/pattern.",
+          "8. Bake at 180°C for about 10-12 minutes.",
+          "9. Let pieces cool completely.",
+          "10. Use white icing (in a piping bag) to assemble and decorate the house.",
+          "11. Decorate with candies and other details.",
+          "12. Let icing harden before serving."
+        ]
+      },
+      "packIcon": "🎄",
+      "time_minutes": 240,
+      "_original_pack": "recipes_db.json (moved from dinner set — miscategorized as a dinner main)"
+    },
+    {
+      "id": "nd_011",
+      "title": {
+        "no": "Kransekake",
+        "en": "Kransekake"
+      },
+      "subtitle": {
+        "no": "Skandinavisk festkake med mands og rom",
+        "en": "Scandinavian celebration cake with almond and rum"
+      },
+      "difficulty": "hard",
+      "cookTimeMinutes": 120,
+      "servings": 10,
+      "category": "Nordic Classics",
+      "tags": [
+        "scandinavian",
+        "cake",
+        "celebration"
+      ],
+      "allergens": [
+        "nuts",
+        "dairy",
+        "eggs"
+      ],
+      "ingredients": [
+        {
+          "name": {
+            "no": "Mandelmel",
+            "en": "Almond flour"
+          },
+          "amount": 300,
+          "unit": {
+            "no": "gram",
+            "en": "g"
+          }
+        },
+        {
+          "name": {
+            "no": "Egg",
+            "en": "Eggs"
+          },
+          "amount": 5,
+          "unit": {
+            "no": "stk",
+            "en": "pieces"
+          }
+        },
+        {
+          "name": {
+            "no": "Sukker (puddringssukker)",
+            "en": "Sugar (powdered)"
+          },
+          "amount": 300,
+          "unit": {
+            "no": "gram",
+            "en": "g"
+          }
+        },
+        {
+          "name": {
+            "no": "Rom eller likør",
+            "en": "Rum or liqueur"
+          },
+          "amount": 3,
+          "unit": {
+            "no": "ss",
+            "en": "tbsp"
+          }
+        },
+        {
+          "name": {
+            "no": "Sitronskall eller vaniljeekstrakt",
+            "en": "Zest or vanilla"
+          },
+          "amount": 1,
+          "unit": {
+            "no": "ts",
+            "en": "tsp"
+          }
+        },
+        {
+          "name": {
+            "no": "Sjokolade (til dekorasjon)",
+            "en": "Chocolate (for decoration)"
+          },
+          "amount": 100,
+          "unit": {
+            "no": "gram",
+            "en": "g"
+          }
+        }
+      ],
+      "instructions": {
+        "no": [
+          "1. Visp egg og sukker til det er luftig og lyst.",
+          "2. Fold in mandelmel.",
+          "3. Tilsett rom og vaniljeekstrakt.",
+          "4. Fordel deigen i forskjellige sirkulære ringer. Krever et sett kransekakeformer (graderte ringformer).",
+          "5. Bak på 175°C i ca. 10-12 minutter per ring.",
+          "6. La ringene kjøle helt.",
+          "7. Stable ringene på hverandre med de største på bunnen.",
+          "8. Dekorér toppen med smeltet sjokolade og små flagg.",
+          "9. Serve som en klassisk skandinavisk festkake."
+        ],
+        "en": [
+          "1. Whisk eggs and sugar until fluffy and pale.",
+          "2. Fold in almond flour.",
+          "3. Add rum and vanilla extract.",
+          "4. Divide dough into different circular rings. Requires a set of kransekake ring molds (graduated rings).",
+          "5. Bake at 175°C for about 10-12 minutes per ring.",
+          "6. Let rings cool completely.",
+          "7. Stack rings on top of each other with largest at bottom.",
+          "8. Decorate top with melted chocolate and small flags.",
+          "9. Serve as a classic Scandinavian celebration cake."
+        ]
+      },
+      "packIcon": "❄️",
+      "time_minutes": 120,
+      "_original_pack": "recipes_db.json (moved from dinner set - dessert cake, miscategorized)"
+    },
+    {
+      "id": "nd_077",
+      "title": {
+        "no": "Frøsnapper",
+        "en": "Seed Snaps"
+      },
+      "subtitle": {
+        "no": "Sprø kjeks med sesam og frø",
+        "en": "Crispy cookies with sesame and seeds"
+      },
+      "difficulty": "easy",
+      "cookTimeMinutes": 25,
+      "servings": 20,
+      "category": "Light Meals",
+      "tags": [
+        "cookies",
+        "seeds",
+        "crispy",
+        "quick",
+        "cuisine:nordic"
+      ],
+      "allergens": [
+        "wheat",
+        "sesame",
+        "nuts"
+      ],
+      "ingredients": [
+        {
+          "name": {
+            "no": "Mel",
+            "en": "Flour"
+          },
+          "amount": 200,
+          "unit": {
+            "no": "gram",
+            "en": "g"
+          }
+        },
+        {
+          "name": {
+            "no": "Smør",
+            "en": "Butter"
+          },
+          "amount": 100,
+          "unit": {
+            "no": "gram",
+            "en": "g"
+          }
+        },
+        {
+          "name": {
+            "no": "Sukker",
+            "en": "Sugar"
+          },
+          "amount": 50,
+          "unit": {
+            "no": "gram",
+            "en": "g"
+          }
+        },
+        {
+          "name": {
+            "no": "Sesamfrø",
+            "en": "Sesame seeds"
+          },
+          "amount": 50,
+          "unit": {
+            "no": "gram",
+            "en": "g"
+          }
+        },
+        {
+          "name": {
+            "no": "Solsikkekjerner",
+            "en": "Sunflower seeds"
+          },
+          "amount": 40,
+          "unit": {
+            "no": "gram",
+            "en": "g"
+          }
+        },
+        {
+          "name": {
+            "no": "Salt",
+            "en": "Salt"
+          },
+          "amount": 2,
+          "unit": {
+            "no": "gram",
+            "en": "g"
+          }
+        }
+      ],
+      "instructions": {
+        "no": [
+          "1. Bland smør og sukker",
+          "2. Tilsett mel, sesamfrø, solsikkekjerner og salt",
+          "3. Former små baller",
+          "4. Plasser på bakepapir og flat dem",
+          "5. Bak på 180°C i 12-15 minutter"
+        ],
+        "en": [
+          "1. Mix butter and sugar",
+          "2. Add flour, sesame seeds, sunflower seeds and salt",
+          "3. Form small balls",
+          "4. Place on baking paper and flatten",
+          "5. Bake at 180°C for 12-15 minutes"
+        ]
+      },
+      "_original_pack": "pack_other.json (moved from dinner set - sweet cracker/snack, miscategorized)"
     }
   ]
 }

@@ -10,7 +10,7 @@
   },
   "packImage": "🍽️",
   "packColor": "#999999",
-  "recipeCount": 18,
+  "recipeCount": 14,
   "estimatedCookTime": "varies",
   "difficulty": "varies",
   "recipes": [
@@ -103,6 +103,17 @@
             "no": "ml",
             "en": "ml"
           }
+        },
+        {
+          "name": {
+            "no": "Grovt brød",
+            "en": "Rye bread"
+          },
+          "amount": 12,
+          "unit": {
+            "no": "skiver",
+            "en": "slices"
+          }
         }
       ],
       "instructions": {
@@ -112,7 +123,8 @@
           "3. Lag en marinade med karry, sukker, eddik og vann",
           "4. Lag lag av sild og løk i en glassbeholder",
           "5. Helle marinade over",
-          "6. La marinere i minst 24 timer før servering"
+          "6. La marinere i minst 24 timer før servering",
+          "7. Server sildesalaten kald på skiver av grovt brød"
         ],
         "en": [
           "1. Cut herring into pieces",
@@ -120,7 +132,8 @@
           "3. Make a marinade with curry, sugar, vinegar and water",
           "4. Layer herring and onion in a glass container",
           "5. Pour marinade over",
-          "6. Let marinate for at least 24 hours before serving"
+          "6. Let marinate for at least 24 hours before serving",
+          "7. Serve the curried herring cold on slices of rye bread"
         ]
       }
     },
@@ -217,13 +230,13 @@
         },
         {
           "name": {
-            "no": "Salt og krydder",
-            "en": "Salt and spices"
+            "no": "Salt, allehånde og muskatnøtt",
+            "en": "Salt, allspice and nutmeg"
           },
           "amount": 1,
           "unit": {
-            "no": "porsjon",
-            "en": "portion"
+            "no": "ts salt, 0.5 ts allehånde, 0.25 ts muskat",
+            "en": "tsp salt, 0.5 tsp allspice, 0.25 tsp nutmeg"
           }
         }
       ],
@@ -231,20 +244,22 @@
         "no": [
           "1. Hakk lunge og lever",
           "2. Sauté finhakket løk",
-          "3. Bland alle ingrediensene",
-          "4. Hent i et fettlinjert brødform",
-          "5. Steik i vannbad på 175°C i 50-60 minutter",
-          "6. La kjøle",
-          "7. Server kaldt eller varmt"
+          "3. Bland alle ingrediensene med salt, allehånde og muskatnøtt",
+          "4. Hell blandingen i en fettlinjert brødform (ca. 20x10 cm)",
+          "5. Stek i vannbad i ovnen på 175°C i 50-60 minutter, med vann som når halvveis opp langs brødformen",
+          "6. Pâteen er ferdig når den er fast i midten og en kniv stukket i midten kommer ut ren",
+          "7. La kjøle",
+          "8. Server kaldt eller varmt"
         ],
         "en": [
           "1. Chop lung and liver",
           "2. Sauté finely chopped onion",
-          "3. Mix all ingredients",
-          "4. Place in a fat-lined loaf pan",
-          "5. Bake in water bath at 175°C for 50-60 minutes",
-          "6. Cool",
-          "7. Serve cold or warm"
+          "3. Mix all ingredients with salt, allspice and nutmeg",
+          "4. Pour mixture into a fat-lined loaf pan (approx. 20x10cm)",
+          "5. Bake in an oven water bath at 175°C for 50-60 minutes, with water halfway up the sides of the loaf pan",
+          "6. The pâté is done when it is firm in the center and a knife inserted in the center comes out clean",
+          "7. Cool",
+          "8. Serve cold or warm"
         ]
       }
     },
@@ -353,6 +368,17 @@
             "no": "ts",
             "en": "tsp"
           }
+        },
+        {
+          "name": {
+            "no": "Blandet grønn salat",
+            "en": "Mixed green salad"
+          },
+          "amount": 200,
+          "unit": {
+            "no": "gram",
+            "en": "g"
+          }
         }
       ],
       "instructions": {
@@ -363,7 +389,8 @@
           "4. Smelt smør i en stor stekepanne på middels-høy varme.",
           "5. Stek schnitzlene 2-3 minutter på hver side til de er gyldenbrune og gjennomstekt.",
           "6. Legg dem på tørkepapir for å fjerne overflødig fett.",
-          "7. Server med sitronskiver og potetsalat."
+          "7. Vend salaten med litt olje, eddik, salt og pepper rett før servering.",
+          "8. Server med sitronskiver, potetsalat og den friske salaten."
         ],
         "en": [
           "1. Pound the cutlets thin between sheets of plastic wrap using a meat mallet.",
@@ -372,7 +399,8 @@
           "4. Melt butter in a large frying pan over medium-high heat.",
           "5. Fry the schnitzels 2-3 minutes per side until golden brown and cooked through.",
           "6. Place them on paper towels to remove excess fat.",
-          "7. Serve with lemon wedges and potato salad."
+          "7. Toss the salad greens with a little oil, vinegar, salt and pepper just before serving.",
+          "8. Serve with lemon wedges, potato salad and the fresh salad."
         ]
       }
     },
@@ -471,7 +499,7 @@
       ],
       "instructions": {
         "no": [
-          "1. Koke poteter til de er møre, serv varme",
+          "1. Skrell poteter og kutt i jevne biter, kok i saltet vann i 15-20 minutter til møre, serv varme",
           "2. Skjær ost i tynne skiver",
           "3. Bruk en raclette-maskin eller en ovn til å smelte osten",
           "4. Kjørr av smelta ost på potetene eller på tallerken",
@@ -479,7 +507,7 @@
           "6. Gjenta prosessen for flere omganger"
         ],
         "en": [
-          "1. Boil potatoes until tender, serve hot",
+          "1. Peel and cut potatoes into even pieces, boil in salted water 15-20 minutes until tender, serve hot",
           "2. Cut cheese into thin slices",
           "3. Use a raclette machine or oven to melt the cheese",
           "4. Scrape melted cheese onto potatoes or plate",
@@ -491,11 +519,11 @@
     {
       "id": "eu_081",
       "title": {
-        "no": "Sveitsisk Ostegrateng",
+        "no": "Sveitsisk Ostefondue",
         "en": "Swiss Cheese Fondue"
       },
       "subtitle": {
-        "no": "Smelta ost med brød",
+        "no": "Smelta ost med brød til dypping",
         "en": "Melted cheese with bread"
       },
       "difficulty": "easy",
@@ -727,6 +755,28 @@
             "no": "etter smak",
             "en": "to taste"
           }
+        },
+        {
+          "name": {
+            "no": "Erter",
+            "en": "Peas"
+          },
+          "amount": 250,
+          "unit": {
+            "no": "gram",
+            "en": "g"
+          }
+        },
+        {
+          "name": {
+            "no": "Smør (til ertene)",
+            "en": "Butter (for the peas)"
+          },
+          "amount": 20,
+          "unit": {
+            "no": "gram",
+            "en": "g"
+          }
         }
       ],
       "instructions": {
@@ -738,7 +788,8 @@
           "5. Varm smør i en stekepanne",
           "6. Drypp små mengder deigen og flat dem til tynne pannekaker",
           "7. Steak 3-4 minutter på hver side til gyldne",
-          "8. Serv varmt med sennep eller fløte"
+          "8. Kok ertene i lettsaltet vann i 3-4 minutter og vend dem i smør",
+          "9. Serv varmt med sennep eller fløte og de smørdampede ertene"
         ],
         "en": [
           "1. Mash cooked potato",
@@ -748,7 +799,8 @@
           "5. Heat butter in a skillet",
           "6. Drop small amounts of batter and flatten to thin pancakes",
           "7. Fry 3-4 minutes on each side until golden",
-          "8. Serve hot with mustard or cream"
+          "8. Boil the peas in lightly salted water for 3-4 minutes and toss with butter",
+          "9. Serve hot with mustard or cream and the buttered peas"
         ]
       }
     },
@@ -873,9 +925,9 @@
           "3. Hakk løk, tilsett spinat, feta, egg, dill og persille",
           "4. Krydre med salt og pepper",
           "5. Smelt smør",
-          "6. Lag lag av fillo-deig med smør mellom",
+          "6. Smør en ildfast form (ca. 23x33 cm) og legg 6-8 ark fillo-deig i bunnen, pensle hvert ark med smør",
           "7. Fordel spinatfyllinge på deigen",
-          "8. Leg dekk av fillo-deig med smør",
+          "8. Dekk med 6-8 ark fillo-deig på toppen, pensle hvert ark med smør",
           "9. Bak 35-40 minutter til gyllene",
           "10. La det kjøle seg litt før servering"
         ],
@@ -885,9 +937,9 @@
           "3. Chop onion, add spinach, feta, eggs, dill and parsley",
           "4. Season with salt and pepper",
           "5. Melt butter",
-          "6. Make layers of phyllo dough with butter between",
+          "6. Butter a baking dish (approx. 23x33cm) and layer 6-8 sheets of phyllo on the bottom, brushing each sheet with butter",
           "7. Spread spinach filling on dough",
-          "8. Top with phyllo dough layers with butter",
+          "8. Top with 6-8 sheets of phyllo, brushing each sheet with butter",
           "9. Bake 35-40 minutes until golden",
           "10. Let cool slightly before serving"
         ]
@@ -1026,11 +1078,11 @@
           "3. Knus poteter og bland med ost og løk",
           "4. Krydre fylling med salt og pepper",
           "5. Rull ut deigen tynn",
-          "6. Kutt sirkler med glass",
+          "6. Kutt sirkler med glass (ca. 8 cm i diameter)",
           "7. Legg 1 tbsp fylling på hver sirkel",
           "8. Fold og press kant",
           "9. Kok i saltet vann til de flyter og noen sekunder mer",
-          "10. Serv med smør og sjenøtt eller krem"
+          "10. Serv med smør og rømme eller krem"
         ],
         "en": [
           "1. Make dough from flour, eggs, salt and water",
@@ -1038,127 +1090,11 @@
           "3. Mash potatoes and mix with cheese and onion",
           "4. Season filling with salt and pepper",
           "5. Roll out dough thin",
-          "6. Cut circles with glass",
+          "6. Cut circles with glass (approx. 8cm diameter)",
           "7. Place 1 tbsp filling on each circle",
           "8. Fold and press edge",
           "9. Boil in salted water until they float and a few seconds more",
           "10. Serve with butter and sour cream or cream"
-        ]
-      }
-    },
-    {
-      "id": "nd_009",
-      "title": {
-        "no": "Janteloven Brød",
-        "en": "Jante Law Bread"
-      },
-      "subtitle": {
-        "no": "Skandinavisk tradisjonelt brød",
-        "en": "Scandinavian traditional bread"
-      },
-      "difficulty": "medium",
-      "cookTimeMinutes": 240,
-      "servings": 2,
-      "category": "Light Meals",
-      "tags": [
-        "scandinavian",
-        "bread",
-        "traditional",
-        "cuisine:nordic"
-      ],
-      "allergens": [
-        "gluten"
-      ],
-      "ingredients": [
-        {
-          "name": {
-            "no": "Rugmel",
-            "en": "Rye flour"
-          },
-          "amount": 300,
-          "unit": {
-            "no": "gram",
-            "en": "g"
-          }
-        },
-        {
-          "name": {
-            "no": "Hvetemel",
-            "en": "Wheat flour"
-          },
-          "amount": 200,
-          "unit": {
-            "no": "gram",
-            "en": "g"
-          }
-        },
-        {
-          "name": {
-            "no": "Gjær",
-            "en": "Yeast"
-          },
-          "amount": 25,
-          "unit": {
-            "no": "gram",
-            "en": "g"
-          }
-        },
-        {
-          "name": {
-            "no": "Vann",
-            "en": "Water"
-          },
-          "amount": 350,
-          "unit": {
-            "no": "ml",
-            "en": "ml"
-          }
-        },
-        {
-          "name": {
-            "no": "Salt",
-            "en": "Salt"
-          },
-          "amount": 1,
-          "unit": {
-            "no": "ts",
-            "en": "tsp"
-          }
-        },
-        {
-          "name": {
-            "no": "Honning (valgfritt)",
-            "en": "Honey (optional)"
-          },
-          "amount": 1,
-          "unit": {
-            "no": "ss",
-            "en": "tbsp"
-          }
-        }
-      ],
-      "instructions": {
-        "no": [
-          "1. Bland rugmel, hvetemel og salt.",
-          "2. Løs gjæren i lunkken vann.",
-          "3. Bland gjærblandingen med melblanden.",
-          "4. Trill deigen godt i 10 minutter.",
-          "5. La deigen heve i 2-3 timer under et handklæ.",
-          "6. Form til brødboller eller flat brød.",
-          "7. La det heve i ytterligere 1 time.",
-          "8. Bak på 200°C i 35-40 minutter.",
-          "9. Brødet skal være gyllent brunt når det er ferdig."
-        ],
-        "en": [
-          "1. Mix rye flour, wheat flour and salt.",
-          "2. Dissolve yeast in lukewarm water.",
-          "3. Mix yeast mixture with flour mixture.",
-          "4. Knead dough well for 10 minutes.",
-          "5. Let dough rise 2-3 hours under towel.",
-          "6. Shape into bread rolls or flat bread.",
-          "7. Let rise another 1 hour.",
-          "8. Bake at 200°C for 35-40 minutes.",
-          "9. Bread should be golden brown when done."
         ]
       }
     },
@@ -1268,7 +1204,7 @@
       ],
       "instructions": {
         "no": [
-          "1. Forvarm stekeovnen til 200°C og smør en ildfast form.",
+          "1. Forvarm stekeovnen til 200°C og smør en ildfast form (ca. 2-2,5 liter).",
           "2. Stek løken lett i smør til den er blank, uten å bli brun.",
           "3. Legg lag av potetstaver, løk og ansjosfileter etter tur i formen, og avslutt med et lag poteter.",
           "4. Bland kremfløte og melk og hell over grateng-en til den nesten dekker potetene.",
@@ -1277,381 +1213,13 @@
           "7. La gratengen stå noen minutter før servering."
         ],
         "en": [
-          "1. Preheat the oven to 200°C and butter an ovenproof dish.",
+          "1. Preheat the oven to 200°C and butter an ovenproof dish (approx. 2-2.5L/9x13in).",
           "2. Lightly sauté the onion in butter until translucent, without browning it.",
           "3. Layer the potato strips, onion and anchovy fillets in turns in the dish, finishing with a layer of potatoes.",
           "4. Mix the cream and milk and pour over the casserole until it almost covers the potatoes.",
           "5. Sprinkle breadcrumbs and a few dabs of butter on top.",
           "6. Bake for 50-60 minutes until the potatoes are tender and the top is golden.",
           "7. Let the casserole rest a few minutes before serving."
-        ]
-      }
-    },
-    {
-      "id": "nd_077",
-      "title": {
-        "no": "Frøsnapper",
-        "en": "Seed Snaps"
-      },
-      "subtitle": {
-        "no": "Sprø kjeks med sesam og frø",
-        "en": "Crispy cookies with sesame and seeds"
-      },
-      "difficulty": "easy",
-      "cookTimeMinutes": 25,
-      "servings": 20,
-      "category": "Light Meals",
-      "tags": [
-        "cookies",
-        "seeds",
-        "crispy",
-        "quick",
-        "cuisine:nordic"
-      ],
-      "allergens": [
-        "wheat",
-        "sesame",
-        "nuts"
-      ],
-      "ingredients": [
-        {
-          "name": {
-            "no": "Mel",
-            "en": "Flour"
-          },
-          "amount": 200,
-          "unit": {
-            "no": "gram",
-            "en": "g"
-          }
-        },
-        {
-          "name": {
-            "no": "Smør",
-            "en": "Butter"
-          },
-          "amount": 100,
-          "unit": {
-            "no": "gram",
-            "en": "g"
-          }
-        },
-        {
-          "name": {
-            "no": "Sukker",
-            "en": "Sugar"
-          },
-          "amount": 50,
-          "unit": {
-            "no": "gram",
-            "en": "g"
-          }
-        },
-        {
-          "name": {
-            "no": "Sesamfrø",
-            "en": "Sesame seeds"
-          },
-          "amount": 50,
-          "unit": {
-            "no": "gram",
-            "en": "g"
-          }
-        },
-        {
-          "name": {
-            "no": "Solsikkekjerner",
-            "en": "Sunflower seeds"
-          },
-          "amount": 40,
-          "unit": {
-            "no": "gram",
-            "en": "g"
-          }
-        },
-        {
-          "name": {
-            "no": "Salt",
-            "en": "Salt"
-          },
-          "amount": 2,
-          "unit": {
-            "no": "gram",
-            "en": "g"
-          }
-        }
-      ],
-      "instructions": {
-        "no": [
-          "1. Bland smør og sukker",
-          "2. Tilsett mel, sesamfrø, solsikkekjerner og salt",
-          "3. Former små baller",
-          "4. Plasser på bakepapir og flat dem",
-          "5. Bak på 180°C i 12-15 minutter"
-        ],
-        "en": [
-          "1. Mix butter and sugar",
-          "2. Add flour, sesame seeds, sunflower seeds and salt",
-          "3. Form small balls",
-          "4. Place on baking paper and flatten",
-          "5. Bake at 180°C for 12-15 minutes"
-        ]
-      }
-    },
-    {
-      "id": "hol_006",
-      "title": {
-        "no": "Påskebrød (Panartonone)",
-        "en": "Easter Bread"
-      },
-      "subtitle": {
-        "no": "Italiensk påske-panettone",
-        "en": "Italian Easter panettone"
-      },
-      "difficulty": "hard",
-      "cookTimeMinutes": 240,
-      "servings": 8,
-      "category": "Light Meals",
-      "tags": [
-        "easter",
-        "bread",
-        "holiday",
-        "italian",
-        "cuisine:italian"
-      ],
-      "allergens": [
-        "gluten",
-        "dairy",
-        "eggs",
-        "nuts"
-      ],
-      "ingredients": [
-        {
-          "name": {
-            "no": "Mel",
-            "en": "Flour"
-          },
-          "amount": 500,
-          "unit": {
-            "no": "gram",
-            "en": "g"
-          }
-        },
-        {
-          "name": {
-            "no": "Gjær",
-            "en": "Yeast"
-          },
-          "amount": 50,
-          "unit": {
-            "no": "gram",
-            "en": "g"
-          }
-        },
-        {
-          "name": {
-            "no": "Sukker",
-            "en": "Sugar"
-          },
-          "amount": 200,
-          "unit": {
-            "no": "gram",
-            "en": "g"
-          }
-        },
-        {
-          "name": {
-            "no": "Egg",
-            "en": "Eggs"
-          },
-          "amount": 4,
-          "unit": {
-            "no": "stk",
-            "en": "pieces"
-          }
-        },
-        {
-          "name": {
-            "no": "Smør",
-            "en": "Butter"
-          },
-          "amount": 200,
-          "unit": {
-            "no": "gram",
-            "en": "g"
-          }
-        },
-        {
-          "name": {
-            "no": "Rosiner",
-            "en": "Raisins"
-          },
-          "amount": 300,
-          "unit": {
-            "no": "gram",
-            "en": "g"
-          }
-        },
-        {
-          "name": {
-            "no": "Candita frukter",
-            "en": "Candied fruits"
-          },
-          "amount": 150,
-          "unit": {
-            "no": "gram",
-            "en": "g"
-          }
-        },
-        {
-          "name": {
-            "no": "Mandler (hele)",
-            "en": "Almonds (whole)"
-          },
-          "amount": 100,
-          "unit": {
-            "no": "gram",
-            "en": "g"
-          }
-        },
-        {
-          "name": {
-            "no": "Vaniljeekstrakt",
-            "en": "Vanilla extract"
-          },
-          "amount": 1,
-          "unit": {
-            "no": "ts",
-            "en": "tsp"
-          }
-        },
-        {
-          "name": {
-            "no": "Sitronskall",
-            "en": "Lemon zest"
-          },
-          "amount": 1,
-          "unit": {
-            "no": "stk",
-            "en": "piece"
-          }
-        }
-      ],
-      "instructions": {
-        "no": [
-          "1. Løs gjæren i lunkken vann med litt sukker.",
-          "2. Bland mel, gjær-blandingen, resten av sukker, egg og smør.",
-          "3. Trill deigen godt i 15 minutter.",
-          "4. La deigen heve i 2 timer under et handklæ.",
-          "5. Fold in rosiner, candita frukter, mandler, vaniljekstrakt og sitronskall.",
-          "6. La deigen heve igjen i 1 time.",
-          "7. Fordel i høye bakeplater.",
-          "8. Bak på 180°C i ca. 50-60 minutter.",
-          "9. Brødet skal være gyllent brunt når det er ferdig."
-        ],
-        "en": [
-          "1. Dissolve yeast in lukewarm water with a bit of sugar.",
-          "2. Mix flour, yeast mixture, remaining sugar, eggs and butter.",
-          "3. Knead dough well for 15 minutes.",
-          "4. Let dough rise 2 hours under towel.",
-          "5. Fold in raisins, candied fruits, almonds, vanilla extract and lemon zest.",
-          "6. Let dough rise again 1 hour.",
-          "7. Divide into tall baking pans.",
-          "8. Bake at 180°C for about 50-60 minutes.",
-          "9. Bread should be golden brown when done."
-        ]
-      }
-    },
-    {
-      "id": "hol_033",
-      "title": {
-        "no": "Romarinpotet",
-        "en": "Rosemary Potatoes"
-      },
-      "subtitle": {
-        "no": "Stekte poteter med rosmarin",
-        "en": "Roasted potatoes with rosemary"
-      },
-      "difficulty": "easy",
-      "cookTimeMinutes": 45,
-      "servings": 6,
-      "category": "Light Meals",
-      "tags": [
-        "holiday",
-        "side",
-        "vegetable",
-        "cuisine:nordic"
-      ],
-      "allergens": [],
-      "ingredients": [
-        {
-          "name": {
-            "no": "Poteter",
-            "en": "Potatoes"
-          },
-          "amount": 800,
-          "unit": {
-            "no": "gram",
-            "en": "g"
-          }
-        },
-        {
-          "name": {
-            "no": "Rosmarin",
-            "en": "Rosemary"
-          },
-          "amount": 20,
-          "unit": {
-            "no": "gram",
-            "en": "g"
-          }
-        },
-        {
-          "name": {
-            "no": "Olje",
-            "en": "Olive oil"
-          },
-          "amount": 60,
-          "unit": {
-            "no": "ml",
-            "en": "ml"
-          }
-        },
-        {
-          "name": {
-            "no": "Salt",
-            "en": "Salt"
-          },
-          "amount": 5,
-          "unit": {
-            "no": "gram",
-            "en": "g"
-          }
-        },
-        {
-          "name": {
-            "no": "Pepper",
-            "en": "Black pepper"
-          },
-          "amount": 2,
-          "unit": {
-            "no": "gram",
-            "en": "g"
-          }
-        }
-      ],
-      "instructions": {
-        "no": [
-          "1. Kutt poteter i små biter",
-          "2. Bland med olje og rosmarin",
-          "3. Fordel på bakeplett",
-          "4. Sterk på 200°C i 35-40 minutter"
-        ],
-        "en": [
-          "1. Cut potatoes into small pieces",
-          "2. Mix with oil and rosemary",
-          "3. Spread on baking sheet",
-          "4. Roast at 200°C for 35-40 minutes"
         ]
       }
     },
@@ -1740,18 +1308,20 @@
       ],
       "instructions": {
         "no": [
-          "1. Riv osten",
-          "2. Heat vin i en fonduegryte",
-          "3. Tilsett ost gradvis",
-          "4. Stir til glatt",
-          "5. Server med brødkuber"
+          "1. Gni fonduegryten med en halvert hvitløksfedd",
+          "2. Riv osten",
+          "3. Varm vin i fonduegryten",
+          "4. Tilsett ost gradvis",
+          "5. Rør til glatt",
+          "6. Server med brødkuber"
         ],
         "en": [
-          "1. Grate cheese",
-          "2. Heat wine in fondue pot",
-          "3. Add cheese gradually",
-          "4. Stir until smooth",
-          "5. Serve with bread cubes"
+          "1. Rub the fondue pot with a halved garlic clove",
+          "2. Grate cheese",
+          "3. Heat wine in fondue pot",
+          "4. Add cheese gradually",
+          "5. Stir until smooth",
+          "6. Serve with bread cubes"
         ]
       }
     },
@@ -1833,20 +1403,35 @@
             "no": "stk",
             "en": "pcs"
           }
+        },
+        {
+          "name": {
+            "no": "Ris",
+            "en": "Rice"
+          },
+          "amount": 300,
+          "unit": {
+            "no": "gram",
+            "en": "g"
+          }
         }
       ],
       "instructions": {
         "no": [
-          "1. Kok alle grønnsakene til møre-sprø",
-          "2. Tilsett stekt tofu",
-          "3. Helle jordnøttsaus over",
-          "4. Top med kokt egg"
+          "1. Kok risen etter anvisning på pakken og hold varm",
+          "2. Kok alle grønnsakene i 4-5 minutter til møre-sprø",
+          "3. Kutt tofu i terninger og stek i olje til gyllen, ca. 5 minutter",
+          "4. Tilsett stekt tofu",
+          "5. Helle jordnøttsaus over",
+          "6. Top med kokt egg og server med den varme risen ved siden av"
         ],
         "en": [
-          "1. Cook all vegetables until tender-crisp",
-          "2. Add fried tofu",
-          "3. Pour peanut sauce over",
-          "4. Top with boiled egg"
+          "1. Cook the rice according to package instructions and keep warm",
+          "2. Cook all vegetables 4-5 minutes until tender-crisp",
+          "3. Cut tofu into cubes and fry in oil until golden, about 5 minutes",
+          "4. Add fried tofu",
+          "5. Pour peanut sauce over",
+          "6. Top with boiled egg and serve with the warm rice on the side"
         ]
       }
     },
@@ -1929,22 +1514,46 @@
             "no": "ml",
             "en": "ml"
           }
+        },
+        {
+          "name": {
+            "no": "Olje",
+            "en": "Oil"
+          },
+          "amount": 2,
+          "unit": {
+            "no": "ss",
+            "en": "tbsp"
+          }
+        },
+        {
+          "name": {
+            "no": "Dampet ris",
+            "en": "Steamed rice"
+          },
+          "amount": 300,
+          "unit": {
+            "no": "gram",
+            "en": "g"
+          }
         }
       ],
       "instructions": {
         "no": [
-          "1. Sterk tofu til sprø",
+          "1. Stek tofu i olje på middels varme i 5-6 minutter til sprø",
           "2. Bland med spruter",
           "3. Legg på skal",
           "4. Tilsett agurk",
-          "5. Rull og server med saus"
+          "5. Rull og server med saus",
+          "6. Kok risen etter anvisning på pakken og server som tilbehør ved siden av rullene"
         ],
         "en": [
-          "1. Fry tofu until crispy",
+          "1. Fry tofu in oil over medium heat 5-6 minutes until crispy",
           "2. Mix with bean sprouts",
           "3. Place on wrapper",
           "4. Add cucumber",
-          "5. Roll and serve with sauce"
+          "5. Roll and serve with sauce",
+          "6. Cook the rice according to package instructions and serve as a side alongside the rolls"
         ]
       }
     },
@@ -2028,24 +1637,61 @@
             "no": "gram",
             "en": "g"
           }
+        },
+        {
+          "name": {
+            "no": "Olivenolje",
+            "en": "Olive oil"
+          },
+          "amount": 2,
+          "unit": {
+            "no": "ss",
+            "en": "tbsp"
+          }
+        },
+        {
+          "name": {
+            "no": "Salt og pepper",
+            "en": "Salt and pepper"
+          },
+          "amount": 1,
+          "unit": {
+            "no": "etter smak",
+            "en": "to taste"
+          }
+        },
+        {
+          "name": {
+            "no": "Risottoris (arborio)",
+            "en": "Risotto rice (arborio)"
+          },
+          "amount": 300,
+          "unit": {
+            "no": "gram",
+            "en": "g"
+          }
         }
       ],
       "instructions": {
         "no": [
-          "1. Brown kjøttet",
+          "1. Krydre kjøttet med salt og pepper, brun i olivenolje i en stor gryte",
           "2. Fjern kjøtt",
           "3. Sauté grønnsakene",
           "4. Tilsett vin og tomat",
           "5. Tilsett kjøtt tilbake",
-          "6. Dekk og brait i 90 minutter"
+          "6. Dekk til og la det syde på svak varme på komfyren i 90 minutter",
+          "7. Kjøttet er ferdig når det faller lett av benet",
+          "8. Kok en enkel risotto alla milanese av risottorisen mens kjøttet syder, og server den ved siden av"
         ],
         "en": [
-          "1. Brown meat",
+          "1. Season meat with salt and pepper, brown in oil in a large pot",
           "2. Remove meat",
           "3. Sauté vegetables",
           "4. Add wine and tomato",
           "5. Return meat",
-          "6. Cover and braise for 90 minutes"
+          "6. Cover and braise on the stovetop over low heat for 90 minutes",
+          "7. Meat is done when it is falling off the bone",
+          "8. Cook a simple risotto alla milanese from the risotto rice while the meat braises, and serve it alongside"
         ]
       }
     },
@@ -2060,7 +1706,7 @@
         "en": "Baked tomatoes and vegetables"
       },
       "difficulty": "easy",
-      "cookTimeMinutes": 45,
+      "cookTimeMinutes": 55,
       "servings": 4,
       "category": "Other",
       "tags": [
@@ -2069,7 +1715,11 @@
         "baked",
         "cuisine:greek"
       ],
-      "allergens": [],
+      "allergens": [
+        "dairy",
+        "meat",
+        "gluten"
+      ],
       "ingredients": [
         {
           "name": {
@@ -2125,20 +1775,72 @@
             "no": "gram",
             "en": "g"
           }
+        },
+        {
+          "name": {
+            "no": "Ris",
+            "en": "Rice"
+          },
+          "amount": 200,
+          "unit": {
+            "no": "gram",
+            "en": "g"
+          }
+        },
+        {
+          "name": {
+            "no": "Fetaost",
+            "en": "Feta cheese"
+          },
+          "amount": 150,
+          "unit": {
+            "no": "gram",
+            "en": "g"
+          }
+        },
+        {
+          "name": {
+            "no": "Kjøttdeig (storfe)",
+            "en": "Ground beef"
+          },
+          "amount": 400,
+          "unit": {
+            "no": "gram",
+            "en": "g"
+          }
+        },
+        {
+          "name": {
+            "no": "Grovt brød",
+            "en": "Crusty bread"
+          },
+          "amount": 8,
+          "unit": {
+            "no": "skiver",
+            "en": "slices"
+          }
         }
       ],
       "instructions": {
         "no": [
-          "1. Skjær tomat og paprika",
-          "2. Lag lag med løk",
-          "3. Dryss med olje og oregano",
-          "4. Bak på 180°C i 35-40 minutter"
+          "1. Kok risen halvveis i saltet vann i ca. 8 minutter og la den renne av",
+          "2. Skjær tomat og paprika, hul ut tomatene og bruk innmaten i fyllet",
+          "3. Brun kjøttdeigen i en panne til den ikke lenger er rosa, ca. 6-8 minutter",
+          "4. Bland den halvkokte risen med kjøttdeigen, tomatinnmat, løk, olje og oregano til et fyll",
+          "5. Fyll tomatene og paprikaene med ris- og kjøttfyllet",
+          "6. Bak på 180°C i 35-40 minutter",
+          "7. Dryss smuldret fetaost over rett før servering",
+          "8. Server med skiver av grovt brød ved siden av."
         ],
         "en": [
-          "1. Cut tomatoes and peppers",
-          "2. Layer with onion",
-          "3. Drizzle with oil and oregano",
-          "4. Bake at 180°C for 35-40 minutes"
+          "1. Parboil the rice in salted water for about 8 minutes and drain",
+          "2. Cut tomatoes and peppers, hollow out the tomatoes and reserve the flesh for the filling",
+          "3. Brown the ground beef in a pan until no longer pink, about 6-8 minutes",
+          "4. Mix the parboiled rice with the browned beef, tomato flesh, onion, oil and oregano to make a filling",
+          "5. Stuff the tomatoes and peppers with the rice and meat filling",
+          "6. Bake at 180°C for 35-40 minutes",
+          "7. Sprinkle crumbled feta cheese over just before serving",
+          "8. Serve with slices of crusty bread on the side."
         ]
       }
     }

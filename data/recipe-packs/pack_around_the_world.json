@@ -85,8 +85,8 @@
         },
         {
           "name": {
-            "no": "Hvitløk",
-            "en": "Garlic"
+            "no": "Hvitløk, finhakket",
+            "en": "Garlic, minced"
           },
           "amount": 2,
           "unit": {
@@ -108,7 +108,7 @@
       ],
       "instructions": {
         "no": [
-          "1. Kok spaghettien i godt saltet vann til al dente.",
+          "1. Kok spaghettien i godt saltet vann til al dente. Ta vare på en kopp av kokevannet før du heller av resten.",
           "2. Stek pancetta og hvitløk i en panne til sprøtt.",
           "3. Visp egg og revet ost sammen i en bolle.",
           "4. Ha av varmen, bland varm pasta med pancetta.",
@@ -116,7 +116,7 @@
           "6. Spe med litt av kokevannet ved behov. Server straks med ekstra ost og pepper."
         ],
         "en": [
-          "1. Cook the spaghetti in well-salted water until al dente.",
+          "1. Cook the spaghetti in well-salted water until al dente. Reserve a cup of the cooking water before draining the rest.",
           "2. Fry the pancetta and garlic in a pan until crisp.",
           "3. Whisk the eggs and grated cheese together in a bowl.",
           "4. Off the heat, toss the hot pasta with the pancetta.",
@@ -609,7 +609,7 @@
           "3. Tilsett tomater og kanel, la det småkoke 15 minutter til en tykk saus.",
           "4. Lag bechamel: smelt smør, visp inn mel, spe gradvis med melk til jevn saus.",
           "5. Ta av varmen og visp inn egg og halvparten av osten.",
-          "6. Lag lag i en ildfast form: aubergine, kjøttsaus, aubergine, avslutt med bechamel.",
+          "6. Lag lag i en ildfast form (ca. 25x35 cm): aubergine, kjøttsaus, aubergine, avslutt med bechamel.",
           "7. Dryss over resten av osten og stek på 180°C i 35-40 minutter til gyllen.",
           "8. La hvile 10 minutter før servering."
         ],
@@ -619,7 +619,7 @@
           "3. Add tomatoes and cinnamon, simmer for 15 minutes into a thick sauce.",
           "4. Make the bechamel: melt butter, whisk in flour, gradually add milk to a smooth sauce.",
           "5. Off the heat, whisk in the egg and half the cheese.",
-          "6. Layer in a baking dish: eggplant, meat sauce, eggplant, finishing with bechamel.",
+          "6. Layer in a baking dish (about 25x35cm/9x13in): eggplant, meat sauce, eggplant, finishing with bechamel.",
           "7. Sprinkle the rest of the cheese on top and bake at 180°C for 35-40 minutes until golden.",
           "8. Let rest for 10 minutes before serving."
         ]
@@ -768,6 +768,17 @@
             "no": "etter smak",
             "en": "to taste"
           }
+        },
+        {
+          "name": {
+            "no": "Basmatiris",
+            "en": "Basmati rice"
+          },
+          "amount": 300,
+          "unit": {
+            "no": "gram",
+            "en": "g"
+          }
         }
       ],
       "instructions": {
@@ -778,7 +789,8 @@
           "4. Tilsett resten av krydderet og tomatene, la det småkoke 10 minutter.",
           "5. Rør inn fløten og ha kyllingen tilbake i sausen.",
           "6. La det trekke videre 10-15 minutter til kyllingen er gjennomstekt og sausen tykk.",
-          "7. Server med ris eller naanbrød."
+          "7. Skyll basmatirisen og kok den i lettsaltet vann etter posens anvisning til den er mør, la den så hvile tildekket noen minutter.",
+          "8. Server kyllingen tikka masala over den kokte basmatirisen."
         ],
         "en": [
           "1. Mix the chicken with yogurt, half the garam masala and cumin, marinate for at least 30 minutes.",
@@ -787,7 +799,8 @@
           "4. Add the remaining spices and the tomatoes, simmer for 10 minutes.",
           "5. Stir in the cream and return the chicken to the sauce.",
           "6. Continue simmering for 10-15 minutes until the chicken is cooked through and the sauce has thickened.",
-          "7. Serve with rice or naan bread."
+          "7. Rinse the basmati rice and cook it in lightly salted water according to package instructions until tender, then let it rest covered for a few minutes.",
+          "8. Serve the chicken tikka masala over the cooked basmati rice."
         ]
       }
     },
@@ -1074,22 +1087,35 @@
             "no": "stk",
             "en": "pcs"
           }
+        },
+        {
+          "name": {
+            "no": "Jasminris",
+            "en": "Jasmine rice"
+          },
+          "amount": 280,
+          "unit": {
+            "no": "gram",
+            "en": "g"
+          }
         }
       ],
       "instructions": {
         "no": [
-          "1. Bland soyasaus, mirin, sake og sukker i en kjele og kok opp til det tykner litt.",
-          "2. Stek laksefileten i en panne med skinnsiden ned til sprø.",
-          "3. Snu laksen og hell teriyakisausen over.",
-          "4. La den småkoke og glasere laksen i 3-4 minutter til gjennomstekt.",
-          "5. Dryss over sesamfrø og hakket vårløk, server med ris."
+          "1. Kok jasminrisen i lettsaltet vann etter posens anvisning, la den hvile tildekket til servering.",
+          "2. Bland soyasaus, mirin, sake og sukker i en kjele og kok opp til det tykner litt.",
+          "3. Stek laksefileten i en panne med skinnsiden ned til sprø.",
+          "4. Snu laksen og hell teriyakisausen over.",
+          "5. La den småkoke og glasere laksen i 3-4 minutter til gjennomstekt.",
+          "6. Dryss over sesamfrø og hakket vårløk, server laksen på et fat med den kokte risen ved siden av."
         ],
         "en": [
-          "1. Mix the soy sauce, mirin, sake and sugar in a saucepan and bring to a boil until slightly thickened.",
-          "2. Fry the salmon fillet skin-side down in a pan until crisp.",
-          "3. Flip the salmon and pour over the teriyaki sauce.",
-          "4. Let it simmer and glaze the salmon for 3-4 minutes until cooked through.",
-          "5. Sprinkle with sesame seeds and chopped spring onion, serve with rice."
+          "1. Cook the jasmine rice in lightly salted water according to package instructions, then keep covered until serving.",
+          "2. Mix the soy sauce, mirin, sake and sugar in a saucepan and bring to a boil until slightly thickened.",
+          "3. Fry the salmon fillet skin-side down in a pan until crisp.",
+          "4. Flip the salmon and pour over the teriyaki sauce.",
+          "5. Let it simmer and glaze the salmon for 3-4 minutes until cooked through.",
+          "6. Sprinkle with sesame seeds and chopped spring onion, and serve the salmon alongside the cooked rice."
         ]
       }
     },
@@ -1401,7 +1427,7 @@
           "2. La sausen småkoke 10 minutter, mos til jevn konsistens.",
           "3. Bland litt av sausen med den kokte kyllingen.",
           "4. Fyll tortillaene med kyllingblandingen og rull sammen.",
-          "5. Legg rullene i en ildfast form, hell resten av sausen over.",
+          "5. Legg rullene i en ildfast form (ca. 20x30 cm), hell resten av sausen over.",
           "6. Dryss over ost og stek på 200°C i 20 minutter til boblende.",
           "7. Server med rømme."
         ],
@@ -1410,7 +1436,7 @@
           "2. Simmer the sauce for 10 minutes, blend until smooth.",
           "3. Mix a little of the sauce with the cooked chicken.",
           "4. Fill the tortillas with the chicken mixture and roll up.",
-          "5. Place the rolls in a baking dish, pour the rest of the sauce over.",
+          "5. Place the rolls in a baking dish (about 20x30cm/9x13in), pour the rest of the sauce over.",
           "6. Sprinkle with cheese and bake at 200°C for 20 minutes until bubbling.",
           "7. Serve with sour cream."
         ]
@@ -1846,6 +1872,17 @@
             "no": "etter smak",
             "en": "to taste"
           }
+        },
+        {
+          "name": {
+            "no": "Pitabrød eller flatbrød",
+            "en": "Pita or flatbread"
+          },
+          "amount": 4,
+          "unit": {
+            "no": "stk",
+            "en": "pcs"
+          }
         }
       ],
       "instructions": {
@@ -1854,14 +1891,16 @@
           "2. Form deigen til avlange kjøttboller rundt spyd eller uten.",
           "3. Grill eller stek köftene 4-5 minutter på hver side til gjennomstekt.",
           "4. Rør sammen yoghurt med finrevet hvitløk og litt salt til sausen.",
-          "5. Server köftene med yoghurtsausen og flatbrød ved siden av."
+          "5. Varm flatbrødet raskt på grillen eller i en tørr panne til det er lunt og litt gyllent.",
+          "6. Server köftene med yoghurtsausen og det varmede flatbrødet ved siden av."
         ],
         "en": [
           "1. Mix the ground lamb with onion, garlic, cumin, paprika, parsley, salt and pepper.",
           "2. Shape the mixture into oblong meatballs, on skewers or free-form.",
           "3. Grill or fry the köfte for 4-5 minutes on each side until cooked through.",
           "4. Stir the yogurt with finely grated garlic and a little salt for the sauce.",
-          "5. Serve the köfte with the yogurt sauce and flatbread on the side."
+          "5. Quickly warm the flatbread on the grill or in a dry pan until warm and lightly golden.",
+          "6. Serve the köfte with the yogurt sauce and the warmed flatbread on the side."
         ]
       }
     },
@@ -1872,8 +1911,8 @@
         "en": "Sauerbraten"
       },
       "subtitle": {
-        "no": "Tysk syrlig marinert oksestek",
-        "en": "German tangy marinated beef roast"
+        "no": "Tysk syrlig marinert oksestek – krever 2-3 dagers marinering i forkant",
+        "en": "German tangy marinated beef roast – requires 2-3 days advance marinating"
       },
       "difficulty": "hard",
       "cookTimeMinutes": 180,
@@ -1998,26 +2037,39 @@
             "no": "etter smak",
             "en": "to taste"
           }
+        },
+        {
+          "name": {
+            "no": "Poteter, skrelt",
+            "en": "Potatoes, peeled"
+          },
+          "amount": 1200,
+          "unit": {
+            "no": "gram",
+            "en": "g"
+          }
         }
       ],
       "instructions": {
         "no": [
-          "1. Bland eddik, vin, løk, laurbær, nellik og pepperkorn til en marinade.",
-          "2. Legg kjøttet i marinaden og la det stå kjølig i 2-3 dager, snu innimellom.",
+          "1. VIKTIG - PLANLEGG I FORVEIEN: Kjøttet må marineres i kjøleskap i 2-3 dager før du starter den faktiske tilberedningen. Bland eddik, vin, løk, laurbær, nellik og pepperkorn til en marinade.",
+          "2. Legg kjøttet i marinaden og la det stå kjølig i 2-3 dager (dette er en nødvendig forberedelse, ikke en del av tilberedningstiden), snu innimellom.",
           "3. Ta kjøttet opp, tørk av og brun godt i olje i en gryte.",
           "4. Sil marinaden og hell den over kjøttet i gryten.",
           "5. La det braisere under lokk på svak varme i 2,5-3 timer til møre.",
           "6. Ta ut kjøttet, rør inn knuste pepperkaker i sausen for å tykne den.",
-          "7. Skjær kjøttet i skiver og server med sausen."
+          "7. Mens kjøttet braiserer de siste 25-30 minuttene, kok potetene i saltet vann til de er møre, la dem renne av.",
+          "8. Skjær kjøttet i skiver og server med sausen og de kokte potetene."
         ],
         "en": [
-          "1. Mix the vinegar, wine, onion, bay leaves, cloves and peppercorns into a marinade.",
-          "2. Place the meat in the marinade and refrigerate for 2-3 days, turning occasionally.",
+          "1. IMPORTANT - PLAN AHEAD: The meat must marinate in the refrigerator for 2-3 days before you begin actual cooking. Mix the vinegar, wine, onion, bay leaves, cloves and peppercorns into a marinade.",
+          "2. Place the meat in the marinade and refrigerate for 2-3 days (this is a required advance step, not part of the active cook time), turning occasionally.",
           "3. Remove the meat, pat dry and brown well in oil in a pot.",
           "4. Strain the marinade and pour it over the meat in the pot.",
           "5. Braise covered on low heat for 2.5-3 hours until tender.",
           "6. Remove the meat, stir crushed gingersnaps into the sauce to thicken it.",
-          "7. Slice the meat and serve with the sauce."
+          "7. During the last 25-30 minutes of braising, boil the potatoes in salted water until tender, then drain.",
+          "8. Slice the meat and serve with the sauce and the boiled potatoes."
         ]
       }
     },
@@ -2195,8 +2247,8 @@
         "en": "Falafel with Tahini Sauce"
       },
       "subtitle": {
-        "no": "Sprøstekte kikertboller med sesamsaus",
-        "en": "Crispy chickpea fritters with sesame sauce"
+        "no": "Sprøstekte kikertboller med sesamsaus – krever bløtlegging av kikerter over natten",
+        "en": "Crispy chickpea fritters with sesame sauce – requires soaking chickpeas overnight in advance"
       },
       "difficulty": "medium",
       "cookTimeMinutes": 40,
@@ -2336,18 +2388,18 @@
       ],
       "instructions": {
         "no": [
-          "1. Kjør avrente kikerter, løk, hvitløk, persille og krydder i foodprosessor til en grov masse.",
+          "1. MERK - PLANLEGG I FORVEIEN: Kikertene må bløtlegges i rikelig med vann over natten (minst 8 timer) før du starter. Kjør avrente kikerter, løk, hvitløk, persille og krydder i foodprosessor til en grov masse.",
           "2. Rør inn mel og salt, la massen hvile i kjøleskap 20 minutter.",
           "3. Form massen til små runde boller.",
-          "4. Frityrstek falaflene i varm olje til gyldenbrune og sprø, ca. 4 minutter.",
+          "4. Varm oljen til ca. 180°C og frityrstek falaflene til gyldenbrune og sprø, ca. 4 minutter.",
           "5. Rør sammen tahini, sitronsaft, litt vann og salt til en jevn saus.",
           "6. Server falaflene varme med tahinisausen, gjerne i flatbrød med salat."
         ],
         "en": [
-          "1. Process the drained chickpeas, onion, garlic, parsley and spices in a food processor into a coarse mixture.",
+          "1. NOTE - PLAN AHEAD: The chickpeas must be soaked in plenty of water overnight (at least 8 hours) before you begin. Process the drained chickpeas, onion, garlic, parsley and spices in a food processor into a coarse mixture.",
           "2. Stir in the flour and salt, let the mixture rest in the fridge for 20 minutes.",
           "3. Shape the mixture into small round balls.",
-          "4. Deep-fry the falafel in hot oil until golden brown and crisp, about 4 minutes.",
+          "4. Heat the oil to about 180°C/350°F and deep-fry the falafel until golden brown and crisp, about 4 minutes.",
           "5. Stir together the tahini, lemon juice, a little water and salt into a smooth sauce.",
           "6. Serve the falafel hot with the tahini sauce, ideally in flatbread with salad."
         ]
@@ -2360,8 +2412,8 @@
         "en": "Feijoada"
       },
       "subtitle": {
-        "no": "Brasiliansk gryte med svarte bønner, svin og storfe",
-        "en": "Brazilian stew with black beans, pork and beef"
+        "no": "Brasiliansk gryte med svarte bønner, svin og storfe – krever bløtlegging av bønner over natten",
+        "en": "Brazilian stew with black beans, pork and beef – requires soaking beans overnight in advance"
       },
       "difficulty": "hard",
       "cookTimeMinutes": 150,
@@ -2487,7 +2539,7 @@
       ],
       "instructions": {
         "no": [
-          "1. Kok de avrente bønnene i rikelig med vann til de er nesten møre, ca. 45 minutter.",
+          "1. MERK - PLANLEGG I FORVEIEN: Bønnene må bløtlegges i rikelig med vann over natten (minst 8 timer) før du starter. Kok de avrente bønnene i rikelig med vann til de er nesten møre, ca. 45 minutter.",
           "2. Brun svinekjøtt, oksebryst og pølse i olje i en stor gryte.",
           "3. Tilsett løk og hvitløk, surr til blank.",
           "4. Ha bønnene med noe av kokevannet, laurbærblad og kjøttet i gryten.",
@@ -2495,7 +2547,7 @@
           "6. Smak til med salt og pepper, server med appelsinbåter, ris og grønnkål ved siden av."
         ],
         "en": [
-          "1. Boil the drained beans in plenty of water until almost tender, about 45 minutes.",
+          "1. NOTE - PLAN AHEAD: The beans must be soaked in plenty of water overnight (at least 8 hours) before you begin. Boil the drained beans in plenty of water until almost tender, about 45 minutes.",
           "2. Brown the pork, beef brisket and sausage in oil in a large pot.",
           "3. Add the onion and garlic, sauté until translucent.",
           "4. Add the beans with some of their cooking water, the bay leaves and the meat to the pot.",

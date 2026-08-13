@@ -10,7 +10,7 @@
   },
   "packImage": "🍲",
   "packColor": "#999999",
-  "recipeCount": 40,
+  "recipeCount": 39,
   "estimatedCookTime": "varies",
   "difficulty": "varies",
   "recipes": [
@@ -91,6 +91,17 @@
             "no": "liter",
             "en": "liter"
           }
+        },
+        {
+          "name": {
+            "no": "Poteter",
+            "en": "Potatoes"
+          },
+          "amount": 800,
+          "unit": {
+            "no": "gram",
+            "en": "g"
+          }
         }
       ],
       "instructions": {
@@ -98,17 +109,19 @@
           "1. Kutt lammen i portjonsstykker og løken i skivis.",
           "2. Skjær kålen i sjansekutt.",
           "3. Legg lammen i en stor gryte lag for lag med kål og løk.",
-          "4. Tilsett salt, pepper og litt vann.",
+          "4. Tilsett salt, pepper og hele literen med vann i den store gryten.",
           "5. La det koke sakte i ca. 1,5 time til kjøttet er mørt.",
-          "6. Server varmt med nypoteter eller brød."
+          "6. Skrell potetene og kok dem i lettsaltet vann i 20-25 minutter til de er møre.",
+          "7. Server fårikålen varm med de nykokte potetene ved siden av."
         ],
         "en": [
           "1. Cut lamb into portions and slice onions.",
           "2. Chop cabbage into chunks.",
           "3. Layer lamb in a large pot with cabbage and onion.",
-          "4. Add salt, pepper and water.",
+          "4. Add salt, pepper, and the full liter of water to the large pot.",
           "5. Simmer slowly for about 1.5 hours until meat is tender.",
-          "6. Serve hot with new potatoes or bread."
+          "6. Peel the potatoes and boil them in lightly salted water for 20-25 minutes until tender.",
+          "7. Serve the fårikål hot with the freshly boiled potatoes on the side."
         ]
       }
     },
@@ -206,18 +219,20 @@
         "no": [
           "1. Steik kjøttet i en gryte til det får farge.",
           "2. Tilsett løk og la det bli lyst.",
-          "3. Legg i kubet poteter og gulrøtter.",
-          "4. Hell på buljongen og la det koke sakte i ca. 45 minutter.",
-          "5. Smak til med salt og pepper.",
-          "6. Server varmt med brød eller flatbrød."
+          "3. Skrell og skjær potetene og gulrøttene i terninger.",
+          "4. Legg i de kubede potetene og gulrøttene.",
+          "5. Hell på buljongen og la det koke sakte i ca. 45 minutter.",
+          "6. Smak til med salt og pepper.",
+          "7. Server varmt med brød eller flatbrød."
         ],
         "en": [
           "1. Brown the meat in a pot.",
           "2. Add onion and cook until light.",
-          "3. Add cubed potatoes and carrots.",
-          "4. Pour in broth and simmer for about 45 minutes.",
-          "5. Season with salt and pepper.",
-          "6. Serve hot with bread."
+          "3. Peel and cube the potatoes and carrots.",
+          "4. Add the cubed potatoes and carrots.",
+          "5. Pour in broth and simmer for about 45 minutes.",
+          "6. Season with salt and pepper.",
+          "7. Serve hot with bread."
         ]
       }
     },
@@ -316,19 +331,21 @@
           "1. Stekt kjøttkubene til de er brune.",
           "2. Tilsett løk og steik litt til.",
           "3. Hell på buljongen og la det koke.",
-          "4. Tilsett kubet poteter og kål.",
-          "5. La det koke til alt er mørt, ca. 30 minutter.",
-          "6. Smak til med salt og pepper.",
-          "7. Server med brød og smør."
+          "4. Skrell og skjær poteter og kål i terninger.",
+          "5. Tilsett kubet poteter og kål.",
+          "6. La det koke til alt er mørt, ca. 30 minutter.",
+          "7. Smak til med salt og pepper.",
+          "8. Server med brød og smør."
         ],
         "en": [
           "1. Brown the meat cubes.",
           "2. Add onion and cook a bit more.",
           "3. Pour in broth and bring to boil.",
-          "4. Add cubed potatoes and cabbage.",
-          "5. Simmer until everything is tender, about 30 minutes.",
-          "6. Season with salt and pepper.",
-          "7. Serve with bread and butter."
+          "4. Peel and cube the potatoes and cabbage.",
+          "5. Add the cubed potatoes and cabbage.",
+          "6. Simmer until everything is tender, about 30 minutes.",
+          "7. Season with salt and pepper.",
+          "8. Serve with bread and butter."
         ]
       }
     },
@@ -948,6 +965,17 @@
             "no": "etter smak",
             "en": "to taste"
           }
+        },
+        {
+          "name": {
+            "no": "Grovt brød eller flatbrød",
+            "en": "Crusty bread or flatbread"
+          },
+          "amount": 8,
+          "unit": {
+            "no": "skiver",
+            "en": "slices"
+          }
         }
       ],
       "instructions": {
@@ -958,7 +986,8 @@
           "4. La suppen småkoke under lokk i 60-90 minutter til ertene begynner å falle i stykker.",
           "5. Skjær gulrøtter, løk og purre i biter og ha dem i gryta.",
           "6. La det fortsette å koke til grønnsakene er møre og suppen er tykk og kremet, omtrent 20-30 minutter til.",
-          "7. Smak til med salt og pepper, og server varm med kjøttet skåret i biter."
+          "7. Smak til med salt og pepper, og server varm med kjøttet skåret i biter.",
+          "8. Skjær brødet i tykke skiver eller varm flatbrødet, og server det ved siden av suppen."
         ],
         "en": [
           "1. Rinse the split peas and let them soak in cold water for a few hours or overnight.",
@@ -967,7 +996,8 @@
           "4. Let the soup simmer covered for 60-90 minutes until the peas start to break down.",
           "5. Cut carrots, onion, and leek into pieces and add them to the pot.",
           "6. Continue cooking until the vegetables are tender and the soup is thick and creamy, about another 20-30 minutes.",
-          "7. Season with salt and pepper, and serve hot with the meat cut into pieces."
+          "7. Season with salt and pepper, and serve hot with the meat cut into pieces.",
+          "8. Slice the bread thickly or warm the flatbread, and serve it alongside the soup."
         ]
       }
     },
@@ -998,8 +1028,8 @@
       "ingredients": [
         {
           "name": {
-            "no": "lammekjøtt",
-            "en": "lamb meat"
+            "no": "lammekjøtt, i terninger",
+            "en": "lamb meat, cubed"
           },
           "amount": 800,
           "unit": {
@@ -1009,8 +1039,8 @@
         },
         {
           "name": {
-            "no": "poteter",
-            "en": "potatoes"
+            "no": "poteter, skrelt og skåret i biter",
+            "en": "potatoes, peeled and cut into chunks"
           },
           "amount": 400,
           "unit": {
@@ -1061,6 +1091,17 @@
             "no": "ml",
             "en": "ml"
           }
+        },
+        {
+          "name": {
+            "no": "Salt og pepper",
+            "en": "Salt and pepper"
+          },
+          "amount": 1,
+          "unit": {
+            "no": "etter smak",
+            "en": "to taste"
+          }
         }
       ],
       "instructions": {
@@ -1072,7 +1113,8 @@
           "5. Tilsett poteter",
           "6. Kok videre 20 minutter",
           "7. Tilsett fløte",
-          "8. Serv varm"
+          "8. Smak til med salt og pepper",
+          "9. Serv varm"
         ],
         "en": [
           "1. Fry meat",
@@ -1082,7 +1124,8 @@
           "5. Add potatoes",
           "6. Cook 20 more minutes",
           "7. Add cream",
-          "8. Serve hot"
+          "8. Season with salt and pepper",
+          "9. Serve hot"
         ]
       }
     },
@@ -1179,22 +1222,28 @@
       ],
       "instructions": {
         "no": [
-          "1. Kok saltkjøtt i vann i 60 minutter",
-          "2. Kutt grønnsakene i stykker",
-          "3. Tilsett poteter og gulrot",
-          "4. Kok i 20 minutter",
-          "5. Tilsett kålrot og løk",
-          "6. Kok til alt er mørt",
-          "7. Server kjøtt med grønnsakene i brøden"
+          "1. Bløtlegg saltkjøttet i kaldt vann i flere timer eller over natten, og skift vannet én gang, for å redusere saltinnholdet.",
+          "2. Skjær saltkjøttet i biter.",
+          "3. Kok saltkjøtt i vann i 60 minutter",
+          "4. Kutt grønnsakene i stykker",
+          "5. Tilsett poteter og gulrot",
+          "6. Kok i 20 minutter",
+          "7. Tilsett kålrot og løk",
+          "8. Kok til alt er mørt",
+          "9. Smak til suppen og juster med salt og pepper etter behov, siden kjøttet allerede er salt",
+          "10. Server kjøtt med grønnsakene i brøden"
         ],
         "en": [
-          "1. Cook salted meat in water for 60 minutes",
-          "2. Cut vegetables into pieces",
-          "3. Add potatoes and carrots",
-          "4. Cook for 20 minutes",
-          "5. Add rutabaga and onion",
-          "6. Cook until everything is tender",
-          "7. Serve meat with vegetables in the broth"
+          "1. Soak the salted meat in cold water for several hours or overnight, changing the water once, to reduce its saltiness.",
+          "2. Cut the salted meat into pieces.",
+          "3. Cook salted meat in water for 60 minutes",
+          "4. Cut vegetables into pieces",
+          "5. Add potatoes and carrots",
+          "6. Cook for 20 minutes",
+          "7. Add rutabaga and onion",
+          "8. Cook until everything is tender",
+          "9. Taste the soup and adjust seasoning as needed, since the meat is already salty",
+          "10. Serve meat with vegetables in the broth"
         ]
       }
     },
@@ -1287,26 +1336,39 @@
             "no": "gram",
             "en": "g"
           }
+        },
+        {
+          "name": {
+            "no": "Salt og pepper",
+            "en": "Salt and pepper"
+          },
+          "amount": 1,
+          "unit": {
+            "no": "etter smak",
+            "en": "to taste"
+          }
         }
       ],
       "instructions": {
         "no": [
-          "1. Kok pinnekjøtt i vann i 45 minutter",
-          "2. Fjern eventuelle skjell",
-          "3. Kutt grønnsakene i stykker",
-          "4. Tilsett alle grønnsakene",
-          "5. Kok til alt er mørt",
-          "6. Krydre med salt og pepper",
-          "7. Server varmt"
+          "1. Bløtlegg pinnekjøttet i rikelig med kaldt vann over natten, siden det er sterkt saltet, og skift vannet en gang underveis.",
+          "2. Kok pinnekjøtt i vann i 45 minutter",
+          "3. Fjern eventuelle bein",
+          "4. Kutt grønnsakene i stykker",
+          "5. Tilsett alle grønnsakene",
+          "6. Kok til alt er mørt",
+          "7. Krydre med salt og pepper",
+          "8. Server varmt"
         ],
         "en": [
-          "1. Cook salted lamb ribs in water for 45 minutes",
-          "2. Remove any bones",
-          "3. Cut vegetables into pieces",
-          "4. Add all vegetables",
-          "5. Cook until everything is tender",
-          "6. Season with salt and pepper",
-          "7. Serve warm"
+          "1. Soak the salted lamb ribs in plenty of cold water overnight, as they are heavily salted, changing the water once partway through.",
+          "2. Cook salted lamb ribs in water for 45 minutes",
+          "3. Remove any bones",
+          "4. Cut vegetables into pieces",
+          "5. Add all vegetables",
+          "6. Cook until everything is tender",
+          "7. Season with salt and pepper",
+          "8. Serve warm"
         ]
       }
     },
@@ -1386,6 +1448,17 @@
             "no": "porsjon",
             "en": "portion"
           }
+        },
+        {
+          "name": {
+            "no": "Poteter",
+            "en": "Potatoes"
+          },
+          "amount": 600,
+          "unit": {
+            "no": "gram",
+            "en": "g"
+          }
         }
       ],
       "instructions": {
@@ -1396,7 +1469,9 @@
           "4. Tilsett kålrot",
           "5. Helle buljongen over",
           "6. Dekk og kok i 30 minutter til mørt",
-          "7. Krydre med salt og pepper"
+          "7. Krydre med salt og pepper",
+          "8. Skrell potetene og kok dem i saltet vann i 20 minutter til de er møre",
+          "9. Server kålrotstuingen varm sammen med de kokte potetene"
         ],
         "en": [
           "1. Peel and cut rutabaga into cubes",
@@ -1405,7 +1480,9 @@
           "4. Add rutabaga",
           "5. Pour broth over",
           "6. Cover and cook for 30 minutes until tender",
-          "7. Season with salt and pepper"
+          "7. Season with salt and pepper",
+          "8. Peel the potatoes and boil them in salted water for 20 minutes until tender",
+          "9. Serve the rutabaga stew hot together with the boiled potatoes"
         ]
       }
     },
@@ -1519,6 +1596,28 @@
           "unit": {
             "no": "ts",
             "en": "tsp"
+          }
+        },
+        {
+          "name": {
+            "no": "Egg (kokt, hakket, til pynt)",
+            "en": "Egg (boiled, chopped, for garnish)"
+          },
+          "amount": 2,
+          "unit": {
+            "no": "stk",
+            "en": "pieces"
+          }
+        },
+        {
+          "name": {
+            "no": "Croutons (til pynt)",
+            "en": "Croutons (for garnish)"
+          },
+          "amount": 50,
+          "unit": {
+            "no": "gram",
+            "en": "g"
           }
         }
       ],
@@ -1652,6 +1751,17 @@
           "unit": {
             "no": "ss",
             "en": "tbsp"
+          }
+        },
+        {
+          "name": {
+            "no": "Salt og pepper",
+            "en": "Salt and pepper"
+          },
+          "amount": 1,
+          "unit": {
+            "no": "etter smak",
+            "en": "to taste"
           }
         }
       ],
@@ -1799,32 +1909,54 @@
             "no": "stk",
             "en": "pieces"
           }
+        },
+        {
+          "name": {
+            "no": "Salt og pepper",
+            "en": "Salt and pepper"
+          },
+          "amount": 1,
+          "unit": {
+            "no": "etter smak",
+            "en": "to taste"
+          }
+        },
+        {
+          "name": {
+            "no": "Landbrød eller baguette",
+            "en": "Crusty country bread or baguette"
+          },
+          "amount": 1,
+          "unit": {
+            "no": "stk",
+            "en": "loaf"
+          }
         }
       ],
       "instructions": {
         "no": [
           "1. Bløtlegg bønnene over natten.",
           "2. Kok bønnene i friskt vann i ca. 1 time til de er halvkjøpt.",
-          "3. Steik speken til det er sprøtt.",
+          "3. Steik svinespeken til det er sprøtt.",
           "4. Steik løk og hvitløk i samme panne.",
           "5. Tilsett tomat-puré og bland godt.",
           "6. Hell på buljongen langsomt.",
-          "7. Tilsett bønnene, speken, and-kjøttet, timen og laurbladet.",
+          "7. Tilsett bønnene, svinespeken, and-kjøttet, timen og laurbladet. Hvis du bruker fersk and (ikke hermetisert), bør den brunes godt og være gjennomstekt før den tilsettes.",
           "8. La det småkoke sakte i 1-2 timer.",
           "9. Smak til med salt og pepper.",
-          "10. Server i dype skåler varmt."
+          "10. Server i dype skåler varmt, sammen med skiver av landbrød eller baguette til å suge opp sausen."
         ],
         "en": [
           "1. Soak beans overnight.",
           "2. Cook beans in fresh water for about 1 hour until half-cooked.",
-          "3. Fry bacon until crispy.",
+          "3. Fry the pork belly until crispy.",
           "4. Fry onion and garlic in same pan.",
           "5. Add tomato paste and mix well.",
           "6. Pour in broth slowly.",
-          "7. Add beans, bacon, duck meat, thyme and bay leaf.",
+          "7. Add beans, pork belly, duck meat, thyme and bay leaf. If using fresh duck (rather than canned), brown it well and cook it through before adding.",
           "8. Simmer slowly for 1-2 hours.",
           "9. Season with salt and pepper.",
-          "10. Serve in deep bowls hot."
+          "10. Serve in deep bowls hot, with slices of crusty country bread or baguette to soak up the sauce."
         ]
       }
     },
@@ -1959,6 +2091,17 @@
           "unit": {
             "no": "ss",
             "en": "tbsp"
+          }
+        },
+        {
+          "name": {
+            "no": "Salt og pepper",
+            "en": "Salt and pepper"
+          },
+          "amount": 1,
+          "unit": {
+            "no": "etter smak",
+            "en": "to taste"
           }
         }
       ],
@@ -2104,6 +2247,17 @@
             "no": "håndfull",
             "en": "handful"
           }
+        },
+        {
+          "name": {
+            "no": "Salt og pepper",
+            "en": "Salt and pepper"
+          },
+          "amount": 1,
+          "unit": {
+            "no": "etter smak",
+            "en": "to taste"
+          }
         }
       ],
       "instructions": {
@@ -2247,6 +2401,17 @@
           "unit": {
             "no": "ts",
             "en": "tsp"
+          }
+        },
+        {
+          "name": {
+            "no": "Salt og pepper",
+            "en": "Salt and pepper"
+          },
+          "amount": 1,
+          "unit": {
+            "no": "etter smak",
+            "en": "to taste"
           }
         }
       ],
@@ -2392,6 +2557,17 @@
             "no": "gram",
             "en": "g"
           }
+        },
+        {
+          "name": {
+            "no": "Salt og pepper",
+            "en": "Salt and pepper"
+          },
+          "amount": 1,
+          "unit": {
+            "no": "etter smak",
+            "en": "to taste"
+          }
         }
       ],
       "instructions": {
@@ -2400,18 +2576,20 @@
           "2. Surr løk og hvitløk i samme gryte til de blir blanke.",
           "3. Tilsett bønner, tomat og buljong, rør sammen.",
           "4. Legg kjøttet tilbake i gryten og la det småkoke under lokk i 1,5-2 timer.",
-          "5. Hell alt over i en ildfast form og strø brødsmuler på toppen.",
-          "6. Stek i ovnen på 180°C i 30-40 minutter til toppen er gyllen og sprø.",
-          "7. La gryten roe seg litt før servering."
+          "5. Smak til med salt og pepper.",
+          "6. Hell alt over i en ildfast form og strø brødsmuler på toppen.",
+          "7. Stek i ovnen på 180°C i 30-40 minutter til toppen er gyllen og sprø.",
+          "8. La gryten roe seg litt før servering."
         ],
         "en": [
           "1. Brown the duck legs or pork, bacon and sausage in a large pot.",
           "2. Sauté onion and garlic in the same pot until translucent.",
           "3. Add the beans, tomato and stock, and stir together.",
           "4. Return the meat to the pot and simmer covered for 1.5-2 hours.",
-          "5. Transfer everything to a baking dish and sprinkle breadcrumbs on top.",
-          "6. Bake at 180°C (355°F) for 30-40 minutes until the top is golden and crisp.",
-          "7. Let the dish rest briefly before serving."
+          "5. Season with salt and pepper.",
+          "6. Transfer everything to a baking dish and sprinkle breadcrumbs on top.",
+          "7. Bake at 180°C (355°F) for 30-40 minutes until the top is golden and crisp.",
+          "8. Let the dish rest briefly before serving."
         ]
       }
     },
@@ -2547,26 +2725,39 @@
             "no": "ss",
             "en": "tbsp"
           }
+        },
+        {
+          "name": {
+            "no": "Salt og pepper",
+            "en": "Salt and pepper"
+          },
+          "amount": 1,
+          "unit": {
+            "no": "etter smak",
+            "en": "to taste"
+          }
         }
       ],
       "instructions": {
         "no": [
-          "1. Vend skankeskivene i mel og brun dem godt i olje i en stor gryte, ta dem ut.",
+          "1. Vend skankeskivene i mel, krydre med salt og pepper, og brun dem godt i olje i en stor gryte, ta dem ut.",
           "2. Surr finhakket gulrot, selleri og løk i samme gryte til de er møre.",
           "3. Hell i hvitvin og la det koke noen minutter for å redusere.",
           "4. Tilsett tomat og buljong, ha skankeskivene tilbake i gryten.",
           "5. La det småkoke under lokk på lav varme i 2 timer til kjøttet er mørt og løsner fra beinet.",
-          "6. Rør inn sitronskall og persille like før servering.",
-          "7. Server med risotto eller polenta."
+          "6. Smak til med salt og pepper.",
+          "7. Rør inn sitronskall og persille like før servering.",
+          "8. Server med risotto eller polenta."
         ],
         "en": [
-          "1. Coat the shank slices in flour and brown them well in oil in a large pot, then remove them.",
+          "1. Coat the shank slices in flour, season with salt and pepper, and brown them well in oil in a large pot, then remove them.",
           "2. Sauté finely chopped carrot, celery and onion in the same pot until softened.",
           "3. Pour in the white wine and let it simmer for a few minutes to reduce.",
           "4. Add tomato and stock, and return the shank slices to the pot.",
           "5. Simmer covered on low heat for 2 hours until the meat is tender and falling off the bone.",
-          "6. Stir in lemon zest and parsley just before serving.",
-          "7. Serve with risotto or polenta."
+          "6. Season with salt and pepper.",
+          "7. Stir in lemon zest and parsley just before serving.",
+          "8. Serve with risotto or polenta."
         ]
       }
     },
@@ -2577,8 +2768,8 @@
         "en": "Sauerbraten"
       },
       "subtitle": {
-        "no": "Tysk syrlig marinert grytestek",
-        "en": "German tangy marinated pot roast"
+        "no": "Tysk syrlig marinert grytestek (krever 24 timers marinering i forkant, i tillegg til koketiden)",
+        "en": "German tangy marinated pot roast (requires 24 hours of marinating in advance, in addition to cook time)"
       },
       "difficulty": "medium",
       "cookTimeMinutes": 180,
@@ -2693,12 +2884,23 @@
             "no": "gram",
             "en": "g"
           }
+        },
+        {
+          "name": {
+            "no": "Salt og pepper",
+            "en": "Salt and pepper"
+          },
+          "amount": 1,
+          "unit": {
+            "no": "etter smak",
+            "en": "to taste"
+          }
         }
       ],
       "instructions": {
         "no": [
-          "1. Marinér oksesteken i en blanding av eddik, vann, løk, gulrot, laurbærblad og nellik i kjøleskap i minst 24 timer.",
-          "2. Ta kjøttet ut og tørk det av, sil marinaden og sett den til side.",
+          "1. Marinér oksesteken i en blanding av eddik, vann, løk, gulrot, laurbærblad og nellik i kjøleskap i minst 24 timer (planlegg dette en dag i forveien).",
+          "2. Ta kjøttet ut og tørk det av, krydre med salt og pepper, sil marinaden og sett den til side.",
           "3. Brun kjøttet godt på alle sider i en stor gryte.",
           "4. Hell over marinaden med grønnsakene, og la det småkoke under lokk i 2,5-3 timer til kjøttet er mørt.",
           "5. Ta kjøttet ut og sil kraften.",
@@ -2706,8 +2908,8 @@
           "7. Skjær kjøttet i skiver og server med sausen, gjerne sammen med kokte potetballer."
         ],
         "en": [
-          "1. Marinate the beef roast in a mixture of vinegar, water, onion, carrot, bay leaves and cloves in the fridge for at least 24 hours.",
-          "2. Remove the meat and pat it dry, then strain the marinade and set it aside.",
+          "1. Marinate the beef roast in a mixture of vinegar, water, onion, carrot, bay leaves and cloves in the fridge for at least 24 hours (plan for this a day ahead).",
+          "2. Remove the meat and pat it dry, season with salt and pepper, then strain the marinade and set it aside.",
           "3. Brown the meat well on all sides in a large pot.",
           "4. Pour the marinade with the vegetables over the meat, and simmer covered for 2.5-3 hours until tender.",
           "5. Remove the meat and strain the cooking liquid.",
@@ -2852,6 +3054,28 @@
             "no": "ss",
             "en": "tbsp"
           }
+        },
+        {
+          "name": {
+            "no": "Salt og pepper",
+            "en": "Salt and pepper"
+          },
+          "amount": 1,
+          "unit": {
+            "no": "etter smak",
+            "en": "to taste"
+          }
+        },
+        {
+          "name": {
+            "no": "Baguette (skåret i skiver)",
+            "en": "Baguette (sliced)"
+          },
+          "amount": 1,
+          "unit": {
+            "no": "stk",
+            "en": "loaf"
+          }
         }
       ],
       "instructions": {
@@ -2862,7 +3086,8 @@
           "4. Legg i fiskefiletene og kok forsiktig i 5 minutter.",
           "5. Tilsett reker og blåskjell, kok videre 4-5 minutter til blåskjellene har åpnet seg og reken er rosa.",
           "6. Smak til med salt og pepper.",
-          "7. Server varm i dype skåler med ristet brød og gjerne en rouille (hvitløk-safran-majones) ved siden av."
+          "7. Rist baguette-skivene til de er gyldne og sprø.",
+          "8. Server varm i dype skåler med det ristede brødet og gjerne en rouille (hvitløk-safran-majones) ved siden av."
         ],
         "en": [
           "1. Sauté onion, fennel and garlic in olive oil in a large pot until softened.",
@@ -2871,7 +3096,8 @@
           "4. Add the fish fillets and cook gently for 5 minutes.",
           "5. Add the shrimp and mussels, and cook for another 4-5 minutes until the mussels have opened and the shrimp are pink.",
           "6. Season with salt and pepper.",
-          "7. Serve hot in deep bowls with toasted bread and, if you like, a rouille (garlic-saffron mayonnaise) on the side."
+          "7. Toast the baguette slices until golden and crisp.",
+          "8. Serve hot in deep bowls with the toasted bread and, if you like, a rouille (garlic-saffron mayonnaise) on the side."
         ]
       }
     },
@@ -2987,6 +3213,28 @@
             "no": "ss",
             "en": "tbsp"
           }
+        },
+        {
+          "name": {
+            "no": "Salt og pepper",
+            "en": "Salt and pepper"
+          },
+          "amount": 1,
+          "unit": {
+            "no": "etter smak",
+            "en": "to taste"
+          }
+        },
+        {
+          "name": {
+            "no": "Eggenudler",
+            "en": "Egg noodles"
+          },
+          "amount": 300,
+          "unit": {
+            "no": "gram",
+            "en": "g"
+          }
         }
       ],
       "instructions": {
@@ -2997,7 +3245,8 @@
           "4. Senk varmen og rør inn rømme til en jevn saus.",
           "5. Ha kjøttet tilbake i pannen og varm det gjennom uten å la det koke videre.",
           "6. Smak til med salt og pepper.",
-          "7. Strø over persille og server med ris eller pasta."
+          "7. Kok eggenudlene i saltet vann etter posens anvisning til de er al dente, og la dem renne av.",
+          "8. Strø over persille og server stroganoffen over de varme eggenudlene."
         ],
         "en": [
           "1. Quickly fry the beef strips in butter over high heat, then remove them.",
@@ -3006,7 +3255,8 @@
           "4. Lower the heat and stir in the sour cream to form a smooth sauce.",
           "5. Return the meat to the pan and warm it through without letting it boil further.",
           "6. Season with salt and pepper.",
-          "7. Sprinkle with parsley and serve with rice or pasta."
+          "7. Cook the egg noodles in salted water according to package directions until al dente, then drain.",
+          "8. Sprinkle with parsley and serve the stroganoff over the hot egg noodles."
         ]
       }
     },
@@ -3223,8 +3473,8 @@
         },
         {
           "name": {
-            "no": "Tomat",
-            "en": "Tomato"
+            "no": "Hermetiske knuste tomater",
+            "en": "Canned crushed tomatoes"
           },
           "amount": 400,
           "unit": {
@@ -3275,26 +3525,39 @@
             "no": "etter smak",
             "en": "to taste"
           }
+        },
+        {
+          "name": {
+            "no": "Rugbrød",
+            "en": "Rye bread"
+          },
+          "amount": 12,
+          "unit": {
+            "no": "skiver",
+            "en": "slices"
+          }
         }
       ],
       "instructions": {
         "no": [
           "1. Kutt kjøtt i små biter",
-          "2. Hakk og fres kål og løk",
-          "3. Lag lag av kjøtt og kål i gryte",
+          "2. Hakk og fres hvitkålen og løk",
+          "3. Lag lag av kjøtt og kål i gryte, og bruk både hvitkålen og ferskekålen sammen",
           "4. Tilsett tomat, buljong, eddiksyre og sukker",
           "5. Simrer sakte 1,5-2 timer",
           "6. Smak og krydre etter ønske",
-          "7. Serv varmt med rugbrød"
+          "7. Skjær rugbrødet i skiver like før servering",
+          "8. Serv varmt med rugbrødet ved siden av"
         ],
         "en": [
           "1. Dice meat into small pieces",
-          "2. Chop and cook cabbage and onion",
-          "3. Layer meat and cabbage in pot",
+          "2. Chop and cook the cabbage and onion",
+          "3. Layer the meat and cabbage in the pot, using both the regular cabbage and the fresh cabbage together",
           "4. Add tomato, broth, vinegar and sugar",
           "5. Simmer gently for 1.5-2 hours",
           "6. Taste and season as desired",
-          "7. Serve hot with rye bread"
+          "7. Slice the rye bread just before serving",
+          "8. Serve hot with the rye bread on the side"
         ]
       }
     },
@@ -3408,6 +3671,17 @@
             "no": "ml",
             "en": "ml"
           }
+        },
+        {
+          "name": {
+            "no": "Poteter",
+            "en": "Potatoes"
+          },
+          "amount": 600,
+          "unit": {
+            "no": "gram",
+            "en": "g"
+          }
         }
       ],
       "instructions": {
@@ -3418,7 +3692,8 @@
           "4. Tilsett pepperkorn, salt og vann.",
           "5. Sett gryten med lokk i ovnen og la den småkoke i 3-4 timer til kjøttet er mørt.",
           "6. Rør om en gang i løpet av steketiden og sjekk vannivået.",
-          "7. Server varm med kokte poteter eller rugbrød."
+          "7. Skrell potetene og kok dem i saltet vann i 20 minutter til de er møre.",
+          "8. Server gryta varm med de kokte potetene ved siden av."
         ],
         "en": [
           "1. Preheat the oven to 150°C.",
@@ -3427,7 +3702,8 @@
           "4. Add the peppercorns, salt and water.",
           "5. Place the covered casserole in the oven and let it simmer for 3-4 hours until the meat is tender.",
           "6. Stir once during cooking and check the water level.",
-          "7. Serve hot with boiled potatoes or rye bread."
+          "7. Peel the potatoes and boil them in salted water for 20 minutes until tender.",
+          "8. Serve the stew hot with the boiled potatoes on the side."
         ]
       }
     },
@@ -3519,6 +3795,28 @@
             "no": "ss",
             "en": "tbsp"
           }
+        },
+        {
+          "name": {
+            "no": "Salt og pepper",
+            "en": "Salt and pepper"
+          },
+          "amount": 1,
+          "unit": {
+            "no": "etter smak",
+            "en": "to taste"
+          }
+        },
+        {
+          "name": {
+            "no": "Knekkebrød eller rugbrød",
+            "en": "Crispbread or rye bread"
+          },
+          "amount": 8,
+          "unit": {
+            "no": "skiver",
+            "en": "slices"
+          }
         }
       ],
       "instructions": {
@@ -3529,7 +3827,7 @@
           "4. La suppen koke sakte i 1-1,5 time til ertene er møre og suppen er tykk.",
           "5. Fjern fleskbitene, skjær dem i mindre stykker og legg tilbake i suppen.",
           "6. Smak til med timian, salt og pepper.",
-          "7. Server varm med sennep og eventuelt tynne pannekaker til dessert."
+          "7. Server varm med sennep og knekkebrød eller rugbrød ved siden av, og eventuelt tynne pannekaker til dessert."
         ],
         "en": [
           "1. Rinse the split peas and soak them in water for several hours or overnight.",
@@ -3538,7 +3836,7 @@
           "4. Let the soup simmer gently for 1-1.5 hours until the peas are soft and the soup has thickened.",
           "5. Remove the pork pieces, cut into smaller chunks and return to the soup.",
           "6. Season with thyme, salt and pepper to taste.",
-          "7. Serve hot with mustard, traditionally followed by thin pancakes for dessert."
+          "7. Serve hot with mustard and crispbread or rye bread on the side, traditionally followed by thin pancakes for dessert."
         ]
       }
     },
@@ -3651,6 +3949,17 @@
           "unit": {
             "no": "ss",
             "en": "tbsp"
+          }
+        },
+        {
+          "name": {
+            "no": "Salt og pepper",
+            "en": "Salt and pepper"
+          },
+          "amount": 1,
+          "unit": {
+            "no": "etter smak",
+            "en": "to taste"
           }
         }
       ],
@@ -3857,7 +4166,7 @@
         },
         {
           "name": {
-            "no": "Melk",
+            "no": "Fløte",
             "en": "Heavy cream"
           },
           "amount": 200,
@@ -3898,6 +4207,17 @@
             "no": "gram",
             "en": "g"
           }
+        },
+        {
+          "name": {
+            "no": "Grovt brød",
+            "en": "Crusty bread"
+          },
+          "amount": 8,
+          "unit": {
+            "no": "skiver",
+            "en": "slices"
+          }
         }
       ],
       "instructions": {
@@ -3906,9 +4226,10 @@
           "2. Skjær soppen i stykker",
           "3. Smelt smør og sauté løk og hvitløk",
           "4. Tilsett soppen og kok i 10 minutter",
-          "5. Helle inn buljongen og melk",
+          "5. Helle inn buljongen og fløten",
           "6. Tilsett timian",
-          "7. Kok til deigen er mykt, omkring 20 minutter"
+          "7. Kok til grønnsakene og soppen er møre, omkring 20 minutter",
+          "8. Server varm med skiver av grovt brød ved siden av."
         ],
         "en": [
           "1. Chop onion and garlic",
@@ -3917,7 +4238,8 @@
           "4. Add mushrooms and cook for 10 minutes",
           "5. Pour in broth and cream",
           "6. Add thyme",
-          "7. Cook until vegetables are soft, about 20 minutes"
+          "7. Cook until vegetables are soft, about 20 minutes",
+          "8. Serve hot with slices of crusty bread on the side."
         ]
       }
     },
@@ -4030,6 +4352,28 @@
             "no": "gram",
             "en": "g"
           }
+        },
+        {
+          "name": {
+            "no": "Salt og pepper",
+            "en": "Salt and pepper"
+          },
+          "amount": 1,
+          "unit": {
+            "no": "etter smak",
+            "en": "to taste"
+          }
+        },
+        {
+          "name": {
+            "no": "Hvite bønner (hermetiske, skylt og avrent)",
+            "en": "White beans (canned, rinsed and drained)"
+          },
+          "amount": 400,
+          "unit": {
+            "no": "gram",
+            "en": "g"
+          }
         }
       ],
       "instructions": {
@@ -4039,7 +4383,8 @@
           "3. Tilsett tomat og buljongen",
           "4. Tilsett alle grønnsakene",
           "5. Kok i 30 minutter til grønnsakene er møre",
-          "6. Krydre med urter, salt og pepper"
+          "6. Rør inn de hvite bønnene og la stuingen småkoke i ytterligere 5-10 minutter til bønnene er varme",
+          "7. Krydre med urter, salt og pepper"
         ],
         "en": [
           "1. Chop onion and sauté in oil",
@@ -4047,203 +4392,8 @@
           "3. Add tomato and broth",
           "4. Add all vegetables",
           "5. Cook for 30 minutes until vegetables are tender",
-          "6. Season with herbs, salt and pepper"
-        ]
-      }
-    },
-    {
-      "id": "hol_034",
-      "title": {
-        "no": "Rød Kål",
-        "en": "Red Cabbage"
-      },
-      "subtitle": {
-        "no": "Stuing av rød kål med eple",
-        "en": "Red cabbage stew with apple"
-      },
-      "difficulty": "easy",
-      "cookTimeMinutes": 40,
-      "servings": 6,
-      "category": "Soups & Stews",
-      "tags": [
-        "holiday",
-        "side",
-        "vegetable",
-        "cuisine:german"
-      ],
-      "allergens": [],
-      "ingredients": [
-        {
-          "name": {
-            "no": "Rød kål",
-            "en": "Red cabbage"
-          },
-          "amount": 600,
-          "unit": {
-            "no": "gram",
-            "en": "g"
-          }
-        },
-        {
-          "name": {
-            "no": "Eple",
-            "en": "Apple"
-          },
-          "amount": 300,
-          "unit": {
-            "no": "gram",
-            "en": "g"
-          }
-        },
-        {
-          "name": {
-            "no": "Eddik",
-            "en": "Vinegar"
-          },
-          "amount": 60,
-          "unit": {
-            "no": "ml",
-            "en": "ml"
-          }
-        },
-        {
-          "name": {
-            "no": "Sukker",
-            "en": "Sugar"
-          },
-          "amount": 50,
-          "unit": {
-            "no": "gram",
-            "en": "g"
-          }
-        },
-        {
-          "name": {
-            "no": "Smør",
-            "en": "Butter"
-          },
-          "amount": 30,
-          "unit": {
-            "no": "gram",
-            "en": "g"
-          }
-        }
-      ],
-      "instructions": {
-        "no": [
-          "1. Skjær kål i strimler",
-          "2. Skjær eple i biter",
-          "3. Heat smør",
-          "4. Tilsett kål og eple",
-          "5. Helle eddik og sukker over",
-          "6. Kok i 30 minutter"
-        ],
-        "en": [
-          "1. Cut cabbage into strips",
-          "2. Cut apple into pieces",
-          "3. Heat butter",
-          "4. Add cabbage and apple",
-          "5. Pour vinegar and sugar over",
-          "6. Cook for 30 minutes"
-        ]
-      }
-    },
-    {
-      "id": "hol_036",
-      "title": {
-        "no": "Sopp Stuing",
-        "en": "Mushroom Stew"
-      },
-      "subtitle": {
-        "no": "Stuing av forskjellige sopp",
-        "en": "Stew with various mushrooms"
-      },
-      "difficulty": "medium",
-      "cookTimeMinutes": 40,
-      "servings": 4,
-      "category": "Soups & Stews",
-      "tags": [
-        "holiday",
-        "vegetarian",
-        "side",
-        "cuisine:nordic"
-      ],
-      "allergens": [
-        "milk"
-      ],
-      "ingredients": [
-        {
-          "name": {
-            "no": "Sopp",
-            "en": "Mixed mushrooms"
-          },
-          "amount": 600,
-          "unit": {
-            "no": "gram",
-            "en": "g"
-          }
-        },
-        {
-          "name": {
-            "no": "Løk",
-            "en": "Onion"
-          },
-          "amount": 150,
-          "unit": {
-            "no": "gram",
-            "en": "g"
-          }
-        },
-        {
-          "name": {
-            "no": "Hvitløk",
-            "en": "Garlic"
-          },
-          "amount": 20,
-          "unit": {
-            "no": "gram",
-            "en": "g"
-          }
-        },
-        {
-          "name": {
-            "no": "Fløte",
-            "en": "Heavy cream"
-          },
-          "amount": 200,
-          "unit": {
-            "no": "ml",
-            "en": "ml"
-          }
-        },
-        {
-          "name": {
-            "no": "Smør",
-            "en": "Butter"
-          },
-          "amount": 40,
-          "unit": {
-            "no": "gram",
-            "en": "g"
-          }
-        }
-      ],
-      "instructions": {
-        "no": [
-          "1. Skjær sopp",
-          "2. Heat smør",
-          "3. Sauté løk og hvitløk",
-          "4. Tilsett sopp",
-          "5. Kok i 20 minutter",
-          "6. Tilsett fløte"
-        ],
-        "en": [
-          "1. Slice mushrooms",
-          "2. Heat butter",
-          "3. Sauté onion and garlic",
-          "4. Add mushrooms",
-          "5. Cook for 20 minutes",
-          "6. Add cream"
+          "6. Stir in the white beans and simmer for another 5-10 minutes until heated through",
+          "7. Season with herbs, salt and pepper"
         ]
       }
     },
@@ -4326,22 +4476,39 @@
             "no": "ml",
             "en": "ml"
           }
+        },
+        {
+          "name": {
+            "no": "Salt og pepper",
+            "en": "Salt and pepper"
+          },
+          "amount": 1,
+          "unit": {
+            "no": "etter smak",
+            "en": "to taste"
+          }
         }
       ],
       "instructions": {
         "no": [
-          "1. Kok poteter og løk",
-          "2. Tilsett brennesølblader",
-          "3. Kok i 15 minutter",
-          "4. Blend til glatt",
-          "5. Tilsett fløte"
+          "1. Bruk hansker når du håndterer de rå brenneslene, siden de svir ved kontakt med bar hud.",
+          "2. Blancher brenneslene i kokende vann i 1-2 minutter for å nøytralisere brennevirkningen før videre bruk.",
+          "3. Kok poteter og løk",
+          "4. Tilsett de blancherte brennesølbladene",
+          "5. Kok i 15 minutter",
+          "6. Blend til glatt",
+          "7. Tilsett fløte",
+          "8. Smak til med salt og pepper"
         ],
         "en": [
-          "1. Cook potatoes and onion",
-          "2. Add nettle leaves",
-          "3. Cook for 15 minutes",
-          "4. Blend until smooth",
-          "5. Add cream"
+          "1. Wear gloves when handling the raw nettles, since they sting on contact with bare skin.",
+          "2. Blanch the nettles in boiling water for 1-2 minutes to neutralize the sting before further use.",
+          "3. Cook potatoes and onion",
+          "4. Add the blanched nettle leaves",
+          "5. Cook for 15 minutes",
+          "6. Blend until smooth",
+          "7. Add cream",
+          "8. Season with salt and pepper"
         ]
       }
     },
@@ -4367,7 +4534,8 @@
       ],
       "allergens": [
         "meat",
-        "gluten"
+        "gluten",
+        "soy"
       ],
       "ingredients": [
         {
@@ -4405,7 +4573,7 @@
         },
         {
           "name": {
-            "no": "Soya sopp",
+            "no": "Soyasaus",
             "en": "Soy sauce"
           },
           "amount": 100,
@@ -4424,22 +4592,35 @@
             "no": "gram",
             "en": "g"
           }
+        },
+        {
+          "name": {
+            "no": "Jasminris (ukokt)",
+            "en": "Jasmine rice (uncooked)"
+          },
+          "amount": 450,
+          "unit": {
+            "no": "gram",
+            "en": "g"
+          }
         }
       ],
       "instructions": {
         "no": [
           "1. Brown kjøtt i olje",
-          "2. Bland med eddik og soya-sopp",
+          "2. Bland med eddik og soyasaus",
           "3. Tilsett hvitløk",
           "4. Kok i 30 minutter til kjøtt er mørt",
-          "5. Server varmt"
+          "5. Kok risen etter posens anvisning mens adoboen putrer",
+          "6. Server adoboen varm over dampet ris"
         ],
         "en": [
           "1. Brown meat in oil",
           "2. Mix with vinegar and soy sauce",
           "3. Add garlic",
           "4. Cook for 30 minutes until meat is tender",
-          "5. Serve hot"
+          "5. Cook the rice according to package directions while the adobo simmers",
+          "6. Serve the adobo hot over steamed rice"
         ]
       }
     },
@@ -4493,8 +4674,8 @@
         },
         {
           "name": {
-            "no": "Kyllingbryst",
-            "en": "Chicken breast"
+            "no": "Kyllingbryst, i skiver",
+            "en": "Chicken breast, sliced"
           },
           "amount": 400,
           "unit": {
@@ -4523,6 +4704,17 @@
             "no": "stk",
             "en": "pc"
           }
+        },
+        {
+          "name": {
+            "no": "Agurk (i skiver, til pynt)",
+            "en": "Cucumber (sliced, for garnish)"
+          },
+          "amount": 1,
+          "unit": {
+            "no": "stk",
+            "en": "pc"
+          }
         }
       ],
       "instructions": {
@@ -4530,15 +4722,15 @@
           "1. Heat kokosmelk og buljong",
           "2. Tilsett ingefær",
           "3. Tilsett kylling",
-          "4. Kok til kjøtt er mørt",
-          "5. Server med lime"
+          "4. Kok til kyllingen er ugjennomsiktig og gjennomstekt, ca. 8-10 minutter",
+          "5. Server med lime og en side av agurkskiver."
         ],
         "en": [
           "1. Heat coconut milk and broth",
           "2. Add ginger",
           "3. Add chicken",
-          "4. Cook until meat is tender",
-          "5. Serve with lime"
+          "4. Cook until the chicken is opaque and cooked through, about 8-10 minutes",
+          "5. Serve with lime and a side of sliced cucumber."
         ]
       }
     },
@@ -4553,7 +4745,7 @@
         "en": "Coconut meat stew"
       },
       "difficulty": "medium",
-      "cookTimeMinutes": 50,
+      "cookTimeMinutes": 135,
       "servings": 4,
       "category": "Soups & Stews",
       "tags": [
@@ -4620,6 +4812,17 @@
             "no": "stk",
             "en": "pcs"
           }
+        },
+        {
+          "name": {
+            "no": "Salt",
+            "en": "Salt"
+          },
+          "amount": 1,
+          "unit": {
+            "no": "ts",
+            "en": "tsp"
+          }
         }
       ],
       "instructions": {
@@ -4628,14 +4831,16 @@
           "2. Tilsett rendang paste",
           "3. Helle kokosmelk over",
           "4. Tilsett løk og chili",
-          "5. Kok i 30 minutter til kjøtt er mørt"
+          "5. Smak til med salt",
+          "6. La det småkoke tildekket på lav varme i 1,5-2 timer til kjøttet er helt mørt, rør av og til og tilsett litt vann om nødvendig"
         ],
         "en": [
           "1. Brown meat",
           "2. Add rendang paste",
           "3. Pour coconut milk over",
           "4. Add onion and chili",
-          "5. Cook for 30 minutes until meat is tender"
+          "5. Season with salt",
+          "6. Simmer covered on low heat for 1.5-2 hours until the meat is fork-tender, stirring occasionally and adding a little water if needed"
         ]
       }
     },
@@ -4717,22 +4922,48 @@
             "no": "gram",
             "en": "g"
           }
+        },
+        {
+          "name": {
+            "no": "Salt og pepper",
+            "en": "Salt and pepper"
+          },
+          "amount": 1,
+          "unit": {
+            "no": "etter smak",
+            "en": "to taste"
+          }
+        },
+        {
+          "name": {
+            "no": "Ris (ukokt)",
+            "en": "Rice (uncooked)"
+          },
+          "amount": 300,
+          "unit": {
+            "no": "gram",
+            "en": "g"
+          }
         }
       ],
       "instructions": {
         "no": [
-          "1. Kok kykling med løk",
+          "1. La kyllingen småkoke sammen med løk i 25-30 minutter, til kyllingen er gjennomstekt og har en indre temperatur på minst 74°C",
           "2. Fjern kjøtt og sil buljong",
           "3. Bland turmeric og hvitløk med litt buljong",
           "4. Tilsett i kjøtsuppen",
-          "5. Server med strimlet kjøtt"
+          "5. Smak til med salt og pepper",
+          "6. Kok risen etter posens anvisning mens suppen trekker",
+          "7. Server suppen med strimlet kjøtt over en klump kokt ris i hver skål"
         ],
         "en": [
-          "1. Cook chicken with onion",
+          "1. Simmer the chicken with onion for 25-30 minutes, until the chicken is cooked through and reaches an internal temperature of at least 74°C (165°F)",
           "2. Remove meat and strain broth",
           "3. Mix turmeric and garlic with some broth",
           "4. Add to chicken soup",
-          "5. Serve with shredded meat"
+          "5. Season with salt and pepper",
+          "6. Cook the rice according to package directions while the soup finishes",
+          "7. Serve the soup with shredded meat over a scoop of cooked rice in each bowl"
         ]
       }
     },
@@ -4813,22 +5044,48 @@
             "no": "ml",
             "en": "ml"
           }
+        },
+        {
+          "name": {
+            "no": "Salt og pepper",
+            "en": "Salt and pepper"
+          },
+          "amount": 1,
+          "unit": {
+            "no": "etter smak",
+            "en": "to taste"
+          }
+        },
+        {
+          "name": {
+            "no": "Chouriço eller chorizo (skåret i tynne skiver)",
+            "en": "Chouriço or chorizo sausage (thinly sliced)"
+          },
+          "amount": 250,
+          "unit": {
+            "no": "gram",
+            "en": "g"
+          }
         }
       ],
       "instructions": {
         "no": [
-          "1. Kok poteter og løk",
+          "1. Kok poteter og løk i buljongen i ca. 15 minutter til potetene er møre",
           "2. Smulder poteter",
-          "3. Tilsett kål",
-          "4. Kok til alt er mørt",
-          "5. Dryss med olje"
+          "3. Stek pølseskivene i en tørr panne til de er lett brunet og sett til side",
+          "4. Tilsett kål og kok i 5-10 minutter",
+          "5. Kok til alt er mørt",
+          "6. Smak til med salt og pepper",
+          "7. Fordel suppen i skåler, legg pølseskivene på toppen og dryss med olje"
         ],
         "en": [
-          "1. Cook potatoes and onion",
+          "1. Cook potatoes and onion in the broth for about 15 minutes until the potatoes are tender",
           "2. Mash potatoes",
-          "3. Add kale",
-          "4. Cook until everything is tender",
-          "5. Drizzle with oil"
+          "3. Fry the sausage slices in a dry pan until lightly browned and set aside",
+          "4. Add kale and cook for 5-10 minutes",
+          "5. Cook until everything is tender",
+          "6. Season with salt and pepper",
+          "7. Ladle the soup into bowls, top with the sausage slices, and drizzle with oil"
         ]
       }
     },
@@ -4908,24 +5165,219 @@
             "no": "ml",
             "en": "ml"
           }
+        },
+        {
+          "name": {
+            "no": "Hvitløk, finhakket",
+            "en": "Garlic, minced"
+          },
+          "amount": 3,
+          "unit": {
+            "no": "fedd",
+            "en": "cloves"
+          }
+        },
+        {
+          "name": {
+            "no": "Herbes de Provence (tørket)",
+            "en": "Herbes de Provence (dried)"
+          },
+          "amount": 1,
+          "unit": {
+            "no": "ts",
+            "en": "tsp"
+          }
+        },
+        {
+          "name": {
+            "no": "Salt og pepper",
+            "en": "Salt and pepper"
+          },
+          "amount": 1,
+          "unit": {
+            "no": "etter smak",
+            "en": "to taste"
+          }
+        },
+        {
+          "name": {
+            "no": "Baguette",
+            "en": "Baguette"
+          },
+          "amount": 1,
+          "unit": {
+            "no": "stk",
+            "en": "loaf"
+          }
         }
       ],
       "instructions": {
         "no": [
           "1. Skjær alle grønnsakene i kuber",
-          "2. Heat olje og sauté løk",
-          "3. Tilsett alle grønnsakene",
+          "2. Heat olje og sauté løk og hvitløk",
+          "3. Tilsett alle grønnsakene og herbes de Provence",
           "4. Kok i 30-35 minutter",
-          "5. Krydre og server"
+          "5. Skjær baguetten i skiver og server den ved siden av ratatouillen",
+          "6. Krydre med salt og pepper og server"
         ],
         "en": [
           "1. Cut all vegetables into cubes",
-          "2. Heat oil and sauté onion",
-          "3. Add all vegetables",
+          "2. Heat oil and sauté onion and garlic",
+          "3. Add all vegetables and the herbes de Provence",
           "4. Cook for 30-35 minutes",
-          "5. Season and serve"
+          "5. Slice the baguette and serve it alongside the ratatouille",
+          "6. Season with salt and pepper and serve"
         ]
       }
+    },
+    {
+      "id": "eu_003",
+      "title": {
+        "no": "Bouillabaisse",
+        "en": "Bouillabaisse"
+      },
+      "subtitle": {
+        "no": "Fransk fisksuppe fra Provence",
+        "en": "French fish soup from Provence"
+      },
+      "difficulty": "medium",
+      "cookTimeMinutes": 60,
+      "servings": 4,
+      "category": "European Classics",
+      "tags": [
+        "french",
+        "seafood",
+        "soup",
+        "classic"
+      ],
+      "allergens": [
+        "fish",
+        "shellfish",
+        "saffron"
+      ],
+      "ingredients": [
+        {
+          "name": {
+            "no": "Blandede fisker",
+            "en": "Mixed fish"
+          },
+          "amount": 800,
+          "unit": {
+            "no": "gram",
+            "en": "g"
+          }
+        },
+        {
+          "name": {
+            "no": "Blåskjell (rensede og skjegg fjernet)",
+            "en": "Mussels (cleaned and debearded)"
+          },
+          "amount": 500,
+          "unit": {
+            "no": "gram",
+            "en": "g"
+          }
+        },
+        {
+          "name": {
+            "no": "Tomat (frisk eller konservert)",
+            "en": "Tomato (fresh or canned)"
+          },
+          "amount": 600,
+          "unit": {
+            "no": "gram",
+            "en": "g"
+          }
+        },
+        {
+          "name": {
+            "no": "Løk",
+            "en": "Onion"
+          },
+          "amount": 2,
+          "unit": {
+            "no": "medium",
+            "en": "medium"
+          }
+        },
+        {
+          "name": {
+            "no": "Hvitløk",
+            "en": "Garlic"
+          },
+          "amount": 4,
+          "unit": {
+            "no": "fedd",
+            "en": "cloves"
+          }
+        },
+        {
+          "name": {
+            "no": "Saffran",
+            "en": "Saffron"
+          },
+          "amount": 1,
+          "unit": {
+            "no": "g",
+            "en": "g"
+          }
+        },
+        {
+          "name": {
+            "no": "Buljong (fisk)",
+            "en": "Fish broth"
+          },
+          "amount": 1,
+          "unit": {
+            "no": "liter",
+            "en": "liter"
+          }
+        },
+        {
+          "name": {
+            "no": "Fennikkel",
+            "en": "Fennel"
+          },
+          "amount": 1,
+          "unit": {
+            "no": "stengel",
+            "en": "stalk"
+          }
+        },
+        {
+          "name": {
+            "no": "Olivenolje",
+            "en": "Olive oil"
+          },
+          "amount": 3,
+          "unit": {
+            "no": "ss",
+            "en": "tbsp"
+          }
+        }
+      ],
+      "instructions": {
+        "no": [
+          "1. Heat olivenolje og steik løk, hvitløk og fennikkel.",
+          "2. Tilsett tomater og la det koke i 10 minutter.",
+          "3. Hell på fiskbuljongen og saffran.",
+          "4. Tilsett fiskene og la det koke i 15 minutter.",
+          "5. Tilsett blåskjellene og kok til de åpner seg.",
+          "6. Smak til med salt og pepper.",
+          "7. Server i dype skåler med brød og rouille (kjøpt ferdig eller valgfritt tilbehør)."
+        ],
+        "en": [
+          "1. Heat olive oil and fry onion, garlic and fennel.",
+          "2. Add tomatoes and let simmer for 10 minutes.",
+          "3. Pour in fish broth and saffron.",
+          "4. Add fish and cook for 15 minutes.",
+          "5. Add mussels and cook until they open.",
+          "6. Season with salt and pepper.",
+          "7. Serve in deep bowls with bread and rouille (store-bought or optional accompaniment)."
+        ]
+      },
+      "packIcon": "🌍",
+      "time_minutes": 60
     }
   ]
 }

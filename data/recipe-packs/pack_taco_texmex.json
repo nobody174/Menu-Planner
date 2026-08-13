@@ -160,28 +160,50 @@
             "no": "gram",
             "en": "g"
           }
+        },
+        {
+          "name": {
+            "no": "Salt",
+            "en": "Salt"
+          },
+          "amount": 1,
+          "unit": {
+            "no": "ts",
+            "en": "tsp"
+          }
+        },
+        {
+          "name": {
+            "no": "Pepper",
+            "en": "Pepper"
+          },
+          "amount": 0.5,
+          "unit": {
+            "no": "ts",
+            "en": "tsp"
+          }
         }
       ],
       "instructions": {
         "no": [
           "1. Finhakk løk og hvitløk.",
-          "2. Brun kjøttdeigen i en panne på middels-høy varme.",
+          "2. Brun kjøttdeigen i en panne på middels-høy varme i 5-7 minutter til den ikke lenger er rosa.",
           "3. Tilsett løk og hvitløk, stek til løken er blank.",
-          "4. Krydre med spisskummen, paprikapulver og chilipulver.",
+          "4. Krydre med spisskummen, paprikapulver, chilipulver, salt og pepper.",
           "5. Rør og stek i 2-3 minutter til.",
           "6. Varm tortillaene i en tørr panne eller i ovnen.",
           "7. Kutt tomat og salat, riv osten.",
-          "8. Sett sammen tacoene med kjøttdeig og toppinger etter ønske."
+          "8. Sett sammen tacoene med kjøttdeig, tomat, salat, ost og rømme etter ønske."
         ],
         "en": [
           "1. Finely chop onion and garlic.",
-          "2. Brown the ground beef in a pan over medium-high heat.",
+          "2. Brown the ground beef in a pan over medium-high heat, 5-7 minutes until no longer pink.",
           "3. Add onion and garlic, cook until the onion is translucent.",
-          "4. Season with cumin, paprika powder and chili powder.",
+          "4. Season with cumin, paprika powder, chili powder, salt and pepper.",
           "5. Stir and cook for 2-3 more minutes.",
           "6. Warm the tortillas in a dry pan or in the oven.",
           "7. Dice the tomato and lettuce, grate the cheese.",
-          "8. Assemble the tacos with the beef and your choice of toppings."
+          "8. Assemble tacos with beef, tomato, lettuce, cheese and sour cream to taste."
         ]
       }
     },
@@ -298,31 +320,52 @@
             "no": "ss",
             "en": "tbsp"
           }
+        },
+        {
+          "name": {
+            "no": "Salt",
+            "en": "Salt"
+          },
+          "amount": 1,
+          "unit": {
+            "no": "ts",
+            "en": "tsp"
+          }
+        },
+        {
+          "name": {
+            "no": "Pepper",
+            "en": "Pepper"
+          },
+          "amount": 0.5,
+          "unit": {
+            "no": "ts",
+            "en": "tsp"
+          }
         }
       ],
       "instructions": {
         "no": [
-          "1. Kok kyllingfileten til den er gjennomstekt, og riv den i strimler.",
+          "1. Poach kyllingfileten i lettsaltet vann i ca. 15 minutter til den er gjennomstekt (kjernetemperatur 75°C), og riv den i strimler.",
           "2. Finhakk løken og fres den blank i olje.",
-          "3. Tilsett hermetiske tomater, chilipulver og spisskummen.",
+          "3. Tilsett hermetiske tomater, chilipulver, spisskummen, salt og pepper.",
           "4. La det småkoke i 10 minutter til en saus.",
           "5. Bland litt av sausen med kyllingen.",
           "6. Fyll tortillaene med kyllingblandingen og rull dem sammen.",
-          "7. Legg dem i en ildfast form, hell over resten av sausen og dryss over ost.",
+          "7. Legg dem i en ildfast form (ca. 20x30 cm), hell over resten av sausen og dryss over ost.",
           "8. Stek i ovnen på 200°C i 20 minutter til osten er gyllen og putrende."
         ],
         "en": [
-          "1. Cook the chicken breast through, then shred it into strips.",
+          "1. Poach the chicken breast in lightly salted water about 15 minutes until cooked through (internal temp 75°C), then shred it into strips.",
           "2. Finely chop the onion and sauté until translucent in oil.",
-          "3. Add canned tomatoes, chili powder and cumin.",
+          "3. Add canned tomatoes, chili powder, cumin, salt and pepper.",
           "4. Simmer for 10 minutes until it becomes a sauce.",
           "5. Mix some of the sauce with the chicken.",
           "6. Fill the tortillas with the chicken mixture and roll them up.",
-          "7. Place them in a baking dish, pour over the remaining sauce and sprinkle with cheese.",
+          "7. Place them in a baking dish (approx. 20x30cm), pour over the remaining sauce and sprinkle with cheese.",
           "8. Bake in the oven at 200°C (400°F) for 20 minutes until the cheese is golden and bubbling."
         ]
-      },
-      "recipeCount": 4
+      }
     },
     {
       "id": "tex_003",
@@ -437,19 +480,41 @@
             "no": "stk",
             "en": "pieces"
           }
+        },
+        {
+          "name": {
+            "no": "Salt",
+            "en": "Salt"
+          },
+          "amount": 1,
+          "unit": {
+            "no": "ts",
+            "en": "tsp"
+          }
+        },
+        {
+          "name": {
+            "no": "Pepper",
+            "en": "Pepper"
+          },
+          "amount": 0.5,
+          "unit": {
+            "no": "ts",
+            "en": "tsp"
+          }
         }
       ],
       "instructions": {
         "no": [
-          "1. Brun kjøttdeigen i en panne, krydre med chilipulver.",
+          "1. Brun kjøttdeigen i en panne på middels-høy varme i 5-7 minutter til den ikke lenger er rosa, krydre med chilipulver.",
           "2. Mos avokado med limejuice, salt og pepper til guacamole.",
-          "3. Legg tortillachips i et ildfast fat.",
+          "3. Legg tortillachips på en stekeplate.",
           "4. Fordel kjøttdeigen over chipsene og dryss over revet ost.",
           "5. Stek i ovnen på 200°C i 8-10 minutter til osten har smeltet.",
           "6. Topp med guacamole, rømme og skiver av jalapeño før servering."
         ],
         "en": [
-          "1. Brown the ground beef in a pan, season with chili powder.",
+          "1. Brown the ground beef in a pan over medium-high heat, 5-7 minutes until no longer pink, season with chili powder.",
           "2. Mash the avocado with lime juice, salt and pepper into guacamole.",
           "3. Spread the tortilla chips on a baking sheet.",
           "4. Spread the ground beef over the chips and sprinkle with grated cheese.",
@@ -549,21 +614,43 @@
             "no": "ss",
             "en": "tbsp"
           }
+        },
+        {
+          "name": {
+            "no": "Salt",
+            "en": "Salt"
+          },
+          "amount": 1,
+          "unit": {
+            "no": "ts",
+            "en": "tsp"
+          }
+        },
+        {
+          "name": {
+            "no": "Pepper",
+            "en": "Pepper"
+          },
+          "amount": 0.5,
+          "unit": {
+            "no": "ts",
+            "en": "tsp"
+          }
         }
       ],
       "instructions": {
         "no": [
-          "1. Skjær kyllingen i strimler og stek den gjennom i en panne.",
+          "1. Skjær kyllingen i strimler, krydre med salt og pepper, og stek den i en 24-26 cm panne på middels-høy varme i 5-6 minutter til den ikke lenger er rosa inni.",
           "2. Kutt paprika og rødløk i tynne strimler, fres dem lett.",
           "3. Legg ost, kylling og grønnsaker på halvparten av en tortilla, og fold den andre halvdelen over.",
-          "4. Stek quesadillaen i en panne med litt olje på middels varme, 2-3 minutter på hver side til den er gyllen og osten har smeltet.",
+          "4. Stek quesadillaen i en 24-26 cm panne med litt olje på middels varme, 2-3 minutter på hver side til den er gyllen og osten har smeltet.",
           "5. Skjær i trekanter og server."
         ],
         "en": [
-          "1. Cut the chicken into strips and cook it through in a pan.",
+          "1. Cut the chicken into strips, season with salt and pepper, and cook in a 24-26cm pan over medium-high heat for 5-6 minutes, until no longer pink inside.",
           "2. Cut the bell pepper and red onion into thin strips, sauté lightly.",
           "3. Place cheese, chicken and vegetables on half of a tortilla, and fold the other half over.",
-          "4. Cook the quesadilla in a pan with a little oil over medium heat, 2-3 minutes per side until golden and the cheese has melted.",
+          "4. Cook the quesadilla in a 24-26cm pan with a little oil over medium heat, 2-3 minutes per side until golden and the cheese has melted.",
           "5. Cut into wedges and serve."
         ]
       }

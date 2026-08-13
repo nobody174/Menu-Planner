@@ -72,8 +72,8 @@
         },
         {
           "name": {
-            "no": "Løk",
-            "en": "Onion"
+            "no": "Løk (finhakket)",
+            "en": "Onion (chopped)"
           },
           "amount": 2,
           "unit": {
@@ -83,8 +83,8 @@
         },
         {
           "name": {
-            "no": "Hvitløk",
-            "en": "Garlic"
+            "no": "Hvitløk (finhakket)",
+            "en": "Garlic (minced)"
           },
           "amount": 3,
           "unit": {
@@ -94,8 +94,8 @@
         },
         {
           "name": {
-            "no": "Brun sopp",
-            "en": "Brown mushroom"
+            "no": "Brun sopp (i skiver)",
+            "en": "Brown mushroom (sliced)"
           },
           "amount": 300,
           "unit": {
@@ -124,28 +124,74 @@
             "no": "ss",
             "en": "tbsp"
           }
+        },
+        {
+          "name": {
+            "no": "Olje (til steking, om nødvendig)",
+            "en": "Oil (for browning, if needed)"
+          },
+          "amount": 1,
+          "unit": {
+            "no": "ss",
+            "en": "tbsp"
+          }
+        },
+        {
+          "name": {
+            "no": "Salt og pepper",
+            "en": "Salt and pepper"
+          },
+          "amount": 1,
+          "unit": {
+            "no": "etter smak",
+            "en": "to taste"
+          }
+        },
+        {
+          "name": {
+            "no": "Potet (skrelt, i biter)",
+            "en": "Potatoes (peeled, chopped)"
+          },
+          "amount": 800,
+          "unit": {
+            "no": "gram",
+            "en": "g"
+          }
+        },
+        {
+          "name": {
+            "no": "Melk (varm)",
+            "en": "Milk (warm)"
+          },
+          "amount": 150,
+          "unit": {
+            "no": "ml",
+            "en": "ml"
+          }
         }
       ],
       "instructions": {
         "no": [
-          "1. Steik speket til det er sprøtt, ta det ut.",
-          "2. Steik kylingen til den er gylden.",
-          "3. Tilsett løk, hvitløk og tomat-puré.",
+          "1. Varm en stor gryte (ca. 26-28 cm) på middels-høy varme. Steik speket til det er sprøtt og fettet er rent ut, ta speket ut og sett til side. Tilsett olje i pannen hvis det ikke er nok bacon-fett.",
+          "2. Krydre kyllingen med salt og pepper, og steik den i speke-fettet til den er gyllenbrun på alle sider (ca. 8-10 minutter).",
+          "3. Tilsett finhakket løk, finhakket hvitløk og tomat-puré, og fres i 2-3 minutter.",
           "4. Hell på rødvin og buljong.",
-          "5. Tilsett speket og la det småkoke i 45 minutter.",
-          "6. Tilsett sopp og kok 15 minutter til.",
+          "5. Tilsett speket igjen og la det småkoke tildekket i 45 minutter, til kyllingen er mør og løsner lett fra beinet.",
+          "6. Tilsett sopp i skiver og kok 15 minutter til, til sausen har tyknet noe og sopp er mør.",
           "7. Smak til med salt og pepper.",
-          "8. Server med poteter eller brød."
+          "8. Kok potetene møre i saltet vann i ca. 20 minutter, hell av vannet og mos med varm melk, smak til med salt og pepper.",
+          "9. Server coq au vin varm med potetmosen ved siden av."
         ],
         "en": [
-          "1. Fry bacon until crispy, remove it.",
-          "2. Brown the chicken.",
-          "3. Add onion, garlic and tomato paste.",
+          "1. Heat a large pot (about 26-28cm / 10-11in) over medium-high heat. Fry the bacon until crispy and its fat has rendered, remove bacon and set aside. Add oil to the pot if there isn't enough bacon fat.",
+          "2. Season the chicken with salt and pepper, then brown it in the bacon fat until golden on all sides (about 8-10 minutes).",
+          "3. Add the chopped onion, minced garlic and tomato paste, and cook for 2-3 minutes.",
           "4. Pour in red wine and broth.",
-          "5. Add bacon and simmer for 45 minutes.",
-          "6. Add mushrooms and cook 15 more minutes.",
+          "5. Return the bacon to the pot and simmer covered for 45 minutes, until the chicken is tender and pulls easily from the bone.",
+          "6. Add the sliced mushrooms and cook 15 more minutes, until the sauce has thickened slightly and mushrooms are tender.",
           "7. Season with salt and pepper.",
-          "8. Serve with potatoes or bread."
+          "8. Boil the potatoes in salted water until tender, about 20 minutes, drain and mash with the warm milk, then season with salt and pepper.",
+          "9. Serve the coq au vin hot with the mashed potatoes alongside."
         ]
       }
     },
@@ -197,8 +243,8 @@
         },
         {
           "name": {
-            "no": "Løk",
-            "en": "Onion"
+            "no": "Løk (finhakket)",
+            "en": "Onion (chopped)"
           },
           "amount": 3,
           "unit": {
@@ -208,8 +254,8 @@
         },
         {
           "name": {
-            "no": "Hvitløk",
-            "en": "Garlic"
+            "no": "Hvitløk (finhakket)",
+            "en": "Garlic (minced)"
           },
           "amount": 2,
           "unit": {
@@ -219,8 +265,8 @@
         },
         {
           "name": {
-            "no": "Bell paprika",
-            "en": "Bell pepper"
+            "no": "Bell paprika (i strimler)",
+            "en": "Bell pepper (sliced)"
           },
           "amount": 2,
           "unit": {
@@ -230,8 +276,8 @@
         },
         {
           "name": {
-            "no": "Tomat",
-            "en": "Tomato"
+            "no": "Hermetiske knuste tomater",
+            "en": "Canned crushed tomatoes"
           },
           "amount": 400,
           "unit": {
@@ -282,30 +328,43 @@
             "no": "etter smak",
             "en": "to taste"
           }
+        },
+        {
+          "name": {
+            "no": "Potet (skrelt, i biter)",
+            "en": "Potatoes (peeled, cut into chunks)"
+          },
+          "amount": 800,
+          "unit": {
+            "no": "gram",
+            "en": "g"
+          }
         }
       ],
       "instructions": {
         "no": [
-          "1. Varm olje i en stor gryte",
+          "1. Varm olje i en stor gryte (ca. 26-28 cm)",
           "2. Brun kylling på alle sider, fjern fra gryta",
           "3. Steak løk, hvitløk og paprika i samme gryte",
           "4. Tilsett paprikapulver, rør godt",
-          "5. Tilbake kyllingen, tilsett tomat og buljong",
-          "6. Dekk og simrer 30-35 minutter til kyllingen er mør",
+          "5. Tilbake kyllingen, tilsett hermetiske knuste tomater og buljong",
+          "6. Dekk og simrer 30-35 minutter til kyllingbitene er møre og kjernetemperaturen er minst 74°C",
           "7. Tilsett fløte, varm igjennom",
           "8. Smak og krydre etter ønske",
-          "9. Serv med rød potet eller nudler"
+          "9. Kok potetbitene møre i saltet vann i ca. 15-18 minutter og hell av vannet",
+          "10. Serv paprikashen varm med de kokte potetene ved siden av"
         ],
         "en": [
-          "1. Heat oil in a large pot",
+          "1. Heat oil in a large pot (about 26-28 cm / 10-11 inch)",
           "2. Brown chicken on all sides, remove from pot",
           "3. Fry onion, garlic and pepper in same pot",
           "4. Add paprika powder, stir well",
-          "5. Return chicken, add tomato and broth",
-          "6. Cover and simmer 30-35 minutes until chicken is tender",
+          "5. Return chicken, add canned crushed tomatoes and broth",
+          "6. Cover and simmer 30-35 minutes until chicken cubes are tender and internal temperature reaches at least 74°C/165°F",
           "7. Add cream, heat through",
           "8. Taste and season as desired",
-          "9. Serve with boiled potato or noodles"
+          "9. Boil the potato chunks in salted water until tender, about 15-18 minutes, then drain",
+          "10. Serve the paprikash hot with the boiled potatoes alongside"
         ]
       }
     },
@@ -408,32 +467,69 @@
             "no": "ml",
             "en": "ml"
           }
+        },
+        {
+          "name": {
+            "no": "Rødkål (strimlet)",
+            "en": "Red cabbage (shredded)"
+          },
+          "amount": 800,
+          "unit": {
+            "no": "gram",
+            "en": "g"
+          }
+        },
+        {
+          "name": {
+            "no": "Eplecidereddik",
+            "en": "Apple cider vinegar"
+          },
+          "amount": 3,
+          "unit": {
+            "no": "ss",
+            "en": "tbsp"
+          }
+        },
+        {
+          "name": {
+            "no": "Sukker",
+            "en": "Sugar"
+          },
+          "amount": 2,
+          "unit": {
+            "no": "ss",
+            "en": "tbsp"
+          }
         }
       ],
       "instructions": {
         "no": [
           "1. Tørk kalkunen på innsiden og utsiden.",
-          "2. Fyll kalkuinen med frynsede sitronskiver, timen og laurbær.",
-          "3. Bind lårene sammen med norgekortnorsk snor.",
+          "2. Fyll kalkunen med sitronskiver, timian og laurbær.",
+          "3. Bind lårene sammen med hyssing/kjøkkensnor.",
           "4. Gnid smør over hele kalkunen, salt og pepper.",
-          "5. Legg kalkunen brystkant opp på en roastingsplatter.",
+          "5. Legg kalkunen brystkant opp på en langpanne, og hell buljongen i bunnen av pannen.",
           "6. Bak på 180°C i ca. 2,5-3 timer (15 minutter per 500g + 20 minutter).",
-          "7. Vann kalkunen hvert 30. minutt med pannesaft.",
-          "8. Kontroller temperaturen innvendig: 75°C når lårene og brystet er rørt.",
+          "7. Øs kalkunen hvert 30. minutt med pannesaft/buljongen fra bunnen av pannen.",
+          "8. Kontroller temperaturen innvendig: 74-75°C i lårene og brystet.",
           "9. La kalkunen hvile i 20 minutter før servering.",
-          "10. Lag saus fra pansaften."
+          "10. Lag saus av pannesaften/buljongen som er igjen i pannen.",
+          "11. Mens kalkunen steker, la den strimlede rødkålen surre i en kjele med eplecidereddik og sukker, tildekket på svak varme i ca. 45-60 minutter til den er mør, rør av og til.",
+          "12. Server den braiserte rødkålen varm sammen med den skårne kalkunen."
         ],
         "en": [
           "1. Pat turkey dry inside and outside.",
-          "2. Fill turkey with sliced lemon, thyme and bay leaf.",
-          "3. Tie legs together with string.",
-          "4. Rub butter over whole turkey, salt and pepper.",
-          "5. Place turkey breast up on a roasting pan.",
+          "2. Fill the turkey with sliced lemon, thyme and bay leaf.",
+          "3. Tie the legs together with kitchen string.",
+          "4. Rub butter over the whole turkey, then season with salt and pepper.",
+          "5. Place the turkey breast-side up on a roasting pan and pour the broth into the bottom of the pan.",
           "6. Roast at 180°C for about 2.5-3 hours (15 min per 500g + 20 min).",
-          "7. Baste turkey every 30 minutes with pan juices.",
-          "8. Check internal temperature: 75°C when legs and breast are pierced.",
+          "7. Baste the turkey every 30 minutes with the pan juices/broth from the bottom of the pan.",
+          "8. Check internal temperature: 74-75°C in the thighs and breast.",
           "9. Let turkey rest 20 minutes before serving.",
-          "10. Make gravy from pan juices."
+          "10. Make gravy from the pan juices/remaining broth.",
+          "11. While the turkey roasts, simmer the shredded red cabbage with the cider vinegar and sugar in a covered pot over low heat for about 45-60 minutes until tender, stirring occasionally.",
+          "12. Serve the braised red cabbage warm alongside the carved turkey."
         ]
       }
     },
@@ -525,6 +621,39 @@
             "no": "etter smak",
             "en": "to taste"
           }
+        },
+        {
+          "name": {
+            "no": "Rødkål (strimlet)",
+            "en": "Red cabbage (shredded)"
+          },
+          "amount": 600,
+          "unit": {
+            "no": "gram",
+            "en": "g"
+          }
+        },
+        {
+          "name": {
+            "no": "Rødvinseddik",
+            "en": "Red wine vinegar"
+          },
+          "amount": 2,
+          "unit": {
+            "no": "ss",
+            "en": "tbsp"
+          }
+        },
+        {
+          "name": {
+            "no": "Sukker",
+            "en": "Sugar"
+          },
+          "amount": 2,
+          "unit": {
+            "no": "ss",
+            "en": "tbsp"
+          }
         }
       ],
       "instructions": {
@@ -532,19 +661,25 @@
           "1. Tørk anden godt og gni inn salt og pepper både innvendig og utvendig.",
           "2. Fyll anden med eple og sviske.",
           "3. Stikk hull i skinnet med en gaffel for å la fettet renne av under steking.",
-          "4. Stek anden brystkant opp i ovnen på 160°C i ca. 2 timer.",
+          "4. Sett anden brystkant opp på en rist over en langpanne/ildfast form, slik at fettet kan dryppe av under steking. Stek i ovnen på 160°C i ca. 2 timer.",
           "5. Bland marmelade og soyasaus til en glasur.",
           "6. Pensle anden med glasuren de siste 20 minuttene og skru opp til 200°C for sprø skinn.",
-          "7. La anden hvile i 15 minutter før den deles og serveres."
+          "7. Kontroller at kjernetemperaturen er minst 74°C i det tykkeste stedet av låret.",
+          "8. La anden hvile i 15 minutter før den deles og serveres. Fyllet av eple og sviske kan serveres sammen med anden eller kastes - begge deler er greit.",
+          "9. Mens anden steker, la den strimlede rødkålen surre tildekket i en kjele med rødvinseddik og sukker på svak varme i ca. 45 minutter til den er mør.",
+          "10. Server den braiserte rødkålen varm ved siden av den oppskårne anden."
         ],
         "en": [
           "1. Pat the duck dry and rub salt and pepper both inside and outside.",
           "2. Stuff the duck with the apple and prunes.",
           "3. Prick the skin with a fork to let the fat drain off during roasting.",
-          "4. Roast the duck breast-side up in the oven at 160°C for about 2 hours.",
+          "4. Place the duck breast-side up on a rack set over a roasting pan/dish, so the fat can drip away during cooking. Roast in the oven at 160°C for about 2 hours.",
           "5. Mix the marmalade and soy sauce to make a glaze.",
           "6. Brush the duck with the glaze for the last 20 minutes and increase the temperature to 200°C for crispy skin.",
-          "7. Let the duck rest for 15 minutes before carving and serving."
+          "7. Check that the internal temperature is at least 74°C at the thickest part of the thigh.",
+          "8. Let the duck rest for 15 minutes before carving and serving. The apple and prune stuffing can be served alongside the duck or discarded - either is fine.",
+          "9. While the duck roasts, simmer the shredded red cabbage, covered, with the red wine vinegar and sugar over low heat for about 45 minutes until tender.",
+          "10. Serve the braised red cabbage warm alongside the carved duck."
         ]
       }
     },
@@ -646,7 +781,8 @@
           "4. Sett gåsen på rist over en langpanne med vann og stek på 150°C i ca. 3 til 3,5 timer.",
           "5. Øs fettet av langpannen jevnlig under stekingen.",
           "6. Skru opp temperaturen til 200°C de siste 20 minuttene for å gjøre skinnet sprøtt.",
-          "7. La gåsen hvile i 20 minutter før den deles opp og serveres."
+          "7. Kontroller at kjernetemperaturen er minst 74°C i det tykkeste stedet av låret.",
+          "8. La gåsen hvile i 20 minutter før den deles opp og serveres."
         ],
         "en": [
           "1. Pat the goose dry and rub salt and pepper inside and out.",
@@ -655,7 +791,8 @@
           "4. Place the goose on a rack over a roasting pan with water and roast at 150°C for about 3 to 3.5 hours.",
           "5. Spoon off the fat from the roasting pan periodically during cooking.",
           "6. Increase the temperature to 200°C for the last 20 minutes to crisp up the skin.",
-          "7. Let the goose rest for 20 minutes before carving and serving."
+          "7. Check that the internal temperature is at least 74°C at the thickest part of the thigh.",
+          "8. Let the goose rest for 20 minutes before carving and serving."
         ]
       }
     },
@@ -849,22 +986,33 @@
             "no": "stk",
             "en": "pcs"
           }
+        },
+        {
+          "name": {
+            "no": "Salt og pepper",
+            "en": "Salt and pepper"
+          },
+          "amount": 1,
+          "unit": {
+            "no": "etter smak",
+            "en": "to taste"
+          }
         }
       ],
       "instructions": {
         "no": [
-          "1. Forbered kalkunen",
-          "2. Lag fyll med brød og løk",
-          "3. Fylt kalkunen",
-          "4. Bak på 175°C i 3-4 timer",
-          "5. La hvile før serving"
+          "1. Tørk kalkunen godt med papir innvendig og utvendig, og gni salt og pepper over hele kalkunen, både innvendig og utvendig.",
+          "2. Kutt brødet i terninger og fres finhakket løk i litt av smøret til den er blank. Smelt resten av smøret. Visp eggene lett. Bland brødterninger, stekt løk, smeltet smør og egg i en bolle, og smak til med salt og pepper.",
+          "3. Fyll kalkunen med brødfyllet like før steking.",
+          "4. Bak på 175°C i 3-4 timer, til kjernetemperaturen i lårene og brystet er minst 75°C. Sjekk også temperaturen i midten av fyllet — den bør også være minst 75°C, siden fyllet kan henge etter kjøttet.",
+          "5. La kalkunen hvile i 20 minutter før den deles og serveres."
         ],
         "en": [
-          "1. Prepare turkey",
-          "2. Make stuffing with bread and onion",
-          "3. Stuff the turkey",
-          "4. Roast at 175°C for 3-4 hours",
-          "5. Rest before serving"
+          "1. Pat the turkey dry with paper towels inside and out, then season generously with salt and pepper, both inside and outside.",
+          "2. Cube the bread and sauté the chopped onion in some of the butter until translucent. Melt the remaining butter. Lightly beat the eggs. Mix the bread cubes, sautéed onion, melted butter and beaten eggs in a bowl, and season with salt and pepper.",
+          "3. Stuff the turkey with the bread mixture just before roasting.",
+          "4. Roast at 175°C for 3-4 hours, until the internal temperature in the thighs and breast reaches at least 75°C. Also check the temperature at the center of the stuffing — it should also reach at least 75°C, since stuffing can lag behind the meat.",
+          "5. Let the turkey rest for 20 minutes before carving and serving."
         ]
       }
     },
@@ -946,33 +1094,87 @@
             "no": "gram",
             "en": "g"
           }
+        },
+        {
+          "name": {
+            "no": "Salt og pepper",
+            "en": "Salt and pepper"
+          },
+          "amount": 1,
+          "unit": {
+            "no": "etter smak",
+            "en": "to taste"
+          }
+        },
+        {
+          "name": {
+            "no": "Potet (skrelt, i biter)",
+            "en": "Potatoes (peeled, chopped)"
+          },
+          "amount": 700,
+          "unit": {
+            "no": "gram",
+            "en": "g"
+          }
+        },
+        {
+          "name": {
+            "no": "Fløte",
+            "en": "Cream"
+          },
+          "amount": 100,
+          "unit": {
+            "no": "ml",
+            "en": "ml"
+          }
+        },
+        {
+          "name": {
+            "no": "Bladspinat",
+            "en": "Baby spinach"
+          },
+          "amount": 250,
+          "unit": {
+            "no": "gram",
+            "en": "g"
+          }
         }
       ],
       "instructions": {
         "no": [
-          "1. Sterk andebrystet på høy varme",
-          "2. Fjern og la hvile",
-          "3. Lag saus med appelsinjuice og honning",
-          "4. Skjær andebrystet",
-          "5. Server med sausen"
+          "1. Rutt skinnet på andebrystet i et rutemønster med en skarp kniv (skjær bare gjennom fettet, ikke kjøttet), og krydre med salt og pepper på begge sider.",
+          "2. Legg andebrystet med skinnsiden ned i en kald, tørr stekepanne og sett på middels-høy varme. Stek i 6-7 minutter til skinnet er sprøtt og gyllent og det meste av fettet har smeltet ut.",
+          "3. Snu andebrystet og stek videre i 3-5 minutter på kjøttsiden til ønsket stekegrad (ca. 57-60°C kjernetemperatur for medium/rosa, som er vanlig for andebryst - stek til minst 63°C hvis du foretrekker gjennomstekt).",
+          "4. Fjern andebrystet fra pannen og la det hvile 5-10 minutter under aluminiumsfolie før det skjæres.",
+          "5. Press saften ut av appelsinene.",
+          "6. Hell av det meste av fettet fra pannen, behold ca. 1 ss. Tilsett appelsinjuice, honning og kjøttbuljong i pannen og la det småkoke til sausen har redusert og tyknet noe (ca. 5 minutter). Visp inn smøret til sausen er blank og glatt.",
+          "7. Skjær andebrystet i skiver.",
+          "8. Mens anden hviler, kok potetene møre i saltet vann i ca. 15-18 minutter, hell av vannet og mos med fløte til en glatt potetpuré. Smak til med salt og pepper.",
+          "9. Fres bladspinaten raskt i litt av det avhelte andefettet til den vissner, ca. 1-2 minutter.",
+          "10. Server andebrystet med potetpuré, den fresede spinaten og appelsinsausen."
         ],
         "en": [
-          "1. Sear duck breast on high heat",
-          "2. Remove and rest",
-          "3. Make sauce with orange juice and honey",
-          "4. Slice duck breast",
-          "5. Serve with sauce"
+          "1. Score the duck breast skin in a crosshatch pattern with a sharp knife (cutting only through the fat, not the meat), and season both sides with salt and pepper.",
+          "2. Place the duck breast skin-side down in a cold, dry pan and set over medium-high heat. Cook for 6-7 minutes until the skin is crisp and golden and most of the fat has rendered out.",
+          "3. Flip the duck breast and cook for a further 3-5 minutes on the meat side to your desired doneness (about 57-60°C internal temperature for medium/pink, which is standard for duck breast - cook to at least 63°C if you prefer it well done).",
+          "4. Remove the duck breast from the pan and let it rest for 5-10 minutes under foil before slicing.",
+          "5. Juice the oranges.",
+          "6. Pour off most of the fat from the pan, keeping about 1 tbsp. Add the orange juice, honey and beef broth to the pan and simmer until the sauce has reduced and thickened slightly (about 5 minutes). Whisk in the butter until the sauce is glossy and smooth.",
+          "7. Slice the duck breast.",
+          "8. While the duck rests, boil the potatoes in salted water until tender, about 15-18 minutes, drain and mash with the cream into a smooth purée. Season with salt and pepper.",
+          "9. Quickly sauté the spinach in a little of the reserved duck fat until wilted, about 1-2 minutes.",
+          "10. Serve the duck breast with the potato purée, sautéed spinach and orange sauce."
         ]
       }
     },
     {
       "id": "sum_085",
       "title": {
-        "no": "Vietnamesisk Rullér med Fisjesaus",
+        "no": "Vietnamesisk Ruller med Fiskesaus",
         "en": "Vietnamese Rolls with Fish Sauce"
       },
       "subtitle": {
-        "no": "Papirrollér med kylling og fisjesaus",
+        "no": "Papirruller med kylling og fiskesaus",
         "en": "Paper rolls with chicken and fish sauce"
       },
       "difficulty": "easy",
@@ -1004,8 +1206,8 @@
         },
         {
           "name": {
-            "no": "Grilllagd kykling",
-            "en": "Grilled chicken"
+            "no": "Grillet kylling (strimlet)",
+            "en": "Grilled chicken (shredded)"
           },
           "amount": 300,
           "unit": {
@@ -1015,8 +1217,8 @@
         },
         {
           "name": {
-            "no": "Salat",
-            "en": "Lettuce"
+            "no": "Salat (revet i biter)",
+            "en": "Lettuce (torn into pieces)"
           },
           "amount": 150,
           "unit": {
@@ -1026,7 +1228,7 @@
         },
         {
           "name": {
-            "no": "Mynta",
+            "no": "Mynte",
             "en": "Mint"
           },
           "amount": 40,
@@ -1037,7 +1239,7 @@
         },
         {
           "name": {
-            "no": "Fisjesaus",
+            "no": "Fiskesaus",
             "en": "Fish sauce"
           },
           "amount": 50,
@@ -1049,16 +1251,16 @@
       ],
       "instructions": {
         "no": [
-          "1. Fukta rispapiret",
-          "2. Legg salat, kykling og mynta",
-          "3. Rull tett",
-          "4. Server med fisjesaus"
+          "1. Dypp rispapiret i lunkent vann i 10-15 sekunder til det blir myknet og bøyelig, legg det så på en fuktig skjærefjøl.",
+          "2. Legg salat, strimlet kylling og mynte på den nedre tredjedelen av rispapiret.",
+          "3. Rull tett, brett inn sidene underveis. Regn med ca. 4 ruller per person.",
+          "4. Server med fiskesaus."
         ],
         "en": [
-          "1. Wet rice paper",
-          "2. Add lettuce, chicken and mint",
-          "3. Roll tightly",
-          "4. Serve with fish sauce"
+          "1. Dip the rice paper in warm water for 10-15 seconds until softened and pliable, then place it on a damp cutting board.",
+          "2. Place lettuce, shredded chicken and mint on the lower third of the rice paper.",
+          "3. Roll tightly, folding in the sides as you go. Plan on about 4 rolls per person.",
+          "4. Serve with fish sauce."
         ]
       }
     },
@@ -1111,8 +1313,8 @@
         },
         {
           "name": {
-            "no": "Hvitløk",
-            "en": "Garlic"
+            "no": "Hvitløk (finhakket)",
+            "en": "Garlic (minced)"
           },
           "amount": 40,
           "unit": {
@@ -1122,8 +1324,8 @@
         },
         {
           "name": {
-            "no": "Chili",
-            "en": "Red chili"
+            "no": "Chili (finhakket)",
+            "en": "Red chili (chopped)"
           },
           "amount": 2,
           "unit": {
@@ -1141,22 +1343,46 @@
             "no": "ml",
             "en": "ml"
           }
+        },
+        {
+          "name": {
+            "no": "Olje",
+            "en": "Oil"
+          },
+          "amount": 2,
+          "unit": {
+            "no": "ss",
+            "en": "tbsp"
+          }
+        },
+        {
+          "name": {
+            "no": "Jasminris",
+            "en": "Jasmine rice"
+          },
+          "amount": 300,
+          "unit": {
+            "no": "gram",
+            "en": "g"
+          }
         }
       ],
       "instructions": {
         "no": [
-          "1. Sterk kjøtt i olje",
-          "2. Tilsett hakket hvitløk og chili",
-          "3. Tilsett fiskesaus",
-          "4. Fold inn basilikum",
-          "5. Server varmt"
+          "1. Skyll jasminrisen og kok den etter posens anvisning (vanligvis ris og vann i forhold 1:1,5, kok opp, la det småkoke tildekket i ca. 12 minutter og la det så hvile 5 minutter).",
+          "2. Sterk kjøtt i olje til det ikke lenger er rosa, ca. 5-6 minutter",
+          "3. Tilsett hakket hvitløk og chili",
+          "4. Tilsett fiskesaus",
+          "5. Fold inn basilikum",
+          "6. Server varmt over den kokte jasminrisen"
         ],
         "en": [
-          "1. Fry meat in oil",
-          "2. Add chopped garlic and chili",
-          "3. Add fish sauce",
-          "4. Fold in basil",
-          "5. Serve hot"
+          "1. Rinse the jasmine rice and cook according to package directions (typically a 1:1.5 rice-to-water ratio, bring to a boil, simmer covered for about 12 minutes, then let it rest for 5 minutes).",
+          "2. Fry the meat in oil until no longer pink, about 5-6 minutes",
+          "3. Add chopped garlic and chili",
+          "4. Add fish sauce",
+          "5. Fold in basil",
+          "6. Serve hot over the cooked jasmine rice"
         ]
       }
     }

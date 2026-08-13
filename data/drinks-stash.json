@@ -1,6 +1,6 @@
 {
   "_note": "Drink recipes (mulled wine, punch, glogg) removed from the dinner recipe packs on 2026-06-30. Not desserts, but not dinner dishes either - kept intact here for a possible future holiday-drinks feature.",
-  "recipeCount": 4,
+  "recipeCount": 5,
   "recipes": [
     {
       "id": "nd_096",
@@ -464,6 +464,167 @@
         ]
       },
       "_original_pack": "pack_04_holiday.json"
+    },
+    {
+      "id": "hol_002",
+      "title": {
+        "no": "Juleglogg",
+        "en": "Christmas Mulled Wine"
+      },
+      "subtitle": {
+        "no": "Tradisjonell varm juldrink",
+        "en": "Traditional warm Christmas drink"
+      },
+      "difficulty": "easy",
+      "cookTimeMinutes": 30,
+      "servings": 8,
+      "category": "Holiday Recipes",
+      "tags": [
+        "christmas",
+        "drink",
+        "warm",
+        "festive"
+      ],
+      "allergens": [
+        "nuts"
+      ],
+      "ingredients": [
+        {
+          "name": {
+            "no": "Rødvin",
+            "en": "Red wine"
+          },
+          "amount": 1,
+          "unit": {
+            "no": "liter",
+            "en": "liter"
+          }
+        },
+        {
+          "name": {
+            "no": "Brennevin (eller aquavit)",
+            "en": "Spirits (or aquavit)"
+          },
+          "amount": 150,
+          "unit": {
+            "no": "ml",
+            "en": "ml"
+          }
+        },
+        {
+          "name": {
+            "no": "Sukker",
+            "en": "Sugar"
+          },
+          "amount": 75,
+          "unit": {
+            "no": "gram",
+            "en": "g"
+          }
+        },
+        {
+          "name": {
+            "no": "Kanelstang",
+            "en": "Cinnamon stick"
+          },
+          "amount": 2,
+          "unit": {
+            "no": "stk",
+            "en": "pieces"
+          }
+        },
+        {
+          "name": {
+            "no": "Nellik",
+            "en": "Cloves"
+          },
+          "amount": 6,
+          "unit": {
+            "no": "stk",
+            "en": "pieces"
+          }
+        },
+        {
+          "name": {
+            "no": "Kardemomme",
+            "en": "Cardamom"
+          },
+          "amount": 3,
+          "unit": {
+            "no": "stk",
+            "en": "pieces"
+          }
+        },
+        {
+          "name": {
+            "no": "Ingefær (frisk)",
+            "en": "Ginger (fresh)"
+          },
+          "amount": 20,
+          "unit": {
+            "no": "gram",
+            "en": "g"
+          }
+        },
+        {
+          "name": {
+            "no": "Appelsin",
+            "en": "Orange"
+          },
+          "amount": 2,
+          "unit": {
+            "no": "stk",
+            "en": "pieces"
+          }
+        },
+        {
+          "name": {
+            "no": "Rosiner (valgfritt, til servering)",
+            "en": "Raisins (optional, for serving)"
+          },
+          "amount": 50,
+          "unit": {
+            "no": "gram",
+            "en": "g"
+          }
+        },
+        {
+          "name": {
+            "no": "Mandler (valgfritt, til servering)",
+            "en": "Almonds (optional, for serving)"
+          },
+          "amount": 50,
+          "unit": {
+            "no": "gram",
+            "en": "g"
+          }
+        }
+      ],
+      "instructions": {
+        "no": [
+          "1. Hell rødvin i en gryte.",
+          "2. Tilsett sukker, kanelstang, nellik, kardemomme og frisk ingefær.",
+          "3. Skjær appelsinene i tynne skiver og legg dem til.",
+          "4. Varm opp til ca. 65-70°C (ikke kok).",
+          "5. La det småsimre i 15-20 minutter.",
+          "6. Fjern fra varmen og tilsett brennevinen.",
+          "7. Server varmt i små kopper.",
+          "8. Tradisjonelt serveres med rosiner og mandler."
+        ],
+        "en": [
+          "1. Pour red wine into a pot.",
+          "2. Add sugar, cinnamon stick, cloves, cardamom and fresh ginger.",
+          "3. Slice oranges and add them.",
+          "4. Heat to about 65-70°C (do not boil).",
+          "5. Let simmer for 15-20 minutes.",
+          "6. Remove from heat and add spirits.",
+          "7. Serve hot in small cups.",
+          "8. Traditionally served with raisins and almonds."
+        ]
+      },
+      "packIcon": "🎄",
+      "time_minutes": 30,
+      "_original_pack": "recipes_db.json (moved from dinner set — miscategorized as a dinner main)"
     }
   ]
 }

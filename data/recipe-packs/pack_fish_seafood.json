@@ -21,8 +21,8 @@
         "en": "Fish Gratin"
       },
       "subtitle": {
-        "no": "Norsk gratinert fiskérett med poteter",
-        "en": "Norwegian gratined fish dish with potatoes"
+        "no": "Norsk gratinert fiskérett med poteter (ildfast form ca. 2 liter)",
+        "en": "Norwegian gratined fish dish with potatoes (about 2L baking dish)"
       },
       "difficulty": "medium",
       "cookTimeMinutes": 50,
@@ -115,6 +115,39 @@
             "no": "etter smak",
             "en": "to taste"
           }
+        },
+        {
+          "name": {
+            "no": "Agurk",
+            "en": "Cucumber"
+          },
+          "amount": 1,
+          "unit": {
+            "no": "stk",
+            "en": "pc"
+          }
+        },
+        {
+          "name": {
+            "no": "Eddik",
+            "en": "Vinegar"
+          },
+          "amount": 2,
+          "unit": {
+            "no": "ss",
+            "en": "tbsp"
+          }
+        },
+        {
+          "name": {
+            "no": "Sukker",
+            "en": "Sugar"
+          },
+          "amount": 1,
+          "unit": {
+            "no": "ss",
+            "en": "tbsp"
+          }
         }
       ],
       "instructions": {
@@ -122,17 +155,21 @@
           "1. Kok poteter til de er halvkjøpt, kutt dem i skiver.",
           "2. Lag en béchamel-saus: smelt smør, tilsett mel og rør godt.",
           "3. Tilsett melk sakte mens du rører.",
-          "4. Lag lag av poteter, fisk og saus i en ildfast form.",
+          "4. Lag lag av poteter, fisk og saus i en ildfast form (ca. 2 liter), og salt og pepre hvert lag med poteter og fisk.",
           "5. Helles av resten av sausen og strø ost på toppen.",
-          "6. Bak på 200°C i ca. 30 minutter til det er gyllent."
+          "6. Bak på 200°C i ca. 30 minutter til det er gyllent.",
+          "7. Lag agurksalat: skjær agurken i tynne skiver, bland med eddik, sukker og litt salt, la trekke 10 minutter.",
+          "8. Server fiskegratengen med agurksalaten ved siden av."
         ],
         "en": [
           "1. Boil potatoes until half-cooked, slice them.",
           "2. Make a béchamel sauce: melt butter, add flour and stir well.",
           "3. Add milk slowly while stirring.",
-          "4. Layer potatoes, fish and sauce in a baking dish.",
+          "4. Layer potatoes, fish and sauce in a baking dish (about 2L), seasoning each layer of potatoes and fish with salt and pepper.",
           "5. Pour remaining sauce and sprinkle cheese on top.",
-          "6. Bake at 200°C for about 30 minutes until golden."
+          "6. Bake at 200°C for about 30 minutes until golden.",
+          "7. Make cucumber salad: slice the cucumber thinly, toss with vinegar, sugar and a pinch of salt, let sit for 10 minutes.",
+          "8. Serve the fish gratin with the cucumber salad on the side."
         ]
       }
     },
@@ -215,6 +252,17 @@
             "no": "etter smak",
             "en": "to taste"
           }
+        },
+        {
+          "name": {
+            "no": "Egg (hardkokte, valgfritt)",
+            "en": "Eggs (hard-boiled, optional)"
+          },
+          "amount": 2,
+          "unit": {
+            "no": "stk",
+            "en": "pieces"
+          }
         }
       ],
       "instructions": {
@@ -223,16 +271,18 @@
           "2. Skift vannet flere ganger.",
           "3. Kok fisken i en gryte med friskt vann i ca. 20 minutter.",
           "4. Kok poteter og løk separat.",
-          "5. Server fisken med poteter, løk og smørsaus.",
-          "6. Garner med egg og løk hvis ønsket."
+          "5. Smelt smøret i en liten kjele og krydre med salt og pepper til en enkel smørsaus.",
+          "6. Server fisken med poteter, løk og smørsausen.",
+          "7. Garner med hakkede hardkokte egg hvis ønsket."
         ],
         "en": [
           "1. Soak klippfisk in cold water for at least 24 hours.",
           "2. Change the water several times.",
           "3. Boil the fish in fresh water for about 20 minutes.",
           "4. Boil potatoes and onion separately.",
-          "5. Serve fish with potatoes, onion and butter sauce.",
-          "6. Garnish with egg and onion if desired."
+          "5. Melt the butter in a small saucepan and season with salt and pepper to make a simple butter sauce.",
+          "6. Serve fish with potatoes, onion and the butter sauce.",
+          "7. Garnish with chopped hard-boiled eggs if desired."
         ]
       }
     },
@@ -296,8 +346,8 @@
         },
         {
           "name": {
-            "no": "Ertebønner (tørket)",
-            "en": "Yellow peas (dried)"
+            "no": "Ertebønner (tørket, bløtlagt over natten)",
+            "en": "Yellow peas (dried, soaked overnight)"
           },
           "amount": 400,
           "unit": {
@@ -315,35 +365,26 @@
             "no": "ml",
             "en": "ml"
           }
-        },
-        {
-          "name": {
-            "no": "Fløtesaus",
-            "en": "Cream sauce"
-          },
-          "amount": 1,
-          "unit": {
-            "no": "etter smak",
-            "en": "to taste"
-          }
         }
       ],
       "instructions": {
         "no": [
-          "1. Kok lutefisken i saltet vann i ca. 5-10 minutter.",
-          "2. Lutefisken skal være gjennomvarmet men ikke overkokt.",
-          "3. Kok poteter og tørket erter separat.",
-          "4. Tilsett fløte til speilegg eller lag fløtesaus.",
-          "5. Server lutefisken med poteter, ertebønner og fløtesaus.",
-          "6. Garnering med bacon eller røkt fisk er tradisjonelt."
+          "1. NB: De tørkede ertene må bløtlegges i kaldt vann natten før (minst 8-12 timer) og kokes møre separat før tilberedning; dette er ikke inkludert i oppgitt koketid.",
+          "2. Kok lutefisken i saltet vann i ca. 5-10 minutter.",
+          "3. Lutefisken skal være gjennomvarmet men ikke overkokt.",
+          "4. Kok poteter separat, og kok de bløtlagte ertene møre.",
+          "5. Varm fløten forsiktig i en liten kjele til servering.",
+          "6. Server lutefisken med poteter, ertebønner og den varme fløten.",
+          "7. Garnering med bacon eller røkt fisk er tradisjonelt."
         ],
         "en": [
-          "1. Boil lutefisk in salted water for about 5-10 minutes.",
-          "2. The fish should be heated through but not overcooked.",
-          "3. Boil potatoes and dried peas separately.",
-          "4. Add cream to fried eggs or make cream sauce.",
-          "5. Serve lutefisk with potatoes, peas and cream sauce.",
-          "6. Garnish with bacon or smoked fish is traditional."
+          "1. Note: the dried peas must be soaked in cold water the night before (at least 8-12 hours) and boiled until tender separately; this is not included in the stated cook time.",
+          "2. Boil lutefisk in salted water for about 5-10 minutes.",
+          "3. The fish should be heated through but not overcooked.",
+          "4. Boil potatoes separately, and cook the soaked peas until tender.",
+          "5. Gently warm the cream in a small saucepan for serving.",
+          "6. Serve lutefisk with potatoes, peas and the warmed cream.",
+          "7. Garnish with bacon or smoked fish is traditional."
         ]
       }
     },
@@ -425,6 +466,39 @@
           "unit": {
             "no": "gram",
             "en": "g"
+          }
+        },
+        {
+          "name": {
+            "no": "Flatbrød eller loff",
+            "en": "Flatbread or white bread"
+          },
+          "amount": 6,
+          "unit": {
+            "no": "skiver",
+            "en": "slices"
+          }
+        },
+        {
+          "name": {
+            "no": "Rødløk (i tynne ringer)",
+            "en": "Red onion (thinly sliced)"
+          },
+          "amount": 1,
+          "unit": {
+            "no": "stykk",
+            "en": "piece"
+          }
+        },
+        {
+          "name": {
+            "no": "Sitron",
+            "en": "Lemon"
+          },
+          "amount": 1,
+          "unit": {
+            "no": "stykk",
+            "en": "piece"
           }
         }
       ],
@@ -553,26 +627,63 @@
             "no": "etter smak",
             "en": "to taste"
           }
+        },
+        {
+          "name": {
+            "no": "Agurk",
+            "en": "Cucumber"
+          },
+          "amount": 1,
+          "unit": {
+            "no": "stk",
+            "en": "pc"
+          }
+        },
+        {
+          "name": {
+            "no": "Eddik",
+            "en": "Vinegar"
+          },
+          "amount": 2,
+          "unit": {
+            "no": "ss",
+            "en": "tbsp"
+          }
+        },
+        {
+          "name": {
+            "no": "Sukker",
+            "en": "Sugar"
+          },
+          "amount": 1,
+          "unit": {
+            "no": "ss",
+            "en": "tbsp"
+          }
         }
       ],
       "instructions": {
         "no": [
-          "1. Sett ovnen på 200°C og smør en ildfast form.",
+          "1. Sett ovnen på 200°C og smør en ildfast form (ca. 20x30 cm).",
           "2. Skjær fisken i mindre stykker og legg dem i formen.",
           "3. Smelt smør i en kjele, rør inn mel og spe gradvis med melk under stadig omrøring til en jevn saus.",
           "4. Krydre sausen med salt og muskat, og rør inn lett pisket egg.",
           "5. Hell sausen over fisken i formen.",
           "6. Strø revet ost over toppen og sett formen i ovnen.",
-          "7. Stek i 25-30 minutter til gratengen er gyllen og gjennomstekt."
+          "7. Stek i 25-30 minutter til gratengen er gyllen og gjennomstekt.",
+          "8. Lag agurksalat: skjær agurken i tynne skiver, bland med eddik, sukker og litt salt, la trekke 10 minutter.",
+          "9. Server fiskegratengen med agurksalaten ved siden av."
         ],
         "en": [
-          "1. Preheat the oven to 200°C and grease an oven-safe dish.",
+          "1. Preheat the oven to 200°C and grease an oven-safe dish (about 20x30cm).",
           "2. Cut the fish into smaller pieces and place them in the dish.",
           "3. Melt butter in a saucepan, stir in flour, and gradually whisk in milk to form a smooth sauce.",
           "4. Season the sauce with salt and nutmeg, then stir in lightly beaten egg.",
           "5. Pour the sauce over the fish in the dish.",
           "6. Sprinkle grated cheese on top.",
-          "7. Bake for 25-30 minutes until golden and cooked through."
+          "7. Bake for 25-30 minutes until golden and cooked through.",
+          "8. Make cucumber salad: slice the cucumber thinly, toss with vinegar, sugar and a pinch of salt, let sit for 10 minutes.",
+          "9. Serve the fish gratin with the cucumber salad on the side."
         ]
       }
     },
@@ -804,6 +915,28 @@
             "no": "ss",
             "en": "tablespoons"
           }
+        },
+        {
+          "name": {
+            "no": "Poteter",
+            "en": "Potatoes"
+          },
+          "amount": 800,
+          "unit": {
+            "no": "gram",
+            "en": "g"
+          }
+        },
+        {
+          "name": {
+            "no": "Gulrøtter",
+            "en": "Carrots"
+          },
+          "amount": 4,
+          "unit": {
+            "no": "stk",
+            "en": "pc"
+          }
         }
       ],
       "instructions": {
@@ -814,7 +947,9 @@
           "4. Smelt smøret i en liten kjele uten at det blir brunt.",
           "5. Rør de hakkede eggene inn i det smeltede smøret.",
           "6. Ta fisken opp av vannet med en hullsleiv og legg på serveringsfat.",
-          "7. Hell eggesmøret over fisken og strø over hakket persille."
+          "7. Hell eggesmøret over fisken og strø over hakket persille.",
+          "8. Skrell og kok potetene i lettsaltet vann i ca. 20 minutter til de er møre.",
+          "9. Kok gulrøttene i egen kjele i 10-12 minutter til de er møre, og server torsken med potetene og gulrøttene ved siden av."
         ],
         "en": [
           "1. Hard-boil the eggs, cool, peel, and chop them finely.",
@@ -823,7 +958,9 @@
           "4. Melt the butter in a small saucepan without letting it brown.",
           "5. Stir the chopped eggs into the melted butter.",
           "6. Lift the fish out of the water with a slotted spoon and place on a serving platter.",
-          "7. Pour the egg butter over the fish and sprinkle with chopped parsley."
+          "7. Pour the egg butter over the fish and sprinkle with chopped parsley.",
+          "8. Peel and boil the potatoes in lightly salted water for about 20 minutes until tender.",
+          "9. Boil the carrots in a separate pot for 10-12 minutes until tender, and serve the cod with the potatoes and carrots alongside."
         ]
       }
     },
@@ -907,6 +1044,39 @@
             "no": "etter smak",
             "en": "to taste"
           }
+        },
+        {
+          "name": {
+            "no": "Agurk",
+            "en": "Cucumber"
+          },
+          "amount": 1,
+          "unit": {
+            "no": "stk",
+            "en": "pc"
+          }
+        },
+        {
+          "name": {
+            "no": "Eddik",
+            "en": "Vinegar"
+          },
+          "amount": 2,
+          "unit": {
+            "no": "ss",
+            "en": "tbsp"
+          }
+        },
+        {
+          "name": {
+            "no": "Sukker",
+            "en": "Sugar"
+          },
+          "amount": 1,
+          "unit": {
+            "no": "ss",
+            "en": "tbsp"
+          }
         }
       ],
       "instructions": {
@@ -915,18 +1085,24 @@
           "2. Legg fileten mellom to skjærefjøler eller fat, og legg en tyngde på toppen.",
           "3. Sett under press i kjøleskapet i 2-3 timer slik at fisken trekker ut væske og blir fastere.",
           "4. Skyll fisken lett for overflødig salt og klapp den tørr.",
-          "5. Stek fisken kort i smør i en varm panne til den er gjennomstekt og lett gyllen.",
-          "6. Kok potetene møre i lettsaltet vann samtidig.",
-          "7. Server fisken med smeltet smør og kokte poteter."
+          "5. Krydre fisken med nykvernet pepper på begge sider.",
+          "6. Stek fisken kort i smør i en varm panne til den er gjennomstekt og lett gyllen.",
+          "7. Kok potetene møre i lettsaltet vann samtidig.",
+          "8. Server fisken med smeltet smør og kokte poteter.",
+          "9. Lag agurksalat: skjær agurken i tynne skiver, bland med eddik, sukker og litt salt, la trekke 10 minutter.",
+          "10. Server persetorsken med agurksalaten ved siden av."
         ],
         "en": [
           "1. Rub the cod fillets generously with salt on both sides.",
           "2. Place the fillet between two cutting boards or plates and add a weight on top.",
           "3. Press in the refrigerator for 2-3 hours so the fish releases liquid and firms up.",
           "4. Rinse the fish lightly to remove excess salt and pat dry.",
-          "5. Briefly fry the fish in butter in a hot pan until cooked through and lightly golden.",
-          "6. Boil the potatoes until tender in lightly salted water at the same time.",
-          "7. Serve the fish with melted butter and boiled potatoes."
+          "5. Season the fish with freshly ground pepper on both sides.",
+          "6. Briefly fry the fish in butter in a hot pan until cooked through and lightly golden.",
+          "7. Boil the potatoes until tender in lightly salted water at the same time.",
+          "8. Serve the fish with melted butter and boiled potatoes.",
+          "9. Make cucumber salad: slice the cucumber thinly, toss with vinegar, sugar and a pinch of salt, let sit for 10 minutes.",
+          "10. Serve the salt-pressed cod with the cucumber salad on the side."
         ]
       }
     },
@@ -1135,22 +1311,37 @@
             "no": "gram",
             "en": "g"
           }
+        },
+        {
+          "name": {
+            "no": "Grovbrød, skiver",
+            "en": "Coarse bread, slices"
+          },
+          "amount": 8,
+          "unit": {
+            "no": "skiver",
+            "en": "slices"
+          }
         }
       ],
       "instructions": {
         "no": [
           "1. Skjær løk og hvitløk",
           "2. Bland eddik og sukker",
-          "3. Legg sild og løk i",
-          "4. La marineree 30 min",
-          "5. Serv kald"
+          "3. Legg sild og løk i eddikblandingen sammen med hvitløken",
+          "4. Sett i kjøleskapet og la marinere i minst 30 min",
+          "5. Serv kald",
+          "6. Skjær grovbrødet i skiver og legg frem sammen med sursilden.",
+          "7. Server sursilden på brødskivene, eller ved siden av, etter tradisjon."
         ],
         "en": [
           "1. Slice onion and garlic",
           "2. Mix vinegar and sugar",
-          "3. Place herring and onion in",
-          "4. Let marinate 30 min",
-          "5. Serve cold"
+          "3. Place herring and onion in the vinegar mixture along with the garlic",
+          "4. Refrigerate and let marinate for at least 30 min",
+          "5. Serve cold",
+          "6. Slice the coarse bread and set it out alongside the sour herring.",
+          "7. Serve the sour herring on the bread slices, or on the side, in the traditional way."
         ]
       }
     },
@@ -1232,6 +1423,39 @@
             "no": "stykk",
             "en": "piece"
           }
+        },
+        {
+          "name": {
+            "no": "Grovbrød, skiver",
+            "en": "Coarse bread, slices"
+          },
+          "amount": 12,
+          "unit": {
+            "no": "skiver",
+            "en": "slices"
+          }
+        },
+        {
+          "name": {
+            "no": "Agurk",
+            "en": "Cucumber"
+          },
+          "amount": 1,
+          "unit": {
+            "no": "stk",
+            "en": "pc"
+          }
+        },
+        {
+          "name": {
+            "no": "Fersk dill",
+            "en": "Fresh dill"
+          },
+          "amount": 2,
+          "unit": {
+            "no": "ss",
+            "en": "tbsp"
+          }
         }
       ],
       "instructions": {
@@ -1241,8 +1465,11 @@
           "3. La stå 1 time",
           "4. Skyll av",
           "5. Tørk",
-          "6. Røyk i 30-40 min",
-          "7. Server varm"
+          "6. Sett opp røykeovnen med trekulene og varm den til ca. 70-90°C (varmrøyking)",
+          "7. Røyk laksen i 30-40 min til kjernetemperaturen er ca. 60-63°C og fisken flaker lett",
+          "8. Server varm med skiver av sitron",
+          "9. Skjær agurken i tynne skiver og bland med hakket dill og litt salt til en lett agurksalat.",
+          "10. Server den røkte laksen på grovbrød med agurksalaten ved siden av."
         ],
         "en": [
           "1. Mix salt and sugar",
@@ -1250,8 +1477,11 @@
           "3. Let sit 1 hour",
           "4. Rinse off",
           "5. Pat dry",
-          "6. Smoke 30-40 min",
-          "7. Serve warm"
+          "6. Set up the smoker with the wood chips and heat it to about 70-90°C (hot smoking)",
+          "7. Smoke the salmon for 30-40 min until the internal temperature reaches about 60-63°C and the fish flakes easily",
+          "8. Serve warm with lemon wedges",
+          "9. Slice the cucumber thinly and toss with chopped dill and a pinch of salt for a light cucumber salad.",
+          "10. Serve the smoked salmon on coarse bread with the cucumber salad on the side."
         ]
       }
     },
@@ -1355,7 +1585,8 @@
           "4. Sauté løk og hvitløk",
           "5. Tilsett fisk",
           "6. Tilsett tomatosaus",
-          "7. Kok 20 minutter"
+          "7. Kok 20 minutter",
+          "8. Skjær de kokte potetene i skiver og legg dem oppi gryten de siste 5 minuttene for å varmes gjennom før servering"
         ],
         "en": [
           "1. Soak salt cod in water 24 hours",
@@ -1364,7 +1595,8 @@
           "4. Sauté onion and garlic",
           "5. Add fish",
           "6. Add tomato sauce",
-          "7. Cook 20 minutes"
+          "7. Cook 20 minutes",
+          "8. Slice the boiled potatoes and add them to the pot for the last 5 minutes to heat through before serving"
         ]
       }
     },
@@ -1452,13 +1684,13 @@
         "no": [
           "1. Bløt fisken i vann natt over",
           "2. Kok poteter",
-          "3. Kok fisken med løk og lorbær",
+          "3. Legg fisken i en gryte med løk og lorbær, dekk med vann og la det småkoke i 15-20 minutter til fisken flaker lett",
           "4. Serv med smør og poteter"
         ],
         "en": [
           "1. Soak fish in water overnight",
           "2. Boil potatoes",
-          "3. Cook fish with onion and bay leaf",
+          "3. Place the fish in a pot with onion and bay leaf, cover with water and simmer for 15-20 minutes until the fish flakes easily",
           "4. Serve with butter and potatoes"
         ]
       }
@@ -1542,24 +1774,50 @@
             "no": "gram",
             "en": "g"
           }
+        },
+        {
+          "name": {
+            "no": "Poteter",
+            "en": "Potatoes"
+          },
+          "amount": 700,
+          "unit": {
+            "no": "gram",
+            "en": "g"
+          }
+        },
+        {
+          "name": {
+            "no": "Gulrøtter",
+            "en": "Carrots"
+          },
+          "amount": 4,
+          "unit": {
+            "no": "stk",
+            "en": "pc"
+          }
         }
       ],
       "instructions": {
         "no": [
-          "1. Smør form",
+          "1. Smør en ildfast form (ca. 1,5 liter / 20x20 cm)",
           "2. Legg fillet på bunn",
           "3. Visp egg med fløte og dill",
           "4. Hell over",
           "5. Krydre",
-          "6. Bak på 180°C 25 minutter"
+          "6. Bak på 180°C i 25 minutter til fyllet har stivnet og er fast å ta på",
+          "7. Skrell og kok potetene i lettsaltet vann i ca. 20 minutter til de er møre.",
+          "8. Kok gulrøttene møre i egen kjele og server seien i form med potetene og gulrøttene ved siden av."
         ],
         "en": [
-          "1. Butter mold",
+          "1. Butter an oven-safe dish (about 1.5L / 20x20cm)",
           "2. Place fillet on bottom",
           "3. Whisk eggs with cream and dill",
           "4. Pour over",
           "5. Season",
-          "6. Bake at 180°C 25 minutes"
+          "6. Bake at 180°C for 25 minutes until the filling has set and is firm to the touch",
+          "7. Peel and boil the potatoes in lightly salted water for about 20 minutes until tender.",
+          "8. Boil the carrots until tender in a separate pot and serve the pollock in mold with the potatoes and carrots on the side."
         ]
       }
     },
@@ -1590,8 +1848,8 @@
       "ingredients": [
         {
           "name": {
-            "no": "makrell",
-            "en": "mackerel"
+            "no": "makrellfileter (ferske)",
+            "en": "mackerel fillets (fresh)"
           },
           "amount": 800,
           "unit": {
@@ -1642,6 +1900,28 @@
             "no": "ml",
             "en": "ml"
           }
+        },
+        {
+          "name": {
+            "no": "Brød (til servering)",
+            "en": "Bread (for serving)"
+          },
+          "amount": 4,
+          "unit": {
+            "no": "skiver",
+            "en": "slices"
+          }
+        },
+        {
+          "name": {
+            "no": "Poteter",
+            "en": "Potatoes"
+          },
+          "amount": 700,
+          "unit": {
+            "no": "gram",
+            "en": "g"
+          }
         }
       ],
       "instructions": {
@@ -1649,17 +1929,21 @@
           "1. Hakk løk og hvitløk",
           "2. Sauté i olivenolje",
           "3. Tilsett tomatosaus",
-          "4. Tilsett makrell",
+          "4. Tilsett makrellfiletene",
           "5. La småkoke 15 minutter",
-          "6. Serv med brød"
+          "6. Serv med brød",
+          "7. Skrell og kok potetene i lettsaltet vann i ca. 20 minutter til de er møre.",
+          "8. Server makrell i tomat med de kokte potetene."
         ],
         "en": [
           "1. Chop onion and garlic",
           "2. Sauté in olive oil",
           "3. Add tomato sauce",
-          "4. Add mackerel",
+          "4. Add the mackerel fillets",
           "5. Simmer 15 minutes",
-          "6. Serve with bread"
+          "6. Serve with bread",
+          "7. Peel and boil the potatoes in lightly salted water for about 20 minutes until tender.",
+          "8. Serve the mackerel in tomato with the boiled potatoes."
         ]
       }
     },
@@ -1755,26 +2039,63 @@
             "no": "gram",
             "en": "g"
           }
+        },
+        {
+          "name": {
+            "no": "Agurk",
+            "en": "Cucumber"
+          },
+          "amount": 1,
+          "unit": {
+            "no": "stk",
+            "en": "pc"
+          }
+        },
+        {
+          "name": {
+            "no": "Eddik",
+            "en": "Vinegar"
+          },
+          "amount": 2,
+          "unit": {
+            "no": "ss",
+            "en": "tbsp"
+          }
+        },
+        {
+          "name": {
+            "no": "Sukker",
+            "en": "Sugar"
+          },
+          "amount": 1,
+          "unit": {
+            "no": "ss",
+            "en": "tbsp"
+          }
         }
       ],
       "instructions": {
         "no": [
-          "1. Smør form",
+          "1. Smør en ildfast form (ca. 20x20 cm)",
           "2. Legg fillet på bunnen",
-          "3. Lag hvit saus",
+          "3. Lag hvit saus: smelt smøret, visp inn melet og la det koke 1-2 minutter, tilsett så melken litt om gangen mens du visper til en jevn, tykk saus",
           "4. Hell halvparten over fisken",
           "5. Visp egg inn i resten",
           "6. Hell over",
-          "7. Bak 200 grader 25 min"
+          "7. Bak på 200 grader i 25 minutter til overflaten er gyllen og fyllet er stivnet",
+          "8. Lag agurksalat: skjær agurken i tynne skiver, bland med eddik, sukker og litt salt, la trekke 10 minutter.",
+          "9. Server steinbit i form med agurksalaten ved siden av."
         ],
         "en": [
-          "1. Butter mold",
+          "1. Butter an oven-safe dish (about 20x20cm)",
           "2. Layer fillet on bottom",
-          "3. Make white sauce",
+          "3. Make white sauce: melt the butter, whisk in the flour and cook for 1-2 minutes, then gradually whisk in the milk until you have a smooth, thick sauce",
           "4. Pour half over fish",
           "5. Whisk eggs into rest",
           "6. Pour over",
-          "7. Bake 200 degrees 25 min"
+          "7. Bake at 200 degrees for 25 minutes until the top is golden and the filling has set",
+          "8. Make cucumber salad: slice the cucumber thinly, toss with vinegar, sugar and a pinch of salt, let sit for 10 minutes.",
+          "9. Serve the catfish in mold with the cucumber salad on the side."
         ]
       }
     },
@@ -1862,13 +2183,13 @@
       "instructions": {
         "no": [
           "1. Kok poteter",
-          "2. Kok fillet med løk i saltet vann",
+          "2. Legg fileten med løk i en gryte, dekk med vann og la det trekke forsiktig (uten å koke kraftig) i 10-12 minutter til fisken flaker lett",
           "3. Fjern fisken forsiktig",
           "4. Serv med poteter og smør"
         ],
         "en": [
           "1. Boil potatoes",
-          "2. Boil fillet with onion in salted water",
+          "2. Place the fillet with onion in a pot, cover with water and simmer gently (without boiling hard) for 10-12 minutes until the fish flakes easily",
           "3. Remove fish carefully",
           "4. Serve with potatoes and butter"
         ]
@@ -1885,7 +2206,7 @@
         "en": "Traditional fermented fish"
       },
       "difficulty": "hard",
-      "cookTimeMinutes": 0,
+      "cookTimeMinutes": 45,
       "servings": 8,
       "category": "Fish & Seafood",
       "tags": [
@@ -1952,24 +2273,52 @@
             "no": "stykk",
             "en": "pieces"
           }
+        },
+        {
+          "name": {
+            "no": "Lomper eller flatbrød",
+            "en": "Norwegian potato flatbread (lompe) or flatbread"
+          },
+          "amount": 8,
+          "unit": {
+            "no": "stk",
+            "en": "pc"
+          }
+        },
+        {
+          "name": {
+            "no": "Poteter",
+            "en": "Potatoes"
+          },
+          "amount": 800,
+          "unit": {
+            "no": "gram",
+            "en": "g"
+          }
         }
       ],
       "instructions": {
         "no": [
           "1. Rens fisk nøye",
-          "2. Lag lage av salt og sukker",
-          "3. Gni fisken godt",
-          "4. Legg i glass med krydder",
-          "5. La gjere ved romtemp 2-3 uker",
-          "6. Serv tynne skiver"
+          "2. Lag et lag av salt og sukker",
+          "3. Gni fisken godt med salt- og sukkerblandingen, pepperkorn og lorbærblad",
+          "4. Legg fisken i en fermenteringsbeholder eller et glass med lokk, legg en tallerken eller plate på toppen og press ned med en vekt slik at fisken holdes under en eventuell væske som dannes",
+          "5. La fisken fermentere på et kjølig sted (4-8°C, f.eks. kjøleskap eller kald kjeller) i 2-3 uker — IKKE ved romtemperatur, da dette utgjør en alvorlig matsikkerhetsrisiko for rå fisk",
+          "6. Fisken er klar når den har fått en fast, litt \"gummiaktig\" konsistens og en karakteristisk sterk, syrlig-gjæret aroma",
+          "7. Serv i tynne skiver, kald",
+          "8. Skrell og kok potetene møre, ca. 20 minutter, som tradisjonelt tilbehør til rakfisken.",
+          "9. Server rakfisken med lomper eller flatbrød og de kokte potetene ved siden av."
         ],
         "en": [
           "1. Clean fish carefully",
-          "2. Make layer of salt and sugar",
-          "3. Rub fish well",
-          "4. Place in glass with spices",
-          "5. Let ferment at room temperature 2-3 weeks",
-          "6. Serve thin slices"
+          "2. Make a layer of salt and sugar",
+          "3. Rub the fish well with the salt-sugar mixture, peppercorns and bay leaves",
+          "4. Place the fish in a fermentation container or jar with a lid, place a plate on top and weigh it down so the fish stays submerged under any liquid that forms",
+          "5. Let the fish ferment in a cool place (4-8°C, e.g. a refrigerator or cold cellar) for 2-3 weeks — NOT at room temperature, as this poses a serious food-safety risk for raw fish",
+          "6. The fish is ready when it has a firm, slightly \"rubbery\" texture and a characteristic strong, tangy-fermented aroma",
+          "7. Serve in thin slices, cold",
+          "8. Peel and boil the potatoes until tender, about 20 minutes, as a traditional accompaniment to the rakfisk.",
+          "9. Serve the rakfisk with lompe or flatbread and the boiled potatoes on the side."
         ]
       }
     },
@@ -1984,7 +2333,7 @@
         "en": "Cured fish eggs"
       },
       "difficulty": "medium",
-      "cookTimeMinutes": 0,
+      "cookTimeMinutes": 20,
       "servings": 6,
       "category": "Fish & Seafood",
       "tags": [
@@ -2051,6 +2400,50 @@
             "no": "stykk",
             "en": "piece"
           }
+        },
+        {
+          "name": {
+            "no": "Brød (til servering)",
+            "en": "Bread (for serving)"
+          },
+          "amount": 4,
+          "unit": {
+            "no": "skiver",
+            "en": "slices"
+          }
+        },
+        {
+          "name": {
+            "no": "Grovbrød, skiver",
+            "en": "Coarse bread, slices"
+          },
+          "amount": 12,
+          "unit": {
+            "no": "skiver",
+            "en": "slices"
+          }
+        },
+        {
+          "name": {
+            "no": "Agurk",
+            "en": "Cucumber"
+          },
+          "amount": 1,
+          "unit": {
+            "no": "stk",
+            "en": "pc"
+          }
+        },
+        {
+          "name": {
+            "no": "Fersk dill",
+            "en": "Fresh dill"
+          },
+          "amount": 2,
+          "unit": {
+            "no": "ss",
+            "en": "tbsp"
+          }
         }
       ],
       "instructions": {
@@ -2059,14 +2452,18 @@
           "2. Gni inn i rognen",
           "3. Legg i glass med krydder",
           "4. Kjølskåls 3-5 dager",
-          "5. Serv på brød"
+          "5. Serv på brød",
+          "6. Skjær agurken i tynne skiver og dryss over hakket dill og litt salt til et enkelt tilbehør.",
+          "7. Server gravrøyen på grovbrød med agurken ved siden av."
         ],
         "en": [
           "1. Mix salt and sugar",
           "2. Rub into roe",
           "3. Place in glass with spices",
           "4. Chill 3-5 days",
-          "5. Serve on bread"
+          "5. Serve on bread",
+          "6. Slice the cucumber thinly and sprinkle with chopped dill and a pinch of salt for a simple side.",
+          "7. Serve the cured roe on coarse bread with the cucumber on the side."
         ]
       }
     },
@@ -2138,6 +2535,50 @@
             "no": "gram",
             "en": "g"
           }
+        },
+        {
+          "name": {
+            "no": "smør (til servering)",
+            "en": "butter (for serving)"
+          },
+          "amount": 60,
+          "unit": {
+            "no": "gram",
+            "en": "g"
+          }
+        },
+        {
+          "name": {
+            "no": "Grovbrød, skiver",
+            "en": "Coarse bread, slices"
+          },
+          "amount": 8,
+          "unit": {
+            "no": "skiver",
+            "en": "slices"
+          }
+        },
+        {
+          "name": {
+            "no": "Sitron",
+            "en": "Lemon"
+          },
+          "amount": 1,
+          "unit": {
+            "no": "stk",
+            "en": "pc"
+          }
+        },
+        {
+          "name": {
+            "no": "Blandet salat",
+            "en": "Mixed salad greens"
+          },
+          "amount": 100,
+          "unit": {
+            "no": "gram",
+            "en": "g"
+          }
         }
       ],
       "instructions": {
@@ -2147,7 +2588,10 @@
           "3. Kok 20-25 minutter",
           "4. Ta ut og avkjøl",
           "5. Knekk ut kjøttet",
-          "6. Serv med smør"
+          "6. Smelt smøret og hakk dillen fint",
+          "7. Serv krabbekjøttet med smeltet smør og pyntet med hakket dill",
+          "8. Vend salaten med litt sitronsaft, olje, salt og pepper til en lett siderett.",
+          "9. Server den kokte krabben med grovbrød og salaten ved siden av."
         ],
         "en": [
           "1. Boil water with salt",
@@ -2155,7 +2599,10 @@
           "3. Boil 20-25 minutes",
           "4. Remove and cool",
           "5. Extract meat",
-          "6. Serve with butter"
+          "6. Melt the butter and finely chop the dill",
+          "7. Serve the crab meat with melted butter, garnished with chopped dill",
+          "8. Toss the salad greens with a little lemon juice, oil, salt and pepper for a light side dish.",
+          "9. Serve the boiled crab with coarse bread and the salad on the side."
         ]
       }
     },
@@ -2237,24 +2684,52 @@
             "no": "gram",
             "en": "g"
           }
+        },
+        {
+          "name": {
+            "no": "Brød (til servering)",
+            "en": "Bread (for serving)"
+          },
+          "amount": 4,
+          "unit": {
+            "no": "skiver",
+            "en": "slices"
+          }
+        },
+        {
+          "name": {
+            "no": "Grovbrød, skiver",
+            "en": "Coarse bread, slices"
+          },
+          "amount": 12,
+          "unit": {
+            "no": "skiver",
+            "en": "slices"
+          }
         }
       ],
       "instructions": {
         "no": [
           "1. Bland salt og sukker",
-          "2. Lag et salt lag i en glass",
-          "3. Fordel rogn og dill i lag",
-          "4. Dekk med mer salt",
-          "5. La stå kjølig i 7-10 dager",
-          "6. Serv kald med brød"
+          "2. Knus pepperkornene lett og bland dem inn i salt- og sukkerblandingen",
+          "3. Lag et salt lag i en glass",
+          "4. Fordel rogn og dill i lag",
+          "5. Dekk med mer salt",
+          "6. La stå kjølig i 7-10 dager",
+          "7. Serv kald med brød",
+          "8. Skjær grovbrødet i skiver.",
+          "9. Server gravrøyen på brødskivene."
         ],
         "en": [
           "1. Mix salt and sugar",
-          "2. Create a salt layer in a glass",
-          "3. Distribute roe and dill in layers",
-          "4. Cover with more salt",
-          "5. Let rest cool for 7-10 days",
-          "6. Serve cold with bread"
+          "2. Lightly crush the peppercorns and mix them into the salt-sugar mixture",
+          "3. Create a salt layer in a glass",
+          "4. Distribute roe and dill in layers",
+          "5. Cover with more salt",
+          "6. Let rest cool for 7-10 days",
+          "7. Serve cold with bread",
+          "8. Slice the coarse bread.",
+          "9. Serve the cured roe on the bread slices."
         ]
       }
     },
@@ -2336,6 +2811,50 @@
             "no": "gram",
             "en": "g"
           }
+        },
+        {
+          "name": {
+            "no": "Sitron",
+            "en": "Lemon"
+          },
+          "amount": 1,
+          "unit": {
+            "no": "stk",
+            "en": "pc"
+          }
+        },
+        {
+          "name": {
+            "no": "Grovbrød, skiver",
+            "en": "Coarse bread, slices"
+          },
+          "amount": 8,
+          "unit": {
+            "no": "skiver",
+            "en": "slices"
+          }
+        },
+        {
+          "name": {
+            "no": "Sitron",
+            "en": "Lemon"
+          },
+          "amount": 1,
+          "unit": {
+            "no": "stk",
+            "en": "pc"
+          }
+        },
+        {
+          "name": {
+            "no": "Blandet salat",
+            "en": "Mixed salad greens"
+          },
+          "amount": 100,
+          "unit": {
+            "no": "gram",
+            "en": "g"
+          }
         }
       ],
       "instructions": {
@@ -2345,7 +2864,10 @@
           "3. Tilsett krabbene",
           "4. Kok i 20-25 minutter",
           "5. Fjern og la avkjøle",
-          "6. Server med smør og sitron"
+          "6. Smelt smøret og hakk dillen fint",
+          "7. Server krabben med smeltet smør, sitronbåter og pyntet med hakket dill",
+          "8. Vend salaten med litt sitronsaft, olje, salt og pepper til en lett siderett.",
+          "9. Server den kokte krabben med grovbrød og salaten ved siden av."
         ],
         "en": [
           "1. Fill a large pot with water and salt",
@@ -2353,7 +2875,10 @@
           "3. Add crabs",
           "4. Cook for 20-25 minutes",
           "5. Remove and cool",
-          "6. Serve with butter and lemon"
+          "6. Melt the butter and finely chop the dill",
+          "7. Serve the crab with melted butter, lemon wedges, and garnished with chopped dill",
+          "8. Toss the salad greens with a little lemon juice, oil, salt and pepper for a light side dish.",
+          "9. Serve the boiled crab with coarse bread and the salad on the side."
         ]
       }
     },
@@ -2435,6 +2960,39 @@
             "no": "stk",
             "en": "pcs"
           }
+        },
+        {
+          "name": {
+            "no": "Agurk",
+            "en": "Cucumber"
+          },
+          "amount": 1,
+          "unit": {
+            "no": "stk",
+            "en": "pc"
+          }
+        },
+        {
+          "name": {
+            "no": "Blandet salat",
+            "en": "Mixed salad greens"
+          },
+          "amount": 100,
+          "unit": {
+            "no": "gram",
+            "en": "g"
+          }
+        },
+        {
+          "name": {
+            "no": "Sitron",
+            "en": "Lemon"
+          },
+          "amount": 1,
+          "unit": {
+            "no": "stk",
+            "en": "pc"
+          }
         }
       ],
       "instructions": {
@@ -2443,14 +3001,18 @@
           "2. Tilsett kongekrabbekjøttet",
           "3. Kok i 4-5 minutter hvis fryst, 2-3 minutter hvis fersk",
           "4. Fjern og la avkjøle litt",
-          "5. Server med smurt og sitron"
+          "5. Server med smurt og sitron",
+          "6. Skjær agurken i skiver og bland med salaten, litt sitronsaft, olje, salt og pepper.",
+          "7. Server kongekrabben med den friske salaten ved siden av."
         ],
         "en": [
           "1. Bring salted water to boil",
           "2. Add king crab legs",
           "3. Cook for 4-5 minutes if frozen, 2-3 if fresh",
           "4. Remove and let cool slightly",
-          "5. Serve with melted butter and lemon"
+          "5. Serve with melted butter and lemon",
+          "6. Slice the cucumber and toss with the salad greens, a little lemon juice, oil, salt and pepper.",
+          "7. Serve the king crab with the fresh salad on the side."
         ]
       }
     },
@@ -2532,22 +3094,37 @@
             "no": "porsjon",
             "en": "portion"
           }
+        },
+        {
+          "name": {
+            "no": "Poteter",
+            "en": "Potatoes"
+          },
+          "amount": 600,
+          "unit": {
+            "no": "gram",
+            "en": "g"
+          }
         }
       ],
       "instructions": {
         "no": [
-          "1. Tørk kamskjellene med papirservietter",
+          "1. Tørk kamskjellene med papirservietter og krydre med salt og pepper på begge sider",
           "2. Smelt smør på høy varme",
           "3. Tilsett kamskjellene og sterk 2-3 minutter hver side",
           "4. Tilsett hakket hvitløk og persille",
-          "5. Server straks"
+          "5. Server straks",
+          "6. Skrell og kok potetene i lettsaltet vann i ca. 18-20 minutter til de er møre.",
+          "7. Server kamskjellene med de kokte potetene."
         ],
         "en": [
-          "1. Pat scallops dry with paper towels",
+          "1. Pat scallops dry with paper towels and season with salt and pepper on both sides",
           "2. Melt butter on high heat",
           "3. Add scallops and fry 2-3 minutes per side",
           "4. Add chopped garlic and parsley",
-          "5. Serve immediately"
+          "5. Serve immediately",
+          "6. Peel and boil the potatoes in lightly salted water for about 18-20 minutes until tender.",
+          "7. Serve the scallops with the boiled potatoes."
         ]
       }
     },
@@ -2632,6 +3209,17 @@
             "no": "gram",
             "en": "g"
           }
+        },
+        {
+          "name": {
+            "no": "Baguette eller landbrød",
+            "en": "Baguette or crusty bread"
+          },
+          "amount": 1,
+          "unit": {
+            "no": "stk",
+            "en": "pc"
+          }
         }
       ],
       "instructions": {
@@ -2640,18 +3228,22 @@
           "2. Hakk løk og sauté i smør",
           "3. Tilsett hvitvin",
           "4. Tilsett blåskjellene",
-          "5. Dekk og kok i 8-10 minutter",
+          "5. Dekk og kok i 8-10 minutter, og kast eventuelle blåskjell som ikke har åpnet seg",
           "6. Tilsett fløten",
-          "7. Kok videre i 2 minutter"
+          "7. Kok videre i 2 minutter",
+          "8. Skjær brødet i skiver og rist det lett, eller server det som det er.",
+          "9. Server blåskjellene med brødet ved siden av til å dyppe i sausen."
         ],
         "en": [
           "1. Clean mussels thoroughly",
           "2. Chop onion and sauté in butter",
           "3. Add white wine",
           "4. Add mussels",
-          "5. Cover and cook for 8-10 minutes",
+          "5. Cover and cook for 8-10 minutes, discarding any mussels that do not open",
           "6. Add cream",
-          "7. Cook for another 2 minutes"
+          "7. Cook for another 2 minutes",
+          "8. Slice the bread and lightly toast it, or serve as is.",
+          "9. Serve the mussels with the bread on the side for dipping in the broth."
         ]
       }
     },
@@ -2876,8 +3468,8 @@
         },
         {
           "name": {
-            "no": "Sjampinjong",
-            "en": "Mushroom"
+            "no": "Sjampinjong (skivet)",
+            "en": "Mushroom (sliced)"
           },
           "amount": 150,
           "unit": {
@@ -3077,26 +3669,63 @@
             "no": "stk",
             "en": "pc"
           }
+        },
+        {
+          "name": {
+            "no": "Tartarsaus (valgfritt, til servering)",
+            "en": "Tartar sauce (optional, for serving)"
+          },
+          "amount": 150,
+          "unit": {
+            "no": "gram",
+            "en": "g"
+          }
+        },
+        {
+          "name": {
+            "no": "Frosne erter",
+            "en": "Frozen peas"
+          },
+          "amount": 300,
+          "unit": {
+            "no": "gram",
+            "en": "g"
+          }
+        },
+        {
+          "name": {
+            "no": "Smør",
+            "en": "Butter"
+          },
+          "amount": 20,
+          "unit": {
+            "no": "gram",
+            "en": "g"
+          }
         }
       ],
       "instructions": {
         "no": [
           "1. Varme olje til 180C",
-          "2. Kuttet poteter i finger tykke stenger, koke halvveis",
+          "2. Kutt poteter i finger tykke stenger og forkok i kokende vann i ca. 5 minutter til de er halvmøre",
           "3. Bland mel, stivelse, egg og øl til en tykk deig",
           "4. Krydre fiskens kjøtt med salt og pepper",
           "5. Dypp fiskefiler i deigen og frityring 3-4 minutter til gyldne",
           "6. Frityring poteter til sprø og gyllene",
-          "7. Serv fisk og chips med sitron og tartar-saus"
+          "7. Serv fisk og chips med sitron og tartarsaus hvis ønsket",
+          "8. Kok ertene i saltet vann i 3-4 minutter, sil av og vend inn smør, salt og pepper.",
+          "9. Server fish and chips med de smørdampede ertene ved siden av."
         ],
         "en": [
           "1. Heat oil to 180C",
-          "2. Cut potatoes into finger-thick sticks, parboil",
+          "2. Cut potatoes into finger-thick sticks and parboil in boiling water for about 5 minutes until half-tender",
           "3. Mix flour, starch, egg and beer to thick batter",
           "4. Season fish with salt and pepper",
           "5. Dip fish fillets in batter and fry 3-4 minutes until golden",
           "6. Fry potatoes until crispy and golden",
-          "7. Serve fish and chips with lemon and tartar sauce"
+          "7. Serve fish and chips with lemon and tartar sauce if desired",
+          "8. Boil the peas in salted water for 3-4 minutes, drain and toss with butter, salt and pepper.",
+          "9. Serve the fish and chips with the buttered peas on the side."
         ]
       }
     },
@@ -3190,6 +3819,50 @@
             "no": "ts",
             "en": "tsp"
           }
+        },
+        {
+          "name": {
+            "no": "Rømme (valgfritt, til servering)",
+            "en": "Sour cream (optional, for serving)"
+          },
+          "amount": 150,
+          "unit": {
+            "no": "gram",
+            "en": "g"
+          }
+        },
+        {
+          "name": {
+            "no": "Rødløk (valgfritt, til servering)",
+            "en": "Red onion (optional, for serving)"
+          },
+          "amount": 1,
+          "unit": {
+            "no": "stk",
+            "en": "pc"
+          }
+        },
+        {
+          "name": {
+            "no": "Agurk (valgfritt, til servering)",
+            "en": "Cucumber (optional, for serving)"
+          },
+          "amount": 0.5,
+          "unit": {
+            "no": "stk",
+            "en": "pc"
+          }
+        },
+        {
+          "name": {
+            "no": "Brød (valgfritt, til servering)",
+            "en": "Bread (optional, for serving)"
+          },
+          "amount": 8,
+          "unit": {
+            "no": "skiver",
+            "en": "slices"
+          }
         }
       ],
       "instructions": {
@@ -3268,8 +3941,8 @@
         },
         {
           "name": {
-            "no": "Løk",
-            "en": "Onion"
+            "no": "Løk (finhakket)",
+            "en": "Onion (diced)"
           },
           "amount": 2,
           "unit": {
@@ -3458,6 +4131,17 @@
             "no": "ml",
             "en": "ml"
           }
+        },
+        {
+          "name": {
+            "no": "Salt og pepper",
+            "en": "Salt and pepper"
+          },
+          "amount": 1,
+          "unit": {
+            "no": "etter smak",
+            "en": "to taste"
+          }
         }
       ],
       "instructions": {
@@ -3554,13 +4238,24 @@
         },
         {
           "name": {
-            "no": "Fersk dill",
-            "en": "Fresh dill"
+            "no": "Fersk dill (til gravering)",
+            "en": "Fresh dill (for curing)"
           },
           "amount": 1,
           "unit": {
             "no": "bunt",
             "en": "bunch"
+          }
+        },
+        {
+          "name": {
+            "no": "Fersk dill (finhakket, til sausen)",
+            "en": "Fresh dill (finely chopped, for the sauce)"
+          },
+          "amount": 3,
+          "unit": {
+            "no": "ss",
+            "en": "tbsp"
           }
         },
         {
@@ -3595,6 +4290,61 @@
             "no": "ss",
             "en": "tbsp"
           }
+        },
+        {
+          "name": {
+            "no": "Rugbrød (valgfritt, til servering)",
+            "en": "Rye bread (optional, for serving)"
+          },
+          "amount": 8,
+          "unit": {
+            "no": "skiver",
+            "en": "slices"
+          }
+        },
+        {
+          "name": {
+            "no": "Poteter (valgfritt, til servering)",
+            "en": "Potatoes (optional, for serving)"
+          },
+          "amount": 600,
+          "unit": {
+            "no": "gram",
+            "en": "g"
+          }
+        },
+        {
+          "name": {
+            "no": "Grovbrød, skiver",
+            "en": "Coarse bread, slices"
+          },
+          "amount": 12,
+          "unit": {
+            "no": "skiver",
+            "en": "slices"
+          }
+        },
+        {
+          "name": {
+            "no": "Agurk",
+            "en": "Cucumber"
+          },
+          "amount": 1,
+          "unit": {
+            "no": "stk",
+            "en": "pc"
+          }
+        },
+        {
+          "name": {
+            "no": "Fersk dill",
+            "en": "Fresh dill"
+          },
+          "amount": 2,
+          "unit": {
+            "no": "ss",
+            "en": "tbsp"
+          }
         }
       ],
       "instructions": {
@@ -3604,8 +4354,10 @@
           "3. Legg en lett vekt på toppen og sett i kjøleskap i 24-48 timer, og vend laksen et par ganger.",
           "4. Skrap av marinaden og dilllaget før servering, og skjær laksen i tynne skiver.",
           "5. Lag sennepssausen ved å piske sammen sennep, honning og olje til en jevn emulsjon.",
-          "6. Tilsett finhakket dill i sausen og smak til med salt og pepper.",
-          "7. Server de tynne laksskivene med sennepssausen og rugbrød eller poteter."
+          "6. Tilsett den finhakkede dillen (til sausen) og smak til med salt og pepper.",
+          "7. Server de tynne laksskivene med sennepssausen og rugbrød eller poteter.",
+          "8. Skjær agurken i tynne skiver og bland med hakket dill og litt salt til en lett salat.",
+          "9. Server gravlaksen på grovbrød med agurksalaten ved siden av."
         ],
         "en": [
           "1. Mix salt, sugar and pepper, and rub the mixture evenly over both sides of the salmon fillet.",
@@ -3613,8 +4365,10 @@
           "3. Place a light weight on top and refrigerate for 24-48 hours, turning the salmon a couple of times.",
           "4. Scrape off the marinade and dill before serving, and slice the salmon thinly.",
           "5. Make the mustard sauce by whisking together mustard, honey and oil until smoothly emulsified.",
-          "6. Stir finely chopped dill into the sauce and season with salt and pepper to taste.",
-          "7. Serve the thin salmon slices with the mustard-dill sauce and rye bread or potatoes."
+          "6. Stir the finely chopped dill (for the sauce) into the sauce and season with salt and pepper to taste.",
+          "7. Serve the thin salmon slices with the mustard-dill sauce and rye bread or potatoes.",
+          "8. Slice the cucumber thinly and toss with chopped dill and a pinch of salt for a light salad.",
+          "9. Serve the cured salmon on coarse bread with the cucumber salad on the side."
         ]
       }
     },
@@ -3732,6 +4486,50 @@
             "no": "ts",
             "en": "tsp"
           }
+        },
+        {
+          "name": {
+            "no": "Salt og pepper",
+            "en": "Salt and pepper"
+          },
+          "amount": 1,
+          "unit": {
+            "no": "etter smak",
+            "en": "to taste"
+          }
+        },
+        {
+          "name": {
+            "no": "Poteter (valgfritt, til servering)",
+            "en": "Potatoes (optional, for serving)"
+          },
+          "amount": 600,
+          "unit": {
+            "no": "gram",
+            "en": "g"
+          }
+        },
+        {
+          "name": {
+            "no": "Gulrøtter (valgfritt, til servering)",
+            "en": "Carrots (optional, for serving)"
+          },
+          "amount": 300,
+          "unit": {
+            "no": "gram",
+            "en": "g"
+          }
+        },
+        {
+          "name": {
+            "no": "Gulrøtter",
+            "en": "Carrots"
+          },
+          "amount": 4,
+          "unit": {
+            "no": "stk",
+            "en": "pc"
+          }
         }
       ],
       "instructions": {
@@ -3742,7 +4540,9 @@
           "4. Kok opp fiskekraften og la fiskebollene sive forsiktig i 8-10 minutter til de flyter og er gjennomkokt.",
           "5. Ta opp bollene og sil kraften, behold den til sausen.",
           "6. Smelt smør i en kjele, rør inn mel og spe med den varme kraften til en jevn hvit saus.",
-          "7. Legg fiskebollene tilbake i sausen og server med kokte poteter og gulrøtter."
+          "7. Legg fiskebollene tilbake i sausen og server med kokte poteter og gulrøtter.",
+          "8. Skrell gulrøttene, skjær i biter og kok møre i lettsaltet vann i 10-12 minutter.",
+          "9. Server fiskebollene i hvit saus med de kokte gulrøttene ved siden av."
         ],
         "en": [
           "1. Blend the fish fillet, potato starch, egg and a little milk in a food processor until smooth.",
@@ -3751,7 +4551,9 @@
           "4. Bring the fish stock to a gentle simmer and poach the fish balls for 8-10 minutes until they float and are cooked through.",
           "5. Remove the balls and strain the stock, reserving it for the sauce.",
           "6. Melt butter in a saucepan, stir in flour, and gradually add the hot stock to make a smooth white sauce.",
-          "7. Return the fish balls to the sauce and serve with boiled potatoes and carrots."
+          "7. Return the fish balls to the sauce and serve with boiled potatoes and carrots.",
+          "8. Peel the carrots, cut into pieces and boil until tender in lightly salted water for 10-12 minutes.",
+          "9. Serve the fish balls in white sauce with the boiled carrots on the side."
         ]
       }
     },
@@ -3827,6 +4629,17 @@
         },
         {
           "name": {
+            "no": "Pepper",
+            "en": "Pepper"
+          },
+          "amount": 0.5,
+          "unit": {
+            "no": "ts",
+            "en": "tsp"
+          }
+        },
+        {
+          "name": {
             "no": "Liten hel fisk (abbor eller sik), renset",
             "en": "Small whole fish (perch or whitefish), cleaned"
           },
@@ -3857,6 +4670,17 @@
             "no": "ss",
             "en": "tbsp"
           }
+        },
+        {
+          "name": {
+            "no": "Gulrøtter",
+            "en": "Carrots"
+          },
+          "amount": 4,
+          "unit": {
+            "no": "stk",
+            "en": "pc"
+          }
         }
       ],
       "instructions": {
@@ -3867,7 +4691,9 @@
           "4. Form pakken til en avrundet, hevet pai og legg den på en stekeplate.",
           "5. Stek i ovnen på 175°C i 2,5-3 timer til skallet er mørkt og fast.",
           "6. Pensle skallet med smeltet smør halvveis gjennom stekingen for å holde det smidig.",
-          "7. La paien avkjøles litt, skjær i skiver og server varm eller romtemperert."
+          "7. La paien avkjøles litt, skjær i skiver og server varm eller romtemperert.",
+          "8. Skrell gulrøttene, skjær i biter og kok møre i lettsaltet vann i 10-12 minutter.",
+          "9. Server kalakukko med de kokte gulrøttene ved siden av."
         ],
         "en": [
           "1. Mix rye flour, wheat flour, salt and water into a firm dough, and roll it out into a large circle.",
@@ -3876,7 +4702,9 @@
           "4. Shape the parcel into a rounded, domed pie and place it on a baking sheet.",
           "5. Bake at 175°C for 2.5-3 hours until the crust is dark and firm.",
           "6. Brush the crust with melted butter halfway through baking to keep it from drying out.",
-          "7. Let the pie cool slightly, slice, and serve warm or at room temperature."
+          "7. Let the pie cool slightly, slice, and serve warm or at room temperature.",
+          "8. Peel the carrots, cut into pieces and boil until tender in lightly salted water for 10-12 minutes.",
+          "9. Serve the kalakukko with the boiled carrots on the side."
         ]
       }
     },
@@ -3940,10 +4768,21 @@
         },
         {
           "name": {
-            "no": "Dill (frisk)",
-            "en": "Dill (fresh)"
+            "no": "Dill (frisk, til gravering)",
+            "en": "Dill (fresh, for curing)"
           },
           "amount": 40,
+          "unit": {
+            "no": "gram",
+            "en": "g"
+          }
+        },
+        {
+          "name": {
+            "no": "Dill (frisk, til pynt)",
+            "en": "Dill (fresh, for garnish)"
+          },
+          "amount": 15,
           "unit": {
             "no": "gram",
             "en": "g"
@@ -3992,28 +4831,67 @@
             "no": "ss",
             "en": "tbsp"
           }
+        },
+        {
+          "name": {
+            "no": "Brød (til servering)",
+            "en": "Bread (for serving)"
+          },
+          "amount": 8,
+          "unit": {
+            "no": "skiver",
+            "en": "slices"
+          }
+        },
+        {
+          "name": {
+            "no": "Agurk",
+            "en": "Cucumber"
+          },
+          "amount": 1,
+          "unit": {
+            "no": "stk",
+            "en": "pc"
+          }
+        },
+        {
+          "name": {
+            "no": "Fersk dill",
+            "en": "Fresh dill"
+          },
+          "amount": 2,
+          "unit": {
+            "no": "ss",
+            "en": "tbsp"
+          }
         }
       ],
       "instructions": {
         "no": [
-          "1. Bland salt, sukker, dill og pepper.",
+          "1. Bland salt, sukker, dill (til gravering) og pepper.",
           "2. Gnid blandingen inn i laksefilené.",
-          "3. Pakk inn og legg i kjøleskapet.",
-          "4. La det kurere i 24-48 timer.",
-          "5. For sausen: bland sennepe, honning og olivenolje.",
-          "6. Skjær gravlaksen i tynne skiver.",
-          "7. Server med brød og sennepssausen.",
-          "8. Garner med frisk dill."
+          "3. Pakk inn i plastfolie og legg i en ildfast form eller fat i kjøleskapet.",
+          "4. Legg en plate eller skjærefjøl på toppen med en vekt for å presse fisken.",
+          "5. La det kurere i 24-48 timer, vend et par ganger.",
+          "6. For sausen: bland sennepe, honning og olivenolje.",
+          "7. Skjær gravlaksen i tynne skiver.",
+          "8. Server med brød og sennepssausen.",
+          "9. Garner med den ferske dillen (til pynt).",
+          "10. Skjær agurken i tynne skiver og dryss over hakket dill og litt salt til en lett agurksalat.",
+          "11. Server gravlaksen med sennepssaus og agurksalaten ved siden av."
         ],
         "en": [
-          "1. Mix salt, sugar, dill and pepper.",
+          "1. Mix salt, sugar, dill (for curing) and pepper.",
           "2. Rub mixture into salmon fillet.",
-          "3. Wrap and place in refrigerator.",
-          "4. Let cure 24-48 hours.",
-          "5. For sauce: mix mustard, honey and olive oil.",
-          "6. Slice gravlax thinly.",
-          "7. Serve with bread and mustard sauce.",
-          "8. Garnish with fresh dill."
+          "3. Wrap in plastic film and place in a dish or tray in the refrigerator.",
+          "4. Place a plate or cutting board on top with a weight to press the fish.",
+          "5. Let cure 24-48 hours, turning a couple of times.",
+          "6. For sauce: mix mustard, honey and olive oil.",
+          "7. Slice gravlax thinly.",
+          "8. Serve with bread and mustard sauce.",
+          "9. Garnish with the fresh dill (for garnish).",
+          "10. Slice the cucumber thinly and sprinkle with chopped dill and a pinch of salt for a light cucumber salad.",
+          "11. Serve the gravlax with mustard sauce and the cucumber salad on the side."
         ]
       }
     },
@@ -4179,8 +5057,8 @@
         },
         {
           "name": {
-            "no": "Løk",
-            "en": "Onion"
+            "no": "Løk (finhakket)",
+            "en": "Onion (chopped)"
           },
           "amount": 100,
           "unit": {
@@ -4213,20 +5091,20 @@
       ],
       "instructions": {
         "no": [
-          "1. Lag fyll med smør og løk",
-          "2. Legg fyll på fiskfilé",
+          "1. Smelt smøret og fres den finhakkede løken til den er blank, tilsett så brødsmulene og rør inn det lett sammenpiskede egget til en fast, sammenhengende fyllmasse",
+          "2. Legg fyllet på fiskfilé",
           "3. Rull tett",
           "4. Bind med tråd",
           "5. Sterk i pannen",
-          "6. Bak på 175°C i 20 minutter"
+          "6. Bak på 175°C i 20 minutter til fisken er gjennomstekt og fyllet er gyllent og fast"
         ],
         "en": [
-          "1. Make filling with butter and onion",
-          "2. Place filling on fish",
+          "1. Melt the butter and sauté the chopped onion until translucent, then add the breadcrumbs and stir in the lightly beaten egg to form a firm, cohesive filling",
+          "2. Place the filling on the fish fillet",
           "3. Roll tightly",
           "4. Tie with string",
           "5. Sear in pan",
-          "6. Bake at 175°C for 20 minutes"
+          "6. Bake at 175°C for 20 minutes until the fish is cooked through and the filling is golden and set"
         ]
       }
     },
@@ -4330,6 +5208,17 @@
             "no": "ts",
             "en": "tsp"
           }
+        },
+        {
+          "name": {
+            "no": "Tortillachips",
+            "en": "Tortilla chips"
+          },
+          "amount": 150,
+          "unit": {
+            "no": "gram",
+            "en": "g"
+          }
         }
       ],
       "instructions": {
@@ -4339,7 +5228,9 @@
           "3. La fisken marinere i kjøleskap i 15-20 minutter, til den blir hvit og fast (den 'kokes' av syren).",
           "4. Hell av det meste av limesaften, og vend inn rødløk, chili, tomat og koriander.",
           "5. Tilsett salt og smak til.",
-          "6. Server kjølig, gjerne med tortillachips eller maiskjeks som tilbehør."
+          "6. Server kjølig, gjerne med tortillachips eller maiskjeks som tilbehør.",
+          "7. Legg tortillachipsene i en skål ved siden av cevichen.",
+          "8. Server cevichen med tortillachips til å skovle opp fisken med."
         ],
         "en": [
           "1. Cut the fish into small, even cubes and place in a glass or ceramic bowl.",
@@ -4347,7 +5238,9 @@
           "3. Let the fish marinate in the fridge for 15-20 minutes, until it turns white and firm (the acid 'cooks' it).",
           "4. Drain off most of the lime juice, then fold in the red onion, chili, tomato and cilantro.",
           "5. Season with salt and adjust to taste.",
-          "6. Serve chilled, ideally with tortilla chips or corn crackers on the side."
+          "6. Serve chilled, ideally with tortilla chips or corn crackers on the side.",
+          "7. Place the tortilla chips in a bowl alongside the ceviche.",
+          "8. Serve the ceviche with tortilla chips for scooping."
         ]
       }
     },
@@ -4565,26 +5458,85 @@
             "no": "ml",
             "en": "ml"
           }
+        },
+        {
+          "name": {
+            "no": "Olivenolje",
+            "en": "Olive oil"
+          },
+          "amount": 3,
+          "unit": {
+            "no": "ss",
+            "en": "tbsp"
+          }
+        },
+        {
+          "name": {
+            "no": "Løk",
+            "en": "Onion"
+          },
+          "amount": 1,
+          "unit": {
+            "no": "middels",
+            "en": "medium"
+          }
+        },
+        {
+          "name": {
+            "no": "Tomater",
+            "en": "Tomatoes"
+          },
+          "amount": 4,
+          "unit": {
+            "no": "stk",
+            "en": "pc"
+          }
+        },
+        {
+          "name": {
+            "no": "Rødløk",
+            "en": "Red onion"
+          },
+          "amount": 0.5,
+          "unit": {
+            "no": "stk",
+            "en": "pc"
+          }
+        },
+        {
+          "name": {
+            "no": "Olivenolje",
+            "en": "Olive oil"
+          },
+          "amount": 2,
+          "unit": {
+            "no": "ss",
+            "en": "tbsp"
+          }
         }
       ],
       "instructions": {
         "no": [
-          "1. Heat olje og sauté løk",
-          "2. Tilsett ris",
+          "1. Varm olivenoljen i en stor paella-panne og fres løken i 3-4 minutter til den er blank",
+          "2. Tilsett ris og rør i 1-2 minutter",
           "3. Helle buljongen over",
           "4. Tilsett safran",
-          "5. Kok til risen er mørt",
-          "6. Tilsett sjømat",
-          "7. Kok videre til alt er ferdig"
+          "5. La det koke uten å røre i ca. 15-18 minutter til risen er mør",
+          "6. Tilsett sjømat, inkludert blåskjell",
+          "7. Kok videre i 5-8 minutter til rekene er rosa gjennomstekte og blåskjellene har åpnet seg — kast eventuelle blåskjell som ikke har åpnet seg",
+          "8. Skjær tomatene i båter og rødløken i tynne ringer, vend med olivenolje, salt og pepper til en enkel tomatsalat.",
+          "9. Server paellaen med tomatsalaten ved siden av."
         ],
         "en": [
-          "1. Heat oil and sauté onion",
-          "2. Add rice",
+          "1. Heat the olive oil in a large paella pan and sauté the onion for 3-4 minutes until translucent",
+          "2. Add rice and stir for 1-2 minutes",
           "3. Pour broth over",
           "4. Add saffron",
-          "5. Cook until rice is tender",
-          "6. Add seafood",
-          "7. Cook until everything is done"
+          "5. Let cook without stirring for about 15-18 minutes until the rice is tender",
+          "6. Add the seafood, including the mussels",
+          "7. Cook for another 5-8 minutes until the shrimp are pink and cooked through and the mussels have opened — discard any mussels that do not open",
+          "8. Cut the tomatoes into wedges and the red onion into thin rings, toss with olive oil, salt and pepper for a simple tomato salad.",
+          "9. Serve the paella with the tomato salad on the side."
         ]
       }
     },
@@ -4666,20 +5618,57 @@
             "no": "gram",
             "en": "g"
           }
+        },
+        {
+          "name": {
+            "no": "Olivenolje",
+            "en": "Olive oil"
+          },
+          "amount": 3,
+          "unit": {
+            "no": "ss",
+            "en": "tbsp"
+          }
+        },
+        {
+          "name": {
+            "no": "Salt og pepper",
+            "en": "Salt and pepper"
+          },
+          "amount": 1,
+          "unit": {
+            "no": "etter smak",
+            "en": "to taste"
+          }
+        },
+        {
+          "name": {
+            "no": "Landbrød eller baguette",
+            "en": "Crusty bread or baguette"
+          },
+          "amount": 1,
+          "unit": {
+            "no": "stk",
+            "en": "pc"
+          }
         }
       ],
       "instructions": {
         "no": [
-          "1. Lag lag av tomat og sjømat",
-          "2. Tilsett hvitløk og olje",
-          "3. Dekk og kok i 20-25 minutter",
-          "4. Server varmt"
+          "1. Lag lag av tomat og sjømat i en cataplana-panne (eller en tung gryte med tettsittende lokk hvis du ikke har en cataplana-panne)",
+          "2. Tilsett hvitløk og olje, og krydre med salt og pepper",
+          "3. Dekk og kok i 20-25 minutter til blåskjellene har åpnet seg — kast eventuelle blåskjell som ikke har åpnet seg",
+          "4. Server varmt",
+          "5. Skjær brødet i skiver.",
+          "6. Server cataplanaen med brødet ved siden av til å dyppe i den kraftige buljongen."
         ],
         "en": [
-          "1. Layer tomato and seafood",
-          "2. Add garlic and oil",
-          "3. Cover and cook for 20-25 minutes",
-          "4. Serve hot"
+          "1. Layer tomato and seafood in a cataplana pot (a covered heavy pot works fine if you don't have a cataplana pot)",
+          "2. Add garlic and oil, and season with salt and pepper",
+          "3. Cover and cook for 20-25 minutes until the mussels have opened — discard any mussels that do not open",
+          "4. Serve hot",
+          "5. Slice the bread.",
+          "6. Serve the cataplana with the bread on the side for soaking up the flavorful broth."
         ]
       }
     },
@@ -4764,20 +5753,81 @@
             "no": "ml",
             "en": "ml"
           }
+        },
+        {
+          "name": {
+            "no": "Salt og pepper",
+            "en": "Salt and pepper"
+          },
+          "amount": 1,
+          "unit": {
+            "no": "etter smak",
+            "en": "to taste"
+          }
+        },
+        {
+          "name": {
+            "no": "Tomater",
+            "en": "Tomatoes"
+          },
+          "amount": 2,
+          "unit": {
+            "no": "stk",
+            "en": "pc"
+          }
+        },
+        {
+          "name": {
+            "no": "Agurk",
+            "en": "Cucumber"
+          },
+          "amount": 1,
+          "unit": {
+            "no": "stk",
+            "en": "pc"
+          }
+        },
+        {
+          "name": {
+            "no": "Fetaost",
+            "en": "Feta cheese"
+          },
+          "amount": 100,
+          "unit": {
+            "no": "gram",
+            "en": "g"
+          }
+        },
+        {
+          "name": {
+            "no": "Kalamataoliven",
+            "en": "Kalamata olives"
+          },
+          "amount": 50,
+          "unit": {
+            "no": "gram",
+            "en": "g"
+          }
         }
       ],
       "instructions": {
         "no": [
-          "1. Dykk fisk i mel",
-          "2. Dykk i pisket egg",
-          "3. Dypsterk i olje",
-          "4. Serve med sitron"
+          "1. Krydre fiskefiletene med salt og pepper",
+          "2. Dykk fisk i mel",
+          "3. Dykk i pisket egg",
+          "4. Varm oljen i en stekepanne til ca. 180°C og dypsteik fisken i 3-4 minutter per side til den er gyllen og gjennomstekt",
+          "5. Serve med sitron",
+          "6. Skjær tomater og agurk i biter, bland med fetaost i terninger og oliven til en gresk salat, dryss over litt olivenolje.",
+          "7. Server fisk saganaki med den greske salaten ved siden av."
         ],
         "en": [
-          "1. Dip fish in flour",
-          "2. Dip in beaten egg",
-          "3. Deep fry in oil",
-          "4. Serve with lemon"
+          "1. Season the fish fillets with salt and pepper",
+          "2. Dip fish in flour",
+          "3. Dip in beaten egg",
+          "4. Heat the oil in a frying pan to about 180°C and fry the fish for 3-4 minutes per side until golden and cooked through",
+          "5. Serve with lemon",
+          "6. Cut the tomatoes and cucumber into chunks, combine with cubed feta and olives for a Greek salad, drizzle with a little olive oil.",
+          "7. Serve the fish saganaki with the Greek salad on the side."
         ]
       }
     }

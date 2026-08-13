@@ -1,6 +1,6 @@
 {
   "_note": "Side dishes removed from dinner packs - preserved for a future Sides feature.",
-  "recipeCount": 24,
+  "recipeCount": 29,
   "recipes": [
     {
       "id": "no_052",
@@ -2513,6 +2513,670 @@
         ]
       },
       "source_pack_origin": "pack_other"
+    },
+    {
+      "id": "nd_009",
+      "title": {
+        "no": "Janteloven Brød",
+        "en": "Jante Law Bread"
+      },
+      "subtitle": {
+        "no": "Skandinavisk tradisjonelt brød",
+        "en": "Scandinavian traditional bread"
+      },
+      "difficulty": "medium",
+      "cookTimeMinutes": 240,
+      "servings": 2,
+      "category": "Nordic Classics",
+      "tags": [
+        "scandinavian",
+        "bread",
+        "traditional"
+      ],
+      "allergens": [
+        "gluten"
+      ],
+      "ingredients": [
+        {
+          "name": {
+            "no": "Rugmel",
+            "en": "Rye flour"
+          },
+          "amount": 300,
+          "unit": {
+            "no": "gram",
+            "en": "g"
+          }
+        },
+        {
+          "name": {
+            "no": "Hvetemel",
+            "en": "Wheat flour"
+          },
+          "amount": 200,
+          "unit": {
+            "no": "gram",
+            "en": "g"
+          }
+        },
+        {
+          "name": {
+            "no": "Gjær",
+            "en": "Yeast"
+          },
+          "amount": 25,
+          "unit": {
+            "no": "gram",
+            "en": "g"
+          }
+        },
+        {
+          "name": {
+            "no": "Vann",
+            "en": "Water"
+          },
+          "amount": 350,
+          "unit": {
+            "no": "ml",
+            "en": "ml"
+          }
+        },
+        {
+          "name": {
+            "no": "Salt",
+            "en": "Salt"
+          },
+          "amount": 1,
+          "unit": {
+            "no": "ts",
+            "en": "tsp"
+          }
+        },
+        {
+          "name": {
+            "no": "Honning (valgfritt)",
+            "en": "Honey (optional)"
+          },
+          "amount": 1,
+          "unit": {
+            "no": "ss",
+            "en": "tbsp"
+          }
+        }
+      ],
+      "instructions": {
+        "no": [
+          "1. Bland rugmel, hvetemel og salt.",
+          "2. Løs gjæren i lunkken vann.",
+          "3. Bland gjærblandingen med melblanden.",
+          "4. Trill deigen godt i 10 minutter.",
+          "5. La deigen heve i 2-3 timer under et handklæ.",
+          "6. Form til brødboller eller flat brød.",
+          "7. La det heve i ytterligere 1 time.",
+          "8. Bak på 200°C i 35-40 minutter.",
+          "9. Brødet skal være gyllent brunt når det er ferdig."
+        ],
+        "en": [
+          "1. Mix rye flour, wheat flour and salt.",
+          "2. Dissolve yeast in lukewarm water.",
+          "3. Mix yeast mixture with flour mixture.",
+          "4. Knead dough well for 10 minutes.",
+          "5. Let dough rise 2-3 hours under towel.",
+          "6. Shape into bread rolls or flat bread.",
+          "7. Let rise another 1 hour.",
+          "8. Bake at 200°C for 35-40 minutes.",
+          "9. Bread should be golden brown when done."
+        ]
+      },
+      "packIcon": "❄️",
+      "time_minutes": 240,
+      "_original_pack": "recipes_db.json (moved from dinner set — miscategorized as a dinner main)"
+    },
+    {
+      "id": "hol_006",
+      "title": {
+        "no": "Påskebrød (Panartonone)",
+        "en": "Easter Bread"
+      },
+      "subtitle": {
+        "no": "Italiensk påske-panettone",
+        "en": "Italian Easter panettone"
+      },
+      "difficulty": "hard",
+      "cookTimeMinutes": 240,
+      "servings": 8,
+      "category": "Holiday Recipes",
+      "tags": [
+        "easter",
+        "bread",
+        "holiday",
+        "italian"
+      ],
+      "allergens": [
+        "gluten",
+        "dairy",
+        "eggs",
+        "nuts"
+      ],
+      "ingredients": [
+        {
+          "name": {
+            "no": "Mel",
+            "en": "Flour"
+          },
+          "amount": 500,
+          "unit": {
+            "no": "gram",
+            "en": "g"
+          }
+        },
+        {
+          "name": {
+            "no": "Gjær",
+            "en": "Yeast"
+          },
+          "amount": 50,
+          "unit": {
+            "no": "gram",
+            "en": "g"
+          }
+        },
+        {
+          "name": {
+            "no": "Sukker",
+            "en": "Sugar"
+          },
+          "amount": 200,
+          "unit": {
+            "no": "gram",
+            "en": "g"
+          }
+        },
+        {
+          "name": {
+            "no": "Egg",
+            "en": "Eggs"
+          },
+          "amount": 4,
+          "unit": {
+            "no": "stk",
+            "en": "pieces"
+          }
+        },
+        {
+          "name": {
+            "no": "Smør",
+            "en": "Butter"
+          },
+          "amount": 200,
+          "unit": {
+            "no": "gram",
+            "en": "g"
+          }
+        },
+        {
+          "name": {
+            "no": "Rosiner",
+            "en": "Raisins"
+          },
+          "amount": 300,
+          "unit": {
+            "no": "gram",
+            "en": "g"
+          }
+        },
+        {
+          "name": {
+            "no": "Candita frukter",
+            "en": "Candied fruits"
+          },
+          "amount": 150,
+          "unit": {
+            "no": "gram",
+            "en": "g"
+          }
+        },
+        {
+          "name": {
+            "no": "Mandler (hele)",
+            "en": "Almonds (whole)"
+          },
+          "amount": 100,
+          "unit": {
+            "no": "gram",
+            "en": "g"
+          }
+        },
+        {
+          "name": {
+            "no": "Vaniljeekstrakt",
+            "en": "Vanilla extract"
+          },
+          "amount": 1,
+          "unit": {
+            "no": "ts",
+            "en": "tsp"
+          }
+        },
+        {
+          "name": {
+            "no": "Sitronskall",
+            "en": "Lemon zest"
+          },
+          "amount": 1,
+          "unit": {
+            "no": "stk",
+            "en": "piece"
+          }
+        },
+        {
+          "name": {
+            "no": "Vann (lunkent)",
+            "en": "Water (lukewarm)"
+          },
+          "amount": 100,
+          "unit": {
+            "no": "ml",
+            "en": "ml"
+          }
+        }
+      ],
+      "instructions": {
+        "no": [
+          "1. Løs gjæren i lunkken vann med litt sukker.",
+          "2. Bland mel, gjær-blandingen, resten av sukker, egg og smør.",
+          "3. Trill deigen godt i 15 minutter.",
+          "4. La deigen heve i 2 timer under et handklæ.",
+          "5. Fold in rosiner, candita frukter, mandler, vaniljekstrakt og sitronskall.",
+          "6. La deigen heve igjen i 1 time.",
+          "7. Fordel deigen i to avlange brødformer (ca. 25 cm lange).",
+          "8. Bak på 180°C i ca. 50-60 minutter.",
+          "9. Brødet skal være gyllent brunt når det er ferdig."
+        ],
+        "en": [
+          "1. Dissolve yeast in lukewarm water with a bit of sugar.",
+          "2. Mix flour, yeast mixture, remaining sugar, eggs and butter.",
+          "3. Knead dough well for 15 minutes.",
+          "4. Let dough rise 2 hours under towel.",
+          "5. Fold in raisins, candied fruits, almonds, vanilla extract and lemon zest.",
+          "6. Let dough rise again 1 hour.",
+          "7. Divide the dough into two 25cm/10in loaf pans.",
+          "8. Bake at 180°C for about 50-60 minutes.",
+          "9. Bread should be golden brown when done."
+        ]
+      },
+      "packIcon": "🎄",
+      "time_minutes": 240,
+      "_original_pack": "recipes_db.json (moved from dinner set — miscategorized as a dinner main)"
+    },
+    {
+      "id": "hol_033",
+      "title": {
+        "no": "Romarinpotet",
+        "en": "Rosemary Potatoes"
+      },
+      "subtitle": {
+        "no": "Stekte poteter med rosmarin",
+        "en": "Roasted potatoes with rosemary"
+      },
+      "difficulty": "easy",
+      "cookTimeMinutes": 45,
+      "servings": 6,
+      "category": "Light Meals",
+      "tags": [
+        "holiday",
+        "side",
+        "vegetable",
+        "cuisine:nordic"
+      ],
+      "allergens": [],
+      "ingredients": [
+        {
+          "name": {
+            "no": "Poteter",
+            "en": "Potatoes"
+          },
+          "amount": 800,
+          "unit": {
+            "no": "gram",
+            "en": "g"
+          }
+        },
+        {
+          "name": {
+            "no": "Rosmarin",
+            "en": "Rosemary"
+          },
+          "amount": 20,
+          "unit": {
+            "no": "gram",
+            "en": "g"
+          }
+        },
+        {
+          "name": {
+            "no": "Olje",
+            "en": "Olive oil"
+          },
+          "amount": 60,
+          "unit": {
+            "no": "ml",
+            "en": "ml"
+          }
+        },
+        {
+          "name": {
+            "no": "Salt",
+            "en": "Salt"
+          },
+          "amount": 5,
+          "unit": {
+            "no": "gram",
+            "en": "g"
+          }
+        },
+        {
+          "name": {
+            "no": "Pepper",
+            "en": "Black pepper"
+          },
+          "amount": 2,
+          "unit": {
+            "no": "gram",
+            "en": "g"
+          }
+        }
+      ],
+      "instructions": {
+        "no": [
+          "1. Kutt poteter i små biter",
+          "2. Bland med olje, rosmarin, salt og pepper",
+          "3. Fordel på bakeplett",
+          "4. Sterk på 200°C i 35-40 minutter"
+        ],
+        "en": [
+          "1. Cut potatoes into small pieces",
+          "2. Toss with oil, rosemary, salt and pepper",
+          "3. Spread on baking sheet",
+          "4. Roast at 200°C for 35-40 minutes"
+        ]
+      },
+      "_original_pack": "pack_other.json (moved from dinner set - potato side dish, miscategorized as a main)"
+    },
+    {
+      "id": "hol_036",
+      "title": {
+        "no": "Sopp Stuing",
+        "en": "Mushroom Stew"
+      },
+      "subtitle": {
+        "no": "Stuing av forskjellige sopp",
+        "en": "Stew with various mushrooms"
+      },
+      "difficulty": "medium",
+      "cookTimeMinutes": 25,
+      "servings": 4,
+      "category": "Soups & Stews",
+      "tags": [
+        "holiday",
+        "vegetarian",
+        "side",
+        "cuisine:nordic"
+      ],
+      "allergens": [
+        "milk"
+      ],
+      "ingredients": [
+        {
+          "name": {
+            "no": "Sopp",
+            "en": "Mixed mushrooms"
+          },
+          "amount": 600,
+          "unit": {
+            "no": "gram",
+            "en": "g"
+          }
+        },
+        {
+          "name": {
+            "no": "Løk",
+            "en": "Onion"
+          },
+          "amount": 150,
+          "unit": {
+            "no": "gram",
+            "en": "g"
+          }
+        },
+        {
+          "name": {
+            "no": "Hvitløk",
+            "en": "Garlic"
+          },
+          "amount": 20,
+          "unit": {
+            "no": "gram",
+            "en": "g"
+          }
+        },
+        {
+          "name": {
+            "no": "Fløte",
+            "en": "Heavy cream"
+          },
+          "amount": 200,
+          "unit": {
+            "no": "ml",
+            "en": "ml"
+          }
+        },
+        {
+          "name": {
+            "no": "Smør",
+            "en": "Butter"
+          },
+          "amount": 40,
+          "unit": {
+            "no": "gram",
+            "en": "g"
+          }
+        },
+        {
+          "name": {
+            "no": "Salt og pepper",
+            "en": "Salt and pepper"
+          },
+          "amount": 1,
+          "unit": {
+            "no": "etter smak",
+            "en": "to taste"
+          }
+        },
+        {
+          "name": {
+            "no": "Frisk timian",
+            "en": "Fresh thyme"
+          },
+          "amount": 2,
+          "unit": {
+            "no": "kvister",
+            "en": "sprigs"
+          }
+        },
+        {
+          "name": {
+            "no": "Frisk persille (hakket)",
+            "en": "Fresh parsley (chopped)"
+          },
+          "amount": 2,
+          "unit": {
+            "no": "ss",
+            "en": "tbsp"
+          }
+        },
+        {
+          "name": {
+            "no": "Sitron (saften)",
+            "en": "Lemon (juice of)"
+          },
+          "amount": 0.5,
+          "unit": {
+            "no": "stk",
+            "en": "pc"
+          }
+        }
+      ],
+      "instructions": {
+        "no": [
+          "1. Skjær sopp",
+          "2. Heat smør i en stor panne",
+          "3. Sauté løk og hvitløk til blank, ca. 2-3 minutter",
+          "4. Tilsett sopp og timian, og stek på middels-høy varme til soppen er gyllenbrun, ca. 5 minutter",
+          "5. Tilsett fløte og la det småkoke i 5 minutter til det tykner litt",
+          "6. Ta av varmen, press over sitronsaft og rør inn hakket persille",
+          "7. Smak til med salt og pepper"
+        ],
+        "en": [
+          "1. Slice mushrooms",
+          "2. Heat butter in a large pan",
+          "3. Sauté onion and garlic until translucent, about 2-3 minutes",
+          "4. Add mushrooms and thyme, and cook over medium-high heat until golden brown, about 5 minutes",
+          "5. Add cream and simmer for 5 minutes until slightly thickened",
+          "6. Remove from heat, squeeze over lemon juice, and stir in chopped parsley",
+          "7. Season with salt and pepper"
+        ]
+      },
+      "_original_pack": "pack_soups_stews.json (moved from dinner set - creamy mushroom side dish, not a standalone main)"
+    },
+    {
+      "id": "hol_034",
+      "title": {
+        "no": "Rød Kål",
+        "en": "Red Cabbage"
+      },
+      "subtitle": {
+        "no": "Stuing av rød kål med eple",
+        "en": "Red cabbage stew with apple"
+      },
+      "difficulty": "easy",
+      "cookTimeMinutes": 60,
+      "servings": 8,
+      "category": "Soups & Stews",
+      "tags": [
+        "holiday",
+        "side",
+        "vegetable",
+        "cuisine:german"
+      ],
+      "allergens": [
+        "dairy"
+      ],
+      "ingredients": [
+        {
+          "name": {
+            "no": "Rød kål (kjernet, tynt strimlet)",
+            "en": "Red cabbage (cored, thinly sliced)"
+          },
+          "amount": 1000,
+          "unit": {
+            "no": "gram",
+            "en": "g"
+          }
+        },
+        {
+          "name": {
+            "no": "Syrlige epler (skrelt, i biter)",
+            "en": "Tart apples (peeled, chopped)"
+          },
+          "amount": 2,
+          "unit": {
+            "no": "stk",
+            "en": "pcs"
+          }
+        },
+        {
+          "name": {
+            "no": "Løk (i skiver)",
+            "en": "Onion (sliced)"
+          },
+          "amount": 1,
+          "unit": {
+            "no": "stk",
+            "en": "pc"
+          }
+        },
+        {
+          "name": {
+            "no": "Smør",
+            "en": "Butter"
+          },
+          "amount": 25,
+          "unit": {
+            "no": "gram",
+            "en": "g"
+          }
+        },
+        {
+          "name": {
+            "no": "Rødvinseddik",
+            "en": "Red wine vinegar"
+          },
+          "amount": 3,
+          "unit": {
+            "no": "ss",
+            "en": "tbsp"
+          }
+        },
+        {
+          "name": {
+            "no": "Brunt sukker",
+            "en": "Brown sugar"
+          },
+          "amount": 2,
+          "unit": {
+            "no": "ss",
+            "en": "tbsp"
+          }
+        },
+        {
+          "name": {
+            "no": "Vann",
+            "en": "Water"
+          },
+          "amount": 100,
+          "unit": {
+            "no": "ml",
+            "en": "ml"
+          }
+        },
+        {
+          "name": {
+            "no": "Kanel eller nellik (valgfritt)",
+            "en": "Cinnamon or cloves (optional)"
+          },
+          "amount": 1,
+          "unit": {
+            "no": "klype",
+            "en": "pinch"
+          }
+        }
+      ],
+      "instructions": {
+        "no": [
+          "1. Smelt smøret i en stor gryte og fres den skivede løken til den er myk, ca. 3-4 minutter.",
+          "2. Tilsett strimlet kål, epler, kanel/nellik (hvis brukt), brunt sukker, rødvinseddik og vann.",
+          "3. Dekk til med lokk og la det småkoke på lav varme i 45-60 minutter, rør av og til, til kålen er myk og blank.",
+          "4. Smak til og juster med litt ekstra salt, sukker eller eddik ved behov før servering."
+        ],
+        "en": [
+          "1. Melt the butter in a large pot and sauté the sliced onion until soft, about 3-4 minutes.",
+          "2. Add the shredded cabbage, apples, cinnamon/cloves (if using), brown sugar, red wine vinegar, and water.",
+          "3. Cover and simmer on low heat for 45-60 minutes, stirring occasionally, until the cabbage is tender and silky.",
+          "4. Taste and adjust with extra salt, sugar, or vinegar as needed before serving."
+        ]
+      },
+      "_original_pack": "pack_soups_stews.json (moved from dinner set - braised red cabbage side dish, not a standalone main)"
     }
   ]
 }
