@@ -115,6 +115,17 @@ See `BACKLOG.md` for full detail and live status on all of these.
 - Community recipe sharing (optional, privacy-first)
 - Mobile app (iOS / Android)
 - Re-add Microsoft To Do/Todoist/TickTick shopping-list sync, but only if users actually ask for it (removed 2026-07-05 due to setup/support burden — see `CHANGELOG.md`)
+- Budget-friendly weekly menu using Norwegian grocery "tilbudsavis"/kundeavis data (Rema 1000, Kiwi, Spar, Meny, Coop, Extra, etc.) — cross-reference this week's sale items (meat especially) against `all_recipes` ingredients, and bias/flag menu suggestions toward recipes that use discounted items.
+  - No Norwegian chain publishes a public API for weekly offers, but **eTilbudsavis** (etilbudsavis.no) aggregates them, and its backend has a working **unauthenticated JSON API** — confirmed live 2026-08-22 via direct browser network inspection:
+    - Backend host: `squid-api.tjek.com/v2/` — this is the "Tjek" platform (formerly ShopGun/eTilbudsavis backend), also used by equivalent offer-aggregator sites in Denmark, Sweden, Germany. No API key required for any of the calls tested.
+    - `GET /v2/dealers` — list of all retailers on the platform; Norwegian grocery chains found by first loading `etilbudsavis.no/<CHAIN>` (e.g. `/REMA-1000`, `/MENY`) in a browser and reading the dealer_id off the network calls it makes. Confirmed so far: REMA 1000 = `faa0Ym`, MENY = `4333pm` (Kiwi/Spar/Coop/Extra not yet looked up, same method will work).
+    - `GET /v2/catalogs?dealer_ids=<id>` — that chain's current catalog(s) with `run_from`/`run_till` validity dates.
+    - `GET /v2/catalogs/<catalog_id>/hotspots` — **every offer in that week's full catalog in one call**: item name (`heading`), price, `pre_price` (original price before discount — useful for "save X kr"), quantity/unit, currency.
+    - `GET /v2/offers/search?query=<text>&dealer_ids=<id>` — text search within a chain's current offers.
+    - `GET /v2/offers/<id>` — single offer detail, includes dealer name/website too.
+    - Example pulled live: MENY, week of 2026-08-22 — "Kjøttdeig av storfe&svin" (beef/pork mince) NOK 50, down from 69.90.
+  - Caveats: this is an **undocumented/unofficial** use of someone else's backend — no published ToS covering third-party API use, no stated rate limits, could change or get blocked without notice. Build defensively if this gets built: cache last-known offers, never hard-fail menu generation if the API is unreachable, and be a courteous caller (sensible polling interval, not hammering it). Norwegian offer text will need fuzzy/normalized matching against recipe ingredient names (e.g. "Kjøttdeig av storfe&svin" → recipe ingredient "kjøttdeig").
+  - Still a real research/prototype spike before this is a committed feature — not a quick add.
 
 ---
 
