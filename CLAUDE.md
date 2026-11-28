@@ -145,3 +145,8 @@ before merging to `public-release-v1`.
 - No `DEPLOY.bat` / automated one-click deploy script — the user prefers
   Claude Code in VS Code to run and verify every push directly, following
   the workflow above, rather than a script that skips the diff-review step.
+
+## Dev Support Folder
+The general Dev Support Folder (private repo `nobody174/personal-dev-support-folder`; its location on the PC is in the global CLAUDE.md).
+Pick roles from the task using `08-meta-ai-roles/`, and write reusable findings back to that folder.
+Planning lives in `docs/BACKLOG.md` and `docs/FEATURE_ROADMAP.md`; shipped history is `CHANGELOG.md`.
