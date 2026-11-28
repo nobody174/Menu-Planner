@@ -1251,15 +1251,10 @@ def save_recipes_db(recipes):
 
 
 def find_recipe(recipe_id):
-    # Search household recipes_db.json first, then global sample_recipes.json
+    # Every household is seeded with a default starter recipe set at
+    # creation (core/default_recipe_seeding.py) - no more global
+    # sample_recipes.json fallback layered on top.
     all_recipes = load_recipes_db()
-    sample_path = SEED_DIR / "sample_recipes.json"
-    if sample_path.exists():
-        try:
-            with open(sample_path, "r", encoding="utf-8") as f:
-                all_recipes = all_recipes + json.load(f)
-        except Exception:
-            pass
     return next((r for r in all_recipes if r["id"] == recipe_id), None)
 
 

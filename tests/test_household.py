@@ -65,6 +65,31 @@ class TestHouseholdCreation:
         assert members[0]['user_id'] == str(owner.id)
         assert members[0]['role'] == 'owner'
 
+    def test_create_household_seeds_default_recipes(self, test_users):
+        """A brand-new household should come with the default starter
+        recipe set already in place (core/default_recipe_seeding.py) -
+        not empty, not requiring a manual pack import first."""
+        owner = test_users['owner']
+        _, _, household_id = create_household(str(owner.id), 'My Family')
+
+        db_session = SessionLocal()
+        try:
+            household = (
+                db_session.query(Household)
+                .filter(Household.id == household_id)
+                .first()
+            )
+            assert household.recipes_db
+            assert len(household.recipes_db) > 0
+            assert household.imported_packs
+            # Every seeded recipe should be tagged with which pack it came
+            # from, same as a real manual import would tag it - "Manage
+            # Recipe Packs" and the pack-removal route both key off this.
+            for recipe in household.recipes_db:
+                assert recipe.get("source_pack") in household.imported_packs
+        finally:
+            db_session.close()
+
 
 class TestHouseholdAccess:
     """Test household access control."""

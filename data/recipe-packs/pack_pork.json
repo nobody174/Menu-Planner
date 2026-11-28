@@ -92,24 +92,61 @@
             "no": "ml",
             "en": "ml"
           }
+        },
+        {
+          "name": {
+            "no": "poteter",
+            "en": "potatoes"
+          },
+          "amount": 1200,
+          "unit": {
+            "no": "gram",
+            "en": "g"
+          }
+        },
+        {
+          "name": {
+            "no": "rødkål",
+            "en": "red cabbage"
+          },
+          "amount": 800,
+          "unit": {
+            "no": "gram",
+            "en": "g"
+          }
+        },
+        {
+          "name": {
+            "no": "eplecidereddik",
+            "en": "apple cider vinegar"
+          },
+          "amount": 3,
+          "unit": {
+            "no": "ss",
+            "en": "tbsp"
+          }
         }
       ],
       "instructions": {
         "no": [
-          "1. Gni steken med salt og pepper",
+          "1. Skjær et rutemønster i sverden, gni deretter steken med salt og pepper",
           "2. Plasser på brettstein",
           "3. Påfør smør",
           "4. Tilsett vann",
-          "5. Bak på 160°C 2 timer",
-          "6. La hvile før serving"
+          "5. Bak på 160°C 2 timer, til kjernetemperaturen når 68-70°C",
+          "6. La hvile før serving",
+          "7. Skrell og kok potetene i saltet vann i 15-20 minutter til de er møre, sil av",
+          "8. Strimle rødkålen og la den surre i en gryte med litt vann og eplecidereddik i 45-60 minutter til den er mør og blank, server ved siden av steken"
         ],
         "en": [
-          "1. Rub roast with salt and pepper",
+          "1. Score the rind in a diamond pattern, then rub roast with salt and pepper",
           "2. Place on roasting pan",
           "3. Brush with butter",
           "4. Add water",
-          "5. Bake at 160°C 2 hours",
-          "6. Rest before serving"
+          "5. Bake at 160°C 2 hours, until internal temperature reaches 68-70°C",
+          "6. Rest before serving",
+          "7. Peel and boil the potatoes in salted water for 15-20 minutes until tender, then drain",
+          "8. Shred the red cabbage and braise in a pot with a little water and apple cider vinegar for 45-60 minutes until tender and glossy, serve alongside the roast"
         ]
       }
     },
@@ -180,24 +217,61 @@
             "no": "ml",
             "en": "ml"
           }
+        },
+        {
+          "name": {
+            "no": "poteter",
+            "en": "potatoes"
+          },
+          "amount": 900,
+          "unit": {
+            "no": "gram",
+            "en": "g"
+          }
+        },
+        {
+          "name": {
+            "no": "rødkål",
+            "en": "red cabbage"
+          },
+          "amount": 600,
+          "unit": {
+            "no": "gram",
+            "en": "g"
+          }
+        },
+        {
+          "name": {
+            "no": "eplecidereddik",
+            "en": "apple cider vinegar"
+          },
+          "amount": 2,
+          "unit": {
+            "no": "ss",
+            "en": "tbsp"
+          }
         }
       ],
       "instructions": {
         "no": [
-          "1. Dryss ribbene med salt og pepper",
+          "1. Skjær et rutemønster i sverden, dryss deretter ribbene med salt og pepper",
           "2. Plasser hudside ned på brettstein",
           "3. Tilsett vann",
           "4. Dekk med folie",
           "5. Bak på 170°C 1,5 time",
-          "6. Fjern folie og bak videre til gyllen"
+          "6. Fjern folie og bak videre ca. 20-30 minutter, til svoren er sprø og har boblet",
+          "7. Skrell og kok potetene i saltet vann i 15-20 minutter til de er møre, sil av",
+          "8. Strimle rødkålen og la den surre i en gryte med litt vann og eplecidereddik i 45-60 minutter til den er mør, server sammen med ribben"
         ],
         "en": [
-          "1. Season ribs with salt and pepper",
+          "1. Score the rind in a diamond pattern, then season ribs with salt and pepper",
           "2. Place skin side down on pan",
           "3. Add water",
           "4. Cover with foil",
           "5. Bake at 170°C 1.5 hours",
-          "6. Remove foil and bake until golden"
+          "6. Remove foil and bake for ~20-30 minutes, until skin is crisp and bubbled",
+          "7. Peel and boil the potatoes in salted water for 15-20 minutes until tender, then drain",
+          "8. Shred the red cabbage and braise in a pot with a little water and apple cider vinegar for 45-60 minutes until tender, serve alongside the ribs"
         ]
       }
     },
@@ -212,7 +286,7 @@
         "en": "Traditional ham"
       },
       "difficulty": "hard",
-      "cookTimeMinutes": 0,
+      "cookTimeMinutes": 30,
       "servings": 10,
       "category": "Pork",
       "tags": [
@@ -268,24 +342,48 @@
             "no": "gram",
             "en": "g"
           }
+        },
+        {
+          "name": {
+            "no": "grovt brød",
+            "en": "coarse bread"
+          },
+          "amount": 10,
+          "unit": {
+            "no": "skiver",
+            "en": "slices"
+          }
+        },
+        {
+          "name": {
+            "no": "agurk, tynt skivet",
+            "en": "cucumber, thinly sliced"
+          },
+          "amount": 1,
+          "unit": {
+            "no": "stk",
+            "en": "pc"
+          }
         }
       ],
       "instructions": {
         "no": [
           "1. Bland salt, sukker og nitratsalt",
           "2. Gni skinken",
-          "3. Legg i kjølskåp 3 uker",
-          "4. Drenasj daglig",
-          "5. Henges å tørke 2-3 måneder",
-          "6. Server tynn skåret"
+          "3. Legg i kjøleskap (4°C) i 3 uker i en ikke-reaktiv beholder, drenér oppsamlet væske daglig",
+          "4. Heng til tørk på et kjølig (10-15°C), godt ventilert sted, nettet eller hengt på krok, i 2-3 måneder",
+          "5. Server tynn skåret",
+          "6. Legg agurkskivene i lettsaltet eddikvann i 10 minutter for en enkel agurksalat",
+          "7. Server den tynt skårne spekeskinken på grovt brød sammen med agurksalaten"
         ],
         "en": [
           "1. Mix salt, sugar and nitrate salt",
           "2. Rub ham",
-          "3. Place in fridge 3 weeks",
-          "4. Drain daily",
-          "5. Hang to dry 2-3 months",
-          "6. Serve sliced thinly"
+          "3. Place in fridge (4°C) for 3 weeks in a non-reactive container, draining accumulated liquid daily",
+          "4. Hang to dry in a cool (10-15°C), well-ventilated space, netted or hooked, for 2-3 months",
+          "5. Serve sliced thinly",
+          "6. Soak the cucumber slices in lightly salted vinegar water for 10 minutes to make a simple cucumber salad",
+          "7. Serve the thinly sliced cured ham on coarse bread alongside the cucumber salad"
         ]
       }
     },
@@ -349,8 +447,8 @@
         },
         {
           "name": {
-            "no": "Løk",
-            "en": "Onion"
+            "no": "Løk, finhakket",
+            "en": "Onion, finely diced"
           },
           "amount": 150,
           "unit": {
@@ -374,7 +472,7 @@
         "no": [
           "1. Skrell og mos halvparten av potetene",
           "2. Riv den andre halvparten",
-          "3. Bland moset poteter med mel og salt",
+          "3. Bland moset OG revet potet sammen med mel og salt",
           "4. Lag rund baller",
           "5. Fyll hver ball med saltkjøtt og løk",
           "6. Kok i lett kokende vann i 30 minutter",
@@ -383,7 +481,7 @@
         "en": [
           "1. Peel and mash half of the potatoes",
           "2. Grate the other half",
-          "3. Mix mashed potatoes with flour and salt",
+          "3. Mix the mashed AND grated potatoes together with flour and salt",
           "4. Shape into round balls",
           "5. Fill each ball with salted pork and onion",
           "6. Cook in gently boiling water for 30 minutes",
@@ -439,8 +537,8 @@
         },
         {
           "name": {
-            "no": "Poteter",
-            "en": "Potatoes"
+            "no": "Poteter, tynt skivet",
+            "en": "Potatoes, thinly sliced"
           },
           "amount": 400,
           "unit": {
@@ -473,11 +571,11 @@
       ],
       "instructions": {
         "no": [
-          "1. Skjær flesk i tynnе stykker",
-          "2. Sterk flesk i en panne",
+          "1. Skjær flesk i tynne stykker",
+          "2. Stek flesk i en panne",
           "3. Fjern flesk og sauté løk",
           "4. Tilsett rå potetskiver",
-          "5. Dekk og kok til poteter er møre",
+          "5. Dekk og kok i 10-15 minutter, til poteter er møre",
           "6. Tilsett flesk igjen",
           "7. Krydre og server varmt"
         ],
@@ -486,7 +584,7 @@
           "2. Fry bacon in a skillet",
           "3. Remove bacon and sauté onion",
           "4. Add raw potato slices",
-          "5. Cover and cook until potatoes are tender",
+          "5. Cover and cook for 10-15 minutes, until potatoes are tender",
           "6. Return bacon",
           "7. Season and serve hot"
         ]
@@ -541,8 +639,8 @@
         },
         {
           "name": {
-            "no": "Løk",
-            "en": "Onion"
+            "no": "Løk, i terninger",
+            "en": "Onion, diced"
           },
           "amount": 1,
           "unit": {
@@ -589,7 +687,7 @@
           "1. Skrell og kok poteten i lettsaltet vann til den er nesten mør, skjær i skiver.",
           "2. Stek bacon og løk i en panne til løken er blank og bacon sprøtt.",
           "3. Hell i hvitvin og la det koke et minutt.",
-          "4. Legg halvparten av potetskivene i en ildfast form, fordel bacon-løkblandingen over.",
+          "4. Legg halvparten av potetskivene i en ildfast form (ca. 25x20cm), fordel bacon-løkblandingen over.",
           "5. Legg resten av poteten på toppen og fordel crème fraîche jevnt over.",
           "6. Skjær osten i skiver og legg over toppen med skinnsiden opp.",
           "7. Stek i ovnen på 200°C i 25-30 minutter til osten er smeltet og gyllen."
@@ -598,7 +696,7 @@
           "1. Peel and boil the potatoes in lightly salted water until almost tender, then slice them.",
           "2. Fry the bacon and onion in a pan until the onion is translucent and the bacon crisp.",
           "3. Pour in the white wine and let it cook for a minute.",
-          "4. Layer half the potato slices in a baking dish and spread the bacon-onion mixture over them.",
+          "4. Layer half the potato slices in a baking dish (~25x20cm) and spread the bacon-onion mixture over them.",
           "5. Add the rest of the potatoes on top and spread the crème fraîche evenly over.",
           "6. Slice the cheese and lay it over the top, rind side up.",
           "7. Bake at 200°C (390°F) for 25-30 minutes until the cheese is melted and golden."
@@ -664,8 +762,8 @@
         },
         {
           "name": {
-            "no": "Løk",
-            "en": "Onion"
+            "no": "Løk, tynt skivet",
+            "en": "Onion, thinly sliced"
           },
           "amount": 2,
           "unit": {
@@ -716,24 +814,37 @@
             "no": "etter smak",
             "en": "to taste"
           }
+        },
+        {
+          "name": {
+            "no": "Poteter",
+            "en": "Potatoes"
+          },
+          "amount": 800,
+          "unit": {
+            "no": "gram",
+            "en": "g"
+          }
         }
       ],
       "instructions": {
         "no": [
-          "1. Bredd kjøttskivene ut på arbeidsflaten",
+          "1. Del kjøttet i 4-6 skiver og bredd dem ut på arbeidsflaten",
           "2. Påsmør sennep på hver skive, legg bacon og løk på toppen",
           "3. Rull kjøttet stramt og sikre med pinner",
           "4. Brun rullene i olje i en stekepanne",
           "5. Tilsett buljong og krem, simrer i 45-50 minutter på lav varme",
-          "6. Serv med poteter eller nudler"
+          "6. Skrell og kok potetene i saltet vann i 15-20 minutter til de er møre, sil av",
+          "7. Serv rulladene med sausen over de kokte potetene"
         ],
         "en": [
-          "1. Lay out beef slices on work surface",
+          "1. Divide meat into 4-6 slices and lay them out on work surface",
           "2. Spread mustard on each slice, place bacon and onion on top",
           "3. Roll meat tightly and secure with toothpicks",
           "4. Brown rolls in oil in a skillet",
           "5. Add broth and cream, simmer for 45-50 minutes on low heat",
-          "6. Serve with potatoes or noodles"
+          "6. Peel and boil the potatoes in salted water for 15-20 minutes until tender, then drain",
+          "7. Serve the rolls with the sauce over the boiled potatoes"
         ]
       }
     },
@@ -835,6 +946,17 @@
             "no": "etter smak",
             "en": "to taste"
           }
+        },
+        {
+          "name": {
+            "no": "Poteter",
+            "en": "Potatoes"
+          },
+          "amount": 800,
+          "unit": {
+            "no": "gram",
+            "en": "g"
+          }
         }
       ],
       "instructions": {
@@ -843,18 +965,20 @@
           "2. Gnid kjøttet med olje, salt, pepper og urter",
           "3. Brun kjøttet rundt omkring i en gryte",
           "4. Tilsett buljong og dekk med folie",
-          "5. Bak i 2,5-3 timer til kjøttet er mørt",
-          "6. Øk temperaturen de siste 15 minuttene for å få sprø skinn",
-          "7. La kjøttet hvile 10 minutter før servering"
+          "5. Dekk til og bak på 160°C i 2,5-3 timer til kjøttet er mørt",
+          "6. Øk temperaturen til 220°C de siste 15 minuttene for å få sprø skinn",
+          "7. La kjøttet hvile 10 minutter før servering",
+          "8. Skrell og kok potetene i saltet vann i 15-20 minutter til de er møre, sil av og server ved siden av kjøttet"
         ],
         "en": [
           "1. Preheat oven to 200C",
           "2. Rub meat with oil, salt, pepper and herbs",
           "3. Brown meat all around in a pot",
           "4. Add broth and cover with foil",
-          "5. Bake for 2.5-3 hours until meat is tender",
-          "6. Increase temperature last 15 minutes for crispy skin",
-          "7. Let meat rest 10 minutes before serving"
+          "5. Cover and bake at 160°C for 2.5-3 hours until meat is tender",
+          "6. Increase to 220°C for the final 15 minutes for crispy skin",
+          "7. Let meat rest 10 minutes before serving",
+          "8. Peel and boil the potatoes in salted water for 15-20 minutes until tender, drain and serve alongside the meat"
         ]
       }
     },
@@ -988,10 +1112,10 @@
       "instructions": {
         "no": [
           "1. Varm olje i en stor stekepanne",
-          "2. Steak bacon og pølser til de er sprø",
-          "3. Fjern fra pannen, steak tomater og sopp litt",
+          "2. Stek bacon og pølser til de er sprø",
+          "3. Fjern fra pannen, stek tomater og sopp litt",
           "4. Tilbake bacon og pølse kort før servering",
-          "5. I en annen panne, steak egg på ønsket måte",
+          "5. I en annen panne, stek egg på ønsket måte",
           "6. Varm bønner i en liten gryte",
           "7. Serv alt på en tallerkenen: egg, bacon, pølse, tomat, sopp, bønner og brød med smør"
         ],
@@ -1054,8 +1178,8 @@
         },
         {
           "name": {
-            "no": "Jordbær (friske)",
-            "en": "Strawberries (fresh)"
+            "no": "Jordbær (friske, halverte)",
+            "en": "Strawberries (fresh, halved)"
           },
           "amount": 300,
           "unit": {
@@ -1095,30 +1219,54 @@
             "no": "etter smak",
             "en": "to taste"
           }
+        },
+        {
+          "name": {
+            "no": "Agurk, tynt skivet",
+            "en": "Cucumber, thinly sliced"
+          },
+          "amount": 1,
+          "unit": {
+            "no": "stk",
+            "en": "pc"
+          }
+        },
+        {
+          "name": {
+            "no": "Eddik",
+            "en": "Vinegar"
+          },
+          "amount": 2,
+          "unit": {
+            "no": "ss",
+            "en": "tbsp"
+          }
         }
       ],
       "instructions": {
         "no": [
-          "1. Sesr mørbradstykket lett og smak til med salt og pepper.",
-          "2. Heat smør i en stekepanne.",
-          "3. Steik mørbradstykket på høy varme 3-4 minutter på hver side.",
-          "4. Legg på en varmt stell.",
+          "1. Krydre mørbradstykket lett og smak til med salt og pepper.",
+          "2. Varm smør i en stekepanne.",
+          "3. Steik mørbradstykket på høy varme 3-4 minutter på hver side, til kjernetemperaturen når ca. 63°C.",
+          "4. Legg på en varm tallerken.",
           "5. Hell hvit vin i pannen og la det redusere.",
           "6. Tilsett fløten og la det småkoke i 5 minutter.",
           "7. Tilsett jordbærene til sausen.",
           "8. Skjær mørbradstykket i skiver og arrange på en tallerken.",
-          "9. Hell jordebærsausen over og server varmt."
+          "9. Hell jordbærsausen over og server varmt.",
+          "10. Bland agurkskivene med eddik, litt salt og sukker og la trekke i 10 minutter til en frisk agurksalat, server ved siden av"
         ],
         "en": [
           "1. Season tenderloin lightly and taste with salt and pepper.",
           "2. Heat butter in a frying pan.",
-          "3. Fry tenderloin on high heat 3-4 minutes on each side.",
+          "3. Fry tenderloin on high heat 3-4 minutes on each side, until internal temperature reaches ~63°C.",
           "4. Place on warm plate.",
           "5. Pour white wine in pan and let reduce.",
           "6. Add cream and simmer for 5 minutes.",
           "7. Add strawberries to sauce.",
           "8. Slice tenderloin and arrange on plate.",
-          "9. Pour strawberry sauce over and serve hot."
+          "9. Pour strawberry sauce over and serve hot.",
+          "10. Toss the cucumber slices with vinegar, a little salt and sugar and let sit for 10 minutes to make a fresh cucumber salad, serve on the side"
         ]
       }
     },
@@ -1212,6 +1360,17 @@
             "no": "gram",
             "en": "g"
           }
+        },
+        {
+          "name": {
+            "no": "Gulrøtter",
+            "en": "Carrots"
+          },
+          "amount": 400,
+          "unit": {
+            "no": "gram",
+            "en": "g"
+          }
         }
       ],
       "instructions": {
@@ -1222,7 +1381,8 @@
           "4. Spe gradvis med melk under konstant røring til sausen er jevn og tykner.",
           "5. La sausen koke sakte i 5-10 minutter, smak til med salt og pepper.",
           "6. Rør inn rikelig med hakket persille like før servering.",
-          "7. Server det sprøstekte flesket med persillesausen og kokte poteter."
+          "7. Server det sprøstekte flesket med persillesausen og kokte poteter.",
+          "8. Skrell gulrøttene og kok dem i lettsaltet vann i 10-12 minutter til de er møre, server ved siden av"
         ],
         "en": [
           "1. Place the thin pork belly slices in a cold frying pan and fry over medium heat until crispy and golden brown.",
@@ -1231,7 +1391,8 @@
           "4. Gradually whisk in the milk while stirring constantly until the sauce is smooth and thickens.",
           "5. Let the sauce simmer gently for 5-10 minutes, seasoning with salt and pepper.",
           "6. Stir in plenty of chopped parsley just before serving.",
-          "7. Serve the crispy fried pork belly with the parsley sauce and boiled potatoes."
+          "7. Serve the crispy fried pork belly with the parsley sauce and boiled potatoes.",
+          "8. Peel the carrots and boil in lightly salted water for 10-12 minutes until tender, serve on the side"
         ]
       }
     },
@@ -1322,6 +1483,17 @@
             "no": "ss",
             "en": "tbsp"
           }
+        },
+        {
+          "name": {
+            "no": "Gulrøtter",
+            "en": "Carrots"
+          },
+          "amount": 400,
+          "unit": {
+            "no": "gram",
+            "en": "g"
+          }
         }
       ],
       "instructions": {
@@ -1332,7 +1504,8 @@
           "4. Fortsett til all deig og flesk er brukt opp.",
           "5. Kok opp en stor gryte med lettsaltet vann og legg raspeballene forsiktig i.",
           "6. La dem koke i 45-60 minutter til de er gjennomkokt og flyter til overflaten.",
-          "7. Server varme med smeltet smør, eventuelt sammen med kålrabistuing eller flesk."
+          "7. Server varme med smeltet smør, eventuelt sammen med kålrabistuing eller flesk.",
+          "8. Skrell gulrøttene og kok dem i lettsaltet vann i 10-12 minutter til de er møre, server som tilbehør"
         ],
         "en": [
           "1. Finely grate the raw potatoes and press out excess water through a cloth.",
@@ -1341,7 +1514,8 @@
           "4. Continue until all the dough and pork have been used.",
           "5. Bring a large pot of lightly salted water to a boil and gently add the dumplings.",
           "6. Let them boil for 45-60 minutes until fully cooked and floating to the surface.",
-          "7. Serve hot with melted butter, optionally alongside mashed rutabaga or pork."
+          "7. Serve hot with melted butter, optionally alongside mashed rutabaga or pork.",
+          "8. Peel the carrots and boil in lightly salted water for 10-12 minutes until tender, serve as a side"
         ]
       }
     },
@@ -1422,6 +1596,28 @@
             "no": "liter",
             "en": "liter"
           }
+        },
+        {
+          "name": {
+            "no": "Rødkål",
+            "en": "Red cabbage"
+          },
+          "amount": 800,
+          "unit": {
+            "no": "gram",
+            "en": "g"
+          }
+        },
+        {
+          "name": {
+            "no": "Eplecidereddik",
+            "en": "Apple cider vinegar"
+          },
+          "amount": 3,
+          "unit": {
+            "no": "ss",
+            "en": "tbsp"
+          }
         }
       ],
       "instructions": {
@@ -1432,7 +1628,8 @@
           "4. Skjær rutemønster i fettlaget og press inn nellik i hvert kryss.",
           "5. Bland sennep og brunt sukker, og smør blandingen jevnt over skinken.",
           "6. Stek i ovnen på 200°C i 20-25 minutter til glasuren er gyllenbrun.",
-          "7. La skinken hvile i 15 minutter før den skjæres i tynne skiver."
+          "7. La skinken hvile i 15 minutter før den skjæres i tynne skiver.",
+          "8. Strimle rødkålen og la den surre i en gryte med litt vann og eplecidereddik i 45-60 minutter til den er mør, server som julens rødkål ved siden av skinken."
         ],
         "en": [
           "1. Place the ham in a large pot with water and bring to a boil.",
@@ -1441,7 +1638,8 @@
           "4. Score a diamond pattern into the fat layer and press a clove into each intersection.",
           "5. Mix the mustard and brown sugar and spread the mixture evenly over the ham.",
           "6. Roast in the oven at 200°C for 20-25 minutes until the glaze turns golden brown.",
-          "7. Let the ham rest for 15 minutes before slicing thinly."
+          "7. Let the ham rest for 15 minutes before slicing thinly.",
+          "8. Shred the red cabbage and braise in a pot with a little water and apple cider vinegar for 45-60 minutes until tender, serve as the traditional Christmas red cabbage alongside the ham."
         ]
       }
     },
@@ -1521,6 +1719,28 @@
             "no": "etter smak",
             "en": "to taste"
           }
+        },
+        {
+          "name": {
+            "no": "Poteter, i biter",
+            "en": "Potatoes, cut into chunks"
+          },
+          "amount": 1200,
+          "unit": {
+            "no": "gram",
+            "en": "g"
+          }
+        },
+        {
+          "name": {
+            "no": "Olje til potetene",
+            "en": "Oil for the potatoes"
+          },
+          "amount": 3,
+          "unit": {
+            "no": "ss",
+            "en": "tbsp"
+          }
         }
       ],
       "instructions": {
@@ -1531,7 +1751,8 @@
           "4. Stek kjøttet i ovnen på 220°C i 20 minutter for å få en god stekeskorpe.",
           "5. Senk temperaturen til 150°C og fortsett stekingen til kjernetemperaturen viser ønsket stekegrad (ca. 54°C for rosa).",
           "6. Ta kjøttet ut og la det hvile tildekket i minst 20 minutter.",
-          "7. Skjær i tykke skiver og server med stekesjy."
+          "7. Skjær i tykke skiver og server med stekesjy.",
+          "8. Vend potetbitene i olje, salt og pepper og stek i ovnen sammen med kjøttet de siste 40-45 minuttene til de er gyldne og møre, server ved siden av"
         ],
         "en": [
           "1. Take the meat out of the refrigerator at least 1 hour before roasting so it reaches room temperature.",
@@ -1540,7 +1761,8 @@
           "4. Roast the meat in the oven at 220°C for 20 minutes to develop a good crust.",
           "5. Lower the temperature to 150°C and continue roasting until the internal temperature reaches the desired level (about 54°C for medium-rare).",
           "6. Remove the meat and let it rest covered for at least 20 minutes.",
-          "7. Slice into thick pieces and serve with the pan juices."
+          "7. Slice into thick pieces and serve with the pan juices.",
+          "8. Toss the potato chunks in oil, salt and pepper and roast in the oven alongside the meat for the final 40-45 minutes until golden and tender, serve on the side"
         ]
       }
     },
@@ -1634,6 +1856,28 @@
             "no": "etter smak",
             "en": "to taste"
           }
+        },
+        {
+          "name": {
+            "no": "Rødkål",
+            "en": "Red cabbage"
+          },
+          "amount": 600,
+          "unit": {
+            "no": "gram",
+            "en": "g"
+          }
+        },
+        {
+          "name": {
+            "no": "Eplecidereddik",
+            "en": "Apple cider vinegar"
+          },
+          "amount": 2,
+          "unit": {
+            "no": "ss",
+            "en": "tbsp"
+          }
         }
       ],
       "instructions": {
@@ -1644,7 +1888,8 @@
           "4. Ta kjøttet ut og pensle svoren med dijonsennep.",
           "5. Press brødsmulerblandingen jevnt over sennepslaget.",
           "6. Sett kjøttet tilbake i ovnen og stek videre i 20-25 minutter til skorpen er gyllen og sprø.",
-          "7. La svinekammen hvile i 10 minutter før den skjæres i skiver."
+          "7. La svinekammen hvile i 10 minutter før den skjæres i skiver.",
+          "8. Strimle rødkålen og la den surre i en gryte med litt vann og eplecidereddik i 45-60 minutter til den er mør, server ved siden av svinekammen."
         ],
         "en": [
           "1. Score a diamond pattern into the rind of the pork loin with a sharp knife.",
@@ -1653,7 +1898,8 @@
           "4. Remove the meat and brush the rind with Dijon mustard.",
           "5. Press the breadcrumb mixture evenly over the mustard layer.",
           "6. Return the meat to the oven and continue roasting for 20-25 minutes until the crust is golden and crispy.",
-          "7. Let the pork loin rest for 10 minutes before slicing."
+          "7. Let the pork loin rest for 10 minutes before slicing.",
+          "8. Shred the red cabbage and braise in a pot with a little water and apple cider vinegar for 45-60 minutes until tender, serve alongside the pork loin."
         ]
       }
     },
@@ -1736,22 +1982,48 @@
             "no": "gram",
             "en": "g"
           }
+        },
+        {
+          "name": {
+            "no": "Rødkål",
+            "en": "Red cabbage"
+          },
+          "amount": 1000,
+          "unit": {
+            "no": "gram",
+            "en": "g"
+          }
+        },
+        {
+          "name": {
+            "no": "Eplecidereddik",
+            "en": "Apple cider vinegar"
+          },
+          "amount": 4,
+          "unit": {
+            "no": "ss",
+            "en": "tbsp"
+          }
         }
       ],
       "instructions": {
         "no": [
-          "1. Skrell skinken",
-          "2. Lag en glasur med honning og sennepe",
-          "3. Påfør glasuren",
-          "4. Bak på 180°C i 2 timer",
-          "5. Server varm"
+          "1. Hvis skinken er rå: kok den i vann i 1,5-2 timer til den er gjennomkokt. Hvis den er ferdigkokt: kok den i vann i ca. 1 time bare for å varme den gjennom.",
+          "2. Skrell skinken",
+          "3. Lag en glasur med honning og sennepe",
+          "4. Påfør glasuren og press brødsmuler over glasuren",
+          "5. Bak på 180°C i 2 timer, til kjernetemperaturen når ca. 60°C (ferdigkokt skinke som varmes opp) eller 63°C (rå skinke)",
+          "6. Server varm",
+          "7. Strimle rødkålen og la den surre i en gryte med litt vann og eplecidereddik i 45-60 minutter til den er mør, server som julens rødkål ved siden av skinken."
         ],
         "en": [
-          "1. Peel ham",
-          "2. Make glaze with honey and mustard",
-          "3. Apply glaze",
-          "4. Bake at 180°C for 2 hours",
-          "5. Serve warm"
+          "1. If the ham is raw: boil in water for 1.5-2 hours until fully cooked through. If it is pre-cooked: simmer in water for about 1 hour just to heat it through.",
+          "2. Peel ham",
+          "3. Make glaze with honey and mustard",
+          "4. Apply glaze and press breadcrumbs over the glaze",
+          "5. Bake at 180°C for 2 hours, until internal temperature reaches ~60°C (reheating a pre-cooked ham) or 63°C (raw ham)",
+          "6. Serve warm",
+          "7. Shred the red cabbage and braise in a pot with a little water and apple cider vinegar for 45-60 minutes until tender, serve as the traditional Christmas red cabbage alongside the ham."
         ]
       }
     },
@@ -1833,22 +2105,61 @@
             "no": "ml",
             "en": "ml"
           }
+        },
+        {
+          "name": {
+            "no": "Poteter",
+            "en": "Potatoes"
+          },
+          "amount": 1200,
+          "unit": {
+            "no": "gram",
+            "en": "g"
+          }
+        },
+        {
+          "name": {
+            "no": "Rødkål",
+            "en": "Red cabbage"
+          },
+          "amount": 800,
+          "unit": {
+            "no": "gram",
+            "en": "g"
+          }
+        },
+        {
+          "name": {
+            "no": "Eplecidereddik",
+            "en": "Apple cider vinegar"
+          },
+          "amount": 3,
+          "unit": {
+            "no": "ss",
+            "en": "tbsp"
+          }
         }
       ],
       "instructions": {
         "no": [
-          "1. Riller ribben på flere steder",
-          "2. Krydre godt",
+          "1. Skjær et rutemønster i sverden",
+          "2. Gni krydderblandingen godt inn i den rillede sverden",
           "3. Hell vann i stekepanne",
           "4. Bak på 170°C i 2-2,5 timer",
-          "5. Server varmt"
+          "5. Øk temperaturen til 230°C de siste 15-20 minuttene, til sverden er sprø og har boblet",
+          "6. Server varmt",
+          "7. Skrell og kok potetene i saltet vann i 15-20 minutter til de er møre, sil av",
+          "8. Strimle rødkålen og la den surre i en gryte med litt vann og eplecidereddik i 45-60 minutter til den er mør, server sammen med ribben og potetene"
         ],
         "en": [
-          "1. Score the ribs in several places",
-          "2. Season well",
+          "1. Score the rind in a diamond pattern",
+          "2. Rub the seasoning well into the scored rind",
           "3. Add water to roasting pan",
           "4. Roast at 170°C for 2-2.5 hours",
-          "5. Serve hot"
+          "5. Increase to 230°C for the last 15-20 minutes until the skin is crisp and blistered",
+          "6. Serve hot",
+          "7. Peel and boil the potatoes in salted water for 15-20 minutes until tender, then drain",
+          "8. Shred the red cabbage and braise in a pot with a little water and apple cider vinegar for 45-60 minutes until tender, serve alongside the ribs and potatoes"
         ]
       }
     }

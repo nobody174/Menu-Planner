@@ -10,7 +10,7 @@
   },
   "packImage": "🥬",
   "packColor": "#999999",
-  "recipeCount": 20,
+  "recipeCount": 23,
   "estimatedCookTime": "varies",
   "difficulty": "varies",
   "recipes": [
@@ -95,22 +95,33 @@
             "no": "stykk",
             "en": "piece"
           }
+        },
+        {
+          "name": {
+            "no": "smør",
+            "en": "butter"
+          },
+          "amount": 10,
+          "unit": {
+            "no": "gram",
+            "en": "g"
+          }
         }
       ],
       "instructions": {
         "no": [
           "1. Bland reker og mayo",
-          "2. Påsmør brød",
+          "2. Smør brødet med smør",
           "3. Påfør rekeblandingen",
-          "4. Topp med agurk",
-          "5. Dryss sitron"
+          "4. Topp med tynt skivet agurk",
+          "5. Klem sitronsaft over"
         ],
         "en": [
           "1. Mix shrimp and mayo",
-          "2. Butter bread",
+          "2. Butter the bread",
           "3. Spread shrimp mixture",
-          "4. Top with cucumber",
-          "5. Drizzle lemon"
+          "4. Top with thinly sliced cucumber",
+          "5. Squeeze lemon juice over"
         ]
       }
     },
@@ -195,20 +206,31 @@
             "no": "gram",
             "en": "g"
           }
+        },
+        {
+          "name": {
+            "no": "smør",
+            "en": "butter"
+          },
+          "amount": 10,
+          "unit": {
+            "no": "gram",
+            "en": "g"
+          }
         }
       ],
       "instructions": {
         "no": [
-          "1. Kok og skjær egg",
+          "1. Kok egg i 8-10 minutter til de er hardkokte, avkjøl og skjær i skiver",
           "2. Bland med mayo og dill",
-          "3. Påsmør brød",
+          "3. Smør brødet med smør",
           "4. Påfør eggeblandingen",
           "5. Krydre"
         ],
         "en": [
-          "1. Boil and slice eggs",
+          "1. Boil eggs 8-10 minutes until hard-boiled, cool, and slice",
           "2. Mix with mayo and dill",
-          "3. Butter bread",
+          "3. Butter the bread",
           "4. Spread egg mixture",
           "5. Season"
         ]
@@ -241,8 +263,8 @@
       "ingredients": [
         {
           "name": {
-            "no": "Poteter",
-            "en": "Potatoes"
+            "no": "Poteter (fastkokende)",
+            "en": "Waxy potatoes"
           },
           "amount": 1000,
           "unit": {
@@ -263,8 +285,8 @@
         },
         {
           "name": {
-            "no": "Rødløk",
-            "en": "Red onion"
+            "no": "Rødløk (finhakket)",
+            "en": "Red onion (finely chopped)"
           },
           "amount": 1,
           "unit": {
@@ -274,8 +296,8 @@
         },
         {
           "name": {
-            "no": "Syltet agurk",
-            "en": "Pickled cucumber"
+            "no": "Syltet agurk (finhakket)",
+            "en": "Pickled cucumber (finely chopped)"
           },
           "unit": {
             "no": "ml",
@@ -285,13 +307,35 @@
         },
         {
           "name": {
-            "no": "Kremet dressing",
-            "en": "Creamy dressing"
+            "no": "Rømme",
+            "en": "Sour cream"
           },
-          "amount": 300,
+          "amount": 200,
           "unit": {
             "no": "ml",
             "en": "ml"
+          }
+        },
+        {
+          "name": {
+            "no": "Majones",
+            "en": "Mayonnaise"
+          },
+          "amount": 100,
+          "unit": {
+            "no": "ml",
+            "en": "ml"
+          }
+        },
+        {
+          "name": {
+            "no": "Sennep",
+            "en": "Mustard"
+          },
+          "amount": 1,
+          "unit": {
+            "no": "ss",
+            "en": "tbsp"
           }
         },
         {
@@ -319,19 +363,19 @@
       ],
       "instructions": {
         "no": [
-          "1. Koke poteter til de er møre, kjøl og skjær i terninger",
+          "1. Kok potetene i ca. 20 minutter til de er møre, la avkjøle i minst 15 minutter og skjær i terninger",
           "2. Steik spekeskinka til den er sprø, hakk fint",
-          "3. Hakk løk og agurk",
+          "3. Finhakk løk og syltet agurk",
           "4. Bland poteter, spekeskinke, løk og agurk",
-          "5. Tilsett dressing og dill, blanda godt",
+          "5. Rør sammen rømme, majones og sennep til en dressing, tilsett dressing og dill, bland godt",
           "6. Serv kald eller ved romtemperatur"
         ],
         "en": [
-          "1. Boil potatoes until tender, cool and dice",
+          "1. Boil potatoes about 20 minutes until tender, cool for at least 15 minutes and dice",
           "2. Fry bacon until crispy, chop finely",
-          "3. Chop onion and cucumber",
+          "3. Finely chop onion and pickled cucumber",
           "4. Mix potatoes, bacon, onion and cucumber",
-          "5. Add dressing and dill, mix well",
+          "5. Stir together sour cream, mayonnaise and mustard to make a dressing, add dressing and dill, mix well",
           "6. Serve cold or at room temperature"
         ]
       }
@@ -461,6 +505,17 @@
             "no": "etter smak",
             "en": "to taste"
           }
+        },
+        {
+          "name": {
+            "no": "Pitabrød",
+            "en": "Pita bread"
+          },
+          "amount": 4,
+          "unit": {
+            "no": "stk",
+            "en": "pieces"
+          }
         }
       ],
       "instructions": {
@@ -473,7 +528,8 @@
           "6. Bland olivolje, eddiksyre og oregano",
           "7. Hell dressing over salaten",
           "8. Krydre med salt og pepper",
-          "9. La salaten hvile 10 minutter før servering. Server kald - perfekt som sommermiddag eller forrett."
+          "9. La salaten hvile 10 minutter før servering. Server kald - perfekt som sommermiddag eller forrett.",
+          "10. Varm pitabrødene i en tørr panne eller ovn i 2-3 minutter og server ved siden av salaten som en mettende hovedrett."
         ],
         "en": [
           "1. Cut tomatoes into wedges",
@@ -484,7 +540,8 @@
           "6. Mix olive oil, vinegar and oregano",
           "7. Pour dressing over salad",
           "8. Season with salt and pepper",
-          "9. Let the salad rest 10 minutes before serving. Serve cold - perfect as a summer dinner or starter."
+          "9. Let the salad rest 10 minutes before serving. Serve cold - perfect as a summer dinner or starter.",
+          "10. Warm the pita breads in a dry pan or oven for 2-3 minutes and serve alongside the salad as a filling main course."
         ]
       }
     },
@@ -524,8 +581,8 @@
         },
         {
           "name": {
-            "no": "Kål",
-            "en": "Cabbage"
+            "no": "Kål (revet)",
+            "en": "Cabbage (grated)"
           },
           "amount": 300,
           "unit": {
@@ -535,8 +592,30 @@
         },
         {
           "name": {
-            "no": "Gulrot",
-            "en": "Carrot"
+            "no": "Gulrot (revet)",
+            "en": "Carrot (grated)"
+          },
+          "amount": 150,
+          "unit": {
+            "no": "gram",
+            "en": "g"
+          }
+        },
+        {
+          "name": {
+            "no": "Poteter",
+            "en": "Potatoes"
+          },
+          "amount": 600,
+          "unit": {
+            "no": "gram",
+            "en": "g"
+          }
+        },
+        {
+          "name": {
+            "no": "Feta ost (smuldret)",
+            "en": "Feta cheese (crumbled)"
           },
           "amount": 150,
           "unit": {
@@ -565,22 +644,37 @@
             "no": "ml",
             "en": "ml"
           }
+        },
+        {
+          "name": {
+            "no": "Salt og pepper",
+            "en": "Salt and pepper"
+          },
+          "amount": 1,
+          "unit": {
+            "no": "etter smak",
+            "en": "to taste"
+          }
         }
       ],
       "instructions": {
         "no": [
-          "1. Kok rødbeter",
-          "2. Skjær alle grønnsakene",
-          "3. Lag en dressing med eddik og olje",
-          "4. Bland",
-          "5. La stå i kjøleskapet før servering"
+          "1. Kok hele, uskrellede rødbeter i 40-50 minutter til de er møre, avkjøl og skrell",
+          "2. Kok potetene med skall i 20-25 minutter til de er møre, avkjøl og skjær i terninger",
+          "3. Riv kål og gulrot, skjær rødbetene i terninger",
+          "4. Lag en dressing med eddik, olje, salt og pepper",
+          "5. Bland alle grønnsakene, potetene og dressingen",
+          "6. Dryss smuldret feta over rett før servering",
+          "7. La stå i kjøleskapet i minst 1 time før servering"
         ],
         "en": [
-          "1. Cook beets",
-          "2. Cut all vegetables",
-          "3. Make dressing with vinegar and oil",
-          "4. Mix",
-          "5. Let sit in refrigerator before serving"
+          "1. Boil whole, unpeeled beets 40-50 minutes until fork-tender, cool and peel",
+          "2. Boil the potatoes in their skins 20-25 minutes until tender, cool and dice",
+          "3. Grate the cabbage and carrot, dice the beets",
+          "4. Make a dressing with vinegar, oil, salt and pepper",
+          "5. Mix all the vegetables, potatoes and dressing together",
+          "6. Sprinkle crumbled feta over just before serving",
+          "7. Chill in the refrigerator at least 1 hour before serving"
         ]
       }
     },
@@ -757,8 +851,8 @@
         },
         {
           "name": {
-            "no": "Rød løk",
-            "en": "Red onion"
+            "no": "Rød løk (tynt skivet)",
+            "en": "Red onion (thinly sliced)"
           },
           "amount": 0.5,
           "unit": {
@@ -797,6 +891,17 @@
           "unit": {
             "no": "blader",
             "en": "leaves"
+          }
+        },
+        {
+          "name": {
+            "no": "Salt",
+            "en": "Salt"
+          },
+          "amount": 1,
+          "unit": {
+            "no": "etter smak",
+            "en": "to taste"
           }
         }
       ],
@@ -925,6 +1030,17 @@
             "no": "ts",
             "en": "tsp"
           }
+        },
+        {
+          "name": {
+            "no": "Landbrød (i skiver)",
+            "en": "Crusty bread (sliced)"
+          },
+          "amount": 8,
+          "unit": {
+            "no": "skiver",
+            "en": "slices"
+          }
         }
       ],
       "instructions": {
@@ -935,7 +1051,7 @@
           "4. Tilsett tynne skiver rød løk.",
           "5. Bland olivenolje, balsamico-eddiksyre og honning.",
           "6. Hell dressingen over og rør lett.",
-          "7. Server umiddelbart som en elegant salat."
+          "7. Server umiddelbart som en elegant salat sammen med skiver av ristet landbrød."
         ],
         "en": [
           "1. Place spinach in a salad bowl.",
@@ -944,7 +1060,7 @@
           "4. Add thin slices of red onion.",
           "5. Mix olive oil, balsamic vinegar and honey.",
           "6. Pour dressing over and toss gently.",
-          "7. Serve immediately as an elegant salad."
+          "7. Serve immediately as an elegant salad alongside slices of toasted crusty bread."
         ]
       }
     },
@@ -1187,32 +1303,49 @@
             "no": "ml",
             "en": "ml"
           }
+        },
+        {
+          "name": {
+            "no": "Rundstykker",
+            "en": "Dinner rolls"
+          },
+          "amount": 4,
+          "unit": {
+            "no": "stk",
+            "en": "pieces"
+          }
         }
       ],
       "instructions": {
         "no": [
-          "1. Legg salaten på en tallerken.",
-          "2. Arrange alle ingrediensene i rader på salaten.",
-          "3. Kutt kyllingbrystet i biter.",
-          "4. Kutt bacon i biter.",
-          "5. Hakk kokte egg.",
-          "6. Skjær avokado i skivor.",
-          "7. Legg alle ingrediensene på salaten.",
-          "8. Dryss med ost.",
-          "9. Hell ranch-dressing over.",
-          "10. Server umiddelbart."
+          "1. Grill kyllingbrystet 6-7 minutter per side til kjernetemperaturen når 74°C.",
+          "2. Kok egg i 9-10 minutter til de er hardkokte, avkjøl og skrell.",
+          "3. Stek bacon til det er sprøtt.",
+          "4. Legg salaten på en tallerken.",
+          "5. Kutt kyllingbrystet i biter.",
+          "6. Kutt bacon i biter.",
+          "7. Hakk kokte egg.",
+          "8. Skjær avokado i skivor.",
+          "9. Legg alle ingrediensene på salaten i rader.",
+          "10. Dryss med ost.",
+          "11. Hell ranch-dressing over.",
+          "12. Varm rundstykkene lett og server ved siden av salaten.",
+          "13. Server umiddelbart."
         ],
         "en": [
-          "1. Place salad on a plate.",
-          "2. Arrange all ingredients in rows on the salad.",
-          "3. Cut chicken breast into pieces.",
-          "4. Cut bacon into pieces.",
-          "5. Chop boiled eggs.",
-          "6. Slice avocado.",
-          "7. Place all ingredients on the salad.",
-          "8. Sprinkle with cheese.",
-          "9. Pour ranch dressing over.",
-          "10. Serve immediately."
+          "1. Grill chicken breast 6-7 minutes per side until internal temperature reaches 74°C.",
+          "2. Boil eggs 9-10 minutes until hard-boiled, cool and peel.",
+          "3. Fry bacon until crisp.",
+          "4. Place salad on a plate.",
+          "5. Cut chicken breast into pieces.",
+          "6. Cut bacon into pieces.",
+          "7. Chop boiled eggs.",
+          "8. Slice avocado.",
+          "9. Arrange all ingredients in rows on the salad.",
+          "10. Sprinkle with cheese.",
+          "11. Pour ranch dressing over.",
+          "12. Warm the dinner rolls slightly and serve alongside the salad.",
+          "13. Serve immediately."
         ]
       }
     },
@@ -1318,6 +1451,17 @@
             "no": "etter smak",
             "en": "to taste"
           }
+        },
+        {
+          "name": {
+            "no": "Hvitløksbrød",
+            "en": "Garlic bread"
+          },
+          "amount": 4,
+          "unit": {
+            "no": "skiver",
+            "en": "slices"
+          }
         }
       ],
       "instructions": {
@@ -1327,7 +1471,8 @@
           "3. Skjær tomater og mozzarella i skiver og legg dem vekselvis på et fat.",
           "4. Riv eller plukk basilikumblader og fordel over tomat og mozzarella.",
           "5. Legg den skivede kyllingen på toppen av salaten.",
-          "6. Drypp over olivenolje og balsamicoeddik, og avslutt med salt og pepper."
+          "6. Drypp over olivenolje og balsamicoeddik, og avslutt med salt og pepper.",
+          "7. Stek hvitløksbrødet i ovnen til det er gyldent og sprøtt, og server varmt ved siden av salaten."
         ],
         "en": [
           "1. Season the chicken breasts with salt and pepper and grill for 5-6 minutes per side until cooked through.",
@@ -1335,7 +1480,8 @@
           "3. Slice the tomatoes and mozzarella and arrange them alternately on a platter.",
           "4. Tear or pick basil leaves and scatter over the tomatoes and mozzarella.",
           "5. Place the sliced chicken on top of the salad.",
-          "6. Drizzle with olive oil and balsamic vinegar, then finish with salt and pepper."
+          "6. Drizzle with olive oil and balsamic vinegar, then finish with salt and pepper.",
+          "7. Bake the garlic bread until golden and crisp, and serve warm alongside the salad."
         ]
       }
     },
@@ -1463,6 +1609,17 @@
             "no": "ts",
             "en": "tsp"
           }
+        },
+        {
+          "name": {
+            "no": "Pitabrød",
+            "en": "Pita bread"
+          },
+          "amount": 4,
+          "unit": {
+            "no": "stk",
+            "en": "pieces"
+          }
         }
       ],
       "instructions": {
@@ -1472,7 +1629,8 @@
           "3. Kutt agurk, tomater og rødløk i grove biter, og ha i en stor bolle.",
           "4. Tilsett oliven og smuldre fetaosten over.",
           "5. Visp sammen olivenolje, rødvinseddik og oregano til en dressing.",
-          "6. Hell dressingen over salaten, vend lett og legg den skivede kyllingen på toppen."
+          "6. Hell dressingen over salaten, vend lett og legg den skivede kyllingen på toppen.",
+          "7. Varm pitabrødene i en tørr panne i 1-2 minutter per side og server varme ved siden av salaten."
         ],
         "en": [
           "1. Season the chicken breasts with salt, pepper and a little oregano, then grill for 5-6 minutes per side.",
@@ -1480,7 +1638,8 @@
           "3. Cut the cucumber, tomatoes and red onion into rough chunks and place in a large bowl.",
           "4. Add the olives and crumble the feta cheese over the top.",
           "5. Whisk together olive oil, red wine vinegar and oregano to make a dressing.",
-          "6. Pour the dressing over the salad, toss lightly and top with the sliced chicken."
+          "6. Pour the dressing over the salad, toss lightly and top with the sliced chicken.",
+          "7. Warm the pita breads in a dry pan for 1-2 minutes per side and serve warm alongside the salad."
         ]
       }
     },
@@ -1728,6 +1887,17 @@
             "no": "ts",
             "en": "tsp"
           }
+        },
+        {
+          "name": {
+            "no": "Tortillalefser (myke)",
+            "en": "Soft tortillas"
+          },
+          "amount": 8,
+          "unit": {
+            "no": "stk",
+            "en": "pieces"
+          }
         }
       ],
       "instructions": {
@@ -1737,7 +1907,8 @@
           "3. Bland maiskorn, sorte bønner, paprika og rødløk i en stor bolle.",
           "4. Visp sammen limesaft, olivenolje og spisskummen til en dressing.",
           "5. Hell dressingen over salaten og bland godt.",
-          "6. Vend inn fersk koriander rett før servering."
+          "6. Vend inn fersk koriander rett før servering.",
+          "7. Varm tortillaene i en tørr panne i ca. 30 sekunder per side og server ved siden av salaten som en mettende hovedrett."
         ],
         "en": [
           "1. Grill the corn cobs over medium-high heat for 10-12 minutes, turning regularly, until golden with some charred spots.",
@@ -1745,7 +1916,8 @@
           "3. Combine the corn kernels, black beans, bell pepper and red onion in a large bowl.",
           "4. Whisk together lime juice, olive oil and cumin to make a dressing.",
           "5. Pour the dressing over the salad and mix well.",
-          "6. Fold in fresh cilantro just before serving."
+          "6. Fold in fresh cilantro just before serving.",
+          "7. Warm the tortillas in a dry pan for about 30 seconds per side and serve alongside the salad as a filling main course."
         ]
       }
     },
@@ -1973,24 +2145,37 @@
             "no": "ss",
             "en": "tbsp"
           }
+        },
+        {
+          "name": {
+            "no": "Couscous (tørr)",
+            "en": "Couscous (dry)"
+          },
+          "amount": 200,
+          "unit": {
+            "no": "gram",
+            "en": "g"
+          }
         }
       ],
       "instructions": {
         "no": [
           "1. Skjær halloumien i tykke skiver.",
-          "2. Grill eller stek halloumiskivene i en varm panne uten olje i 2-3 minutter per side til gylne.",
-          "3. Bland salat, cherrytomater og agurk i en bolle eller på et fat.",
-          "4. Visp sammen honning, sitronsaft og olivenolje til en dressing.",
-          "5. Hell dressingen over salaten og bland lett.",
-          "6. Legg den varme halloumien på toppen og server umiddelbart."
+          "2. Kok opp 250 ml vann, hell over couscousen, dekk til og la stå i 5 minutter til den er mør, luft med en gaffel.",
+          "3. Grill eller stek halloumiskivene i en varm panne uten olje i 2-3 minutter per side til gylne.",
+          "4. Bland salat, cherrytomater og agurk i en bolle eller på et fat, og vend inn den ferdige couscousen.",
+          "5. Visp sammen honning, sitronsaft og olivenolje til en dressing.",
+          "6. Hell dressingen over salaten og bland lett.",
+          "7. Legg den varme halloumien på toppen og server umiddelbart."
         ],
         "en": [
           "1. Slice the halloumi into thick slices.",
-          "2. Grill or fry the halloumi slices in a hot dry pan for 2-3 minutes per side until golden.",
-          "3. Combine the salad greens, cherry tomatoes and cucumber in a bowl or on a platter.",
-          "4. Whisk together honey, lemon juice and olive oil to make a dressing.",
-          "5. Pour the dressing over the salad and toss lightly.",
-          "6. Place the warm halloumi on top and serve immediately."
+          "2. Bring 250ml water to a boil, pour over the couscous, cover and let stand 5 minutes until tender, fluff with a fork.",
+          "3. Grill or fry the halloumi slices in a hot dry pan for 2-3 minutes per side until golden.",
+          "4. Combine the salad greens, cherry tomatoes and cucumber in a bowl or on a platter, and fold in the cooked couscous.",
+          "5. Whisk together honey, lemon juice and olive oil to make a dressing.",
+          "6. Pour the dressing over the salad and toss lightly.",
+          "7. Place the warm halloumi on top and serve immediately."
         ]
       }
     },
@@ -2243,6 +2428,17 @@
             "no": "etter smak",
             "en": "to taste"
           }
+        },
+        {
+          "name": {
+            "no": "Landbrød (i skiver)",
+            "en": "Crusty bread (sliced)"
+          },
+          "amount": 8,
+          "unit": {
+            "no": "skiver",
+            "en": "slices"
+          }
         }
       ],
       "instructions": {
@@ -2252,7 +2448,8 @@
           "3. La biffen hvile i 5-10 minutter før den skjæres i tynne skiver mot fibrene.",
           "4. Legg ruccola, cherrytomater og rødløk i en stor bolle eller på et fat.",
           "5. Visp sammen olivenolje og balsamicoeddik til en dressing, og hell over salaten.",
-          "6. Legg biffskivene på toppen og avslutt med parmesanflak."
+          "6. Legg biffskivene på toppen og avslutt med parmesanflak.",
+          "7. Rist landbrødskivene og server varme ved siden av salaten."
         ],
         "en": [
           "1. Season the steak generously with salt and pepper.",
@@ -2260,7 +2457,8 @@
           "3. Let the steak rest for 5-10 minutes before slicing thinly against the grain.",
           "4. Place the arugula, cherry tomatoes and red onion in a large bowl or on a platter.",
           "5. Whisk together olive oil and balsamic vinegar to make a dressing, and pour over the salad.",
-          "6. Lay the sliced steak on top and finish with shaved parmesan."
+          "6. Lay the sliced steak on top and finish with shaved parmesan.",
+          "7. Toast the crusty bread slices and serve warm alongside the salad."
         ]
       }
     },
@@ -2271,8 +2469,8 @@
         "en": "Thai Papaya Salad Variations"
       },
       "subtitle": {
-        "no": "Lett og frisk papaya-salat",
-        "en": "Light and fresh papaya salad"
+        "no": "Lett og forenklet versjon av papaya-salat",
+        "en": "Simplified, light version of papaya salad"
       },
       "difficulty": "easy",
       "cookTimeMinutes": 15,
@@ -2344,22 +2542,35 @@
             "no": "stk",
             "en": "pc"
           }
+        },
+        {
+          "name": {
+            "no": "Jasminris (tørr)",
+            "en": "Jasmine rice (dry)"
+          },
+          "amount": 150,
+          "unit": {
+            "no": "gram",
+            "en": "g"
+          }
         }
       ],
       "instructions": {
         "no": [
-          "1. Riv papaya",
-          "2. Skjær tomat i terninger",
-          "3. Bland med lime og fisk-saus",
-          "4. Tilsett hakket chili",
-          "5. Server kaldt"
+          "1. Skyll jasminrisen og kok den i henhold til pakningen (ca. 12-15 minutter) til den er mør, hold varm",
+          "2. Riv papaya",
+          "3. Skjær tomat i terninger",
+          "4. Klem ut limesaft og bland med fisk-saus",
+          "5. Finhakk chilien (fjern frøene for mindre sterk smak) og tilsett",
+          "6. Server kaldt sammen med varm jasminris, slik det tradisjonelt serveres i Thailand"
         ],
         "en": [
-          "1. Shred papaya",
-          "2. Dice tomato",
-          "3. Mix with lime and fish sauce",
-          "4. Add chopped chili",
-          "5. Serve cold"
+          "1. Rinse the jasmine rice and cook according to package instructions (about 12-15 minutes) until tender, keep warm",
+          "2. Shred papaya",
+          "3. Dice tomato",
+          "4. Squeeze lime juice and combine with fish sauce",
+          "5. Finely chop chili (remove seeds for less heat) and add",
+          "6. Serve cold alongside warm jasmine rice, as it is traditionally served in Thailand"
         ]
       }
     },
@@ -2401,8 +2612,8 @@
         },
         {
           "name": {
-            "no": "Persille",
-            "en": "Parsley"
+            "no": "Persille (finhakket)",
+            "en": "Parsley (finely chopped)"
           },
           "amount": 150,
           "unit": {
@@ -2442,22 +2653,460 @@
             "no": "ml",
             "en": "ml"
           }
+        },
+        {
+          "name": {
+            "no": "Salt",
+            "en": "Salt"
+          },
+          "amount": 1,
+          "unit": {
+            "no": "etter smak",
+            "en": "to taste"
+          }
+        },
+        {
+          "name": {
+            "no": "Kikerter (kokte, avrente)",
+            "en": "Chickpeas (cooked, drained)"
+          },
+          "amount": 240,
+          "unit": {
+            "no": "gram",
+            "en": "g"
+          }
         }
       ],
       "instructions": {
         "no": [
-          "1. Kok bulgur",
+          "1. Bland bulgur med 200 ml kokende vann, dekk til og la stå i 15-20 minutter til den er mør",
           "2. La kjøle",
-          "3. Bland med persille, tomat",
-          "4. Dryss med lime og olje"
+          "3. Bland med finhakket persille og tomat",
+          "4. Vend inn kikertene",
+          "5. Dryss med limesaft, olje og salt",
+          "6. Vend godt og server"
         ],
         "en": [
-          "1. Cook bulgur",
+          "1. Combine bulgur with 200ml boiling water, cover and let stand 15-20 minutes until tender",
           "2. Cool",
-          "3. Mix with parsley, tomato",
-          "4. Drizzle with lime and oil"
+          "3. Mix with finely chopped parsley and tomato",
+          "4. Fold in the chickpeas",
+          "5. Drizzle with lime juice, oil and salt",
+          "6. Toss well and serve"
         ]
       }
+    },
+    {
+      "id": "sum_001",
+      "title": {
+        "no": "Gresk Salat",
+        "en": "Greek Salad"
+      },
+      "subtitle": {
+        "no": "Klassisk sommerslat med feta og oliven",
+        "en": "Classic summer salad with feta and olives"
+      },
+      "difficulty": "easy",
+      "cookTimeMinutes": 15,
+      "servings": 4,
+      "category": "Summer Recipes",
+      "tags": [
+        "salad",
+        "greek",
+        "vegetarian",
+        "summer"
+      ],
+      "allergens": [
+        "dairy"
+      ],
+      "ingredients": [
+        {
+          "name": {
+            "no": "Tomat",
+            "en": "Tomato"
+          },
+          "amount": 4,
+          "unit": {
+            "no": "medium",
+            "en": "medium"
+          }
+        },
+        {
+          "name": {
+            "no": "Agurk",
+            "en": "Cucumber"
+          },
+          "amount": 1,
+          "unit": {
+            "no": "large",
+            "en": "large"
+          }
+        },
+        {
+          "name": {
+            "no": "Rød løk",
+            "en": "Red onion"
+          },
+          "amount": 1,
+          "unit": {
+            "no": "medium",
+            "en": "medium"
+          }
+        },
+        {
+          "name": {
+            "no": "Oliven",
+            "en": "Olives"
+          },
+          "amount": 150,
+          "unit": {
+            "no": "gram",
+            "en": "g"
+          }
+        },
+        {
+          "name": {
+            "no": "Feta-ost",
+            "en": "Feta cheese"
+          },
+          "amount": 200,
+          "unit": {
+            "no": "gram",
+            "en": "g"
+          }
+        },
+        {
+          "name": {
+            "no": "Olivenolje",
+            "en": "Olive oil"
+          },
+          "amount": 5,
+          "unit": {
+            "no": "ss",
+            "en": "tbsp"
+          }
+        },
+        {
+          "name": {
+            "no": "Rødvineddik",
+            "en": "Red wine vinegar"
+          },
+          "amount": 2,
+          "unit": {
+            "no": "ss",
+            "en": "tbsp"
+          }
+        },
+        {
+          "name": {
+            "no": "Oregano",
+            "en": "Oregano"
+          },
+          "amount": 1,
+          "unit": {
+            "no": "ts",
+            "en": "tsp"
+          }
+        },
+        {
+          "name": {
+            "no": "Kikerter (avrent)",
+            "en": "Chickpeas (drained)"
+          },
+          "amount": 240,
+          "unit": {
+            "no": "gram",
+            "en": "g"
+          }
+        },
+        {
+          "name": {
+            "no": "Pitabrød",
+            "en": "Pita bread"
+          },
+          "amount": 4,
+          "unit": {
+            "no": "stk",
+            "en": "pieces"
+          }
+        }
+      ],
+      "instructions": {
+        "no": [
+          "1. Hakk tomater, agurk og løk i biter.",
+          "2. Legg dem i en stor salat-bolle sammen med kikertene.",
+          "3. Tilsett oliven og knust feta-ost.",
+          "4. Bland olivenolje, rødvineddik og oregano.",
+          "5. Hell dressingen over salaten.",
+          "6. Rør godt og la den hvile i 10 minutter.",
+          "7. Varm pitabrødene lett i panne eller ovn.",
+          "8. Server salaten kald som en ideal sommermåltid, med de varme pitabrødene ved siden av."
+        ],
+        "en": [
+          "1. Chop tomatoes, cucumber and onion into chunks.",
+          "2. Place them in a large salad bowl along with the chickpeas.",
+          "3. Add olives and crumbled feta cheese.",
+          "4. Mix olive oil, red wine vinegar and oregano.",
+          "5. Pour dressing over salad.",
+          "6. Toss well and let rest 10 minutes.",
+          "7. Warm the pita breads briefly in a pan or oven.",
+          "8. Serve the salad cold as an ideal summer meal, with the warm pita bread on the side."
+        ]
+      },
+      "packIcon": "☀️",
+      "time_minutes": 15
+    },
+    {
+      "id": "sum_004",
+      "title": {
+        "no": "Potet-og-Agurk Salat",
+        "en": "Potato and Cucumber Salad"
+      },
+      "subtitle": {
+        "no": "Klassisk nordisk sommersalat",
+        "en": "Classic Nordic summer salad"
+      },
+      "difficulty": "easy",
+      "cookTimeMinutes": 25,
+      "servings": 4,
+      "category": "Summer Recipes",
+      "tags": [
+        "salad",
+        "potato",
+        "summer",
+        "nordic"
+      ],
+      "allergens": [
+        "dairy"
+      ],
+      "ingredients": [
+        {
+          "name": {
+            "no": "Poteter (kokt)",
+            "en": "Potatoes (cooked)"
+          },
+          "amount": 800,
+          "unit": {
+            "no": "gram",
+            "en": "g"
+          }
+        },
+        {
+          "name": {
+            "no": "Agurk",
+            "en": "Cucumber"
+          },
+          "amount": 1,
+          "unit": {
+            "no": "medium",
+            "en": "medium"
+          }
+        },
+        {
+          "name": {
+            "no": "Rød løk",
+            "en": "Red onion"
+          },
+          "amount": 0.5,
+          "unit": {
+            "no": "medium",
+            "en": "medium"
+          }
+        },
+        {
+          "name": {
+            "no": "Rømme",
+            "en": "Sour cream"
+          },
+          "amount": 200,
+          "unit": {
+            "no": "ml",
+            "en": "ml"
+          }
+        },
+        {
+          "name": {
+            "no": "Eddik",
+            "en": "Vinegar"
+          },
+          "amount": 2,
+          "unit": {
+            "no": "ss",
+            "en": "tbsp"
+          }
+        },
+        {
+          "name": {
+            "no": "Dill (frisk)",
+            "en": "Dill (fresh)"
+          },
+          "amount": 2,
+          "unit": {
+            "no": "ss",
+            "en": "tbsp"
+          }
+        },
+        {
+          "name": {
+            "no": "Salt og pepper",
+            "en": "Salt and pepper"
+          },
+          "amount": 1,
+          "unit": {
+            "no": "etter smak",
+            "en": "to taste"
+          }
+        }
+      ],
+      "instructions": {
+        "no": [
+          "1. La de kokte potetene kjøle.",
+          "2. Skjær potetene i terninger.",
+          "3. Skjær agurken og løken i små biter.",
+          "4. Bland rømmen, eddiken, dill, salt og pepper.",
+          "5. Tilsett poteter, agurk og løk.",
+          "6. Rør godt.",
+          "7. La det hvile i kjøleskapet før servering.",
+          "8. Server kald som en perfekt grillsalat."
+        ],
+        "en": [
+          "1. Let cooked potatoes cool.",
+          "2. Dice the potatoes.",
+          "3. Cut cucumber and onion into small pieces.",
+          "4. Mix sour cream, vinegar, dill, salt and pepper.",
+          "5. Add potatoes, cucumber and onion.",
+          "6. Toss well.",
+          "7. Let rest in refrigerator before serving.",
+          "8. Serve cold as a perfect grill salad."
+        ]
+      },
+      "packIcon": "☀️",
+      "time_minutes": 25
+    },
+    {
+      "id": "sum_008",
+      "title": {
+        "no": "Rekesalat",
+        "en": "Shrimp Salad"
+      },
+      "subtitle": {
+        "no": "Lett og elegante rekesalat",
+        "en": "Light and elegant shrimp salad"
+      },
+      "difficulty": "easy",
+      "cookTimeMinutes": 20,
+      "servings": 4,
+      "category": "Summer Recipes",
+      "tags": [
+        "salad",
+        "shrimp",
+        "seafood",
+        "summer"
+      ],
+      "allergens": [
+        "shellfish"
+      ],
+      "ingredients": [
+        {
+          "name": {
+            "no": "Rekér (kokt)",
+            "en": "Shrimp (cooked)"
+          },
+          "amount": 500,
+          "unit": {
+            "no": "gram",
+            "en": "g"
+          }
+        },
+        {
+          "name": {
+            "no": "Salat (blandet)",
+            "en": "Salad (mixed)"
+          },
+          "amount": 300,
+          "unit": {
+            "no": "gram",
+            "en": "g"
+          }
+        },
+        {
+          "name": {
+            "no": "Agurk",
+            "en": "Cucumber"
+          },
+          "amount": 0.5,
+          "unit": {
+            "no": "stk",
+            "en": "piece"
+          }
+        },
+        {
+          "name": {
+            "no": "Tomat (kjertel)",
+            "en": "Tomato (cherry)"
+          },
+          "amount": 200,
+          "unit": {
+            "no": "gram",
+            "en": "g"
+          }
+        },
+        {
+          "name": {
+            "no": "Dill (frisk)",
+            "en": "Dill (fresh)"
+          },
+          "amount": 2,
+          "unit": {
+            "no": "ss",
+            "en": "tbsp"
+          }
+        },
+        {
+          "name": {
+            "no": "Sitron",
+            "en": "Lemon"
+          },
+          "amount": 1,
+          "unit": {
+            "no": "stk",
+            "en": "piece"
+          }
+        },
+        {
+          "name": {
+            "no": "Olivenolje",
+            "en": "Olive oil"
+          },
+          "amount": 3,
+          "unit": {
+            "no": "ss",
+            "en": "tbsp"
+          }
+        }
+      ],
+      "instructions": {
+        "no": [
+          "1. Legg salaten på en tallerken.",
+          "2. Topp med rekene.",
+          "3. Tilsett agurkskiver og kjersel-tomat.",
+          "4. Dryss med dill.",
+          "5. Bland olivenolje med sitron-saft.",
+          "6. Hell dressingen over.",
+          "7. Server kald og frisk."
+        ],
+        "en": [
+          "1. Place salad on a plate.",
+          "2. Top with shrimp.",
+          "3. Add cucumber slices and cherry tomatoes.",
+          "4. Sprinkle with dill.",
+          "5. Mix olive oil with lemon juice.",
+          "6. Pour dressing over.",
+          "7. Serve cold and fresh."
+        ]
+      },
+      "packIcon": "☀️",
+      "time_minutes": 20
     }
   ]
 }

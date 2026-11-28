@@ -63,8 +63,8 @@
         },
         {
           "name": {
-            "no": "Løk",
-            "en": "Onion"
+            "no": "Løk, finhakket (2 middels)",
+            "en": "Onion, diced (2 medium)"
           },
           "amount": 2,
           "unit": {
@@ -74,8 +74,8 @@
         },
         {
           "name": {
-            "no": "Hvitløk",
-            "en": "Garlic"
+            "no": "Hvitløk, finhakket (3 fedd)",
+            "en": "Garlic, minced (3 cloves)"
           },
           "amount": 3,
           "unit": {
@@ -141,15 +141,15 @@
     {
       "id": "eu_002",
       "title": {
-        "no": "Risotto",
-        "en": "Risotto"
+        "no": "Risotto alla Milanese med Kotelett",
+        "en": "Risotto alla Milanese with Cotoletta"
       },
       "subtitle": {
-        "no": "Italiensk creme-risotto med saffran",
-        "en": "Italian creamy saffron risotto"
+        "no": "Italiensk safran-risotto med panert kalvekotelett",
+        "en": "Italian saffron risotto with a breaded veal cutlet"
       },
       "difficulty": "medium",
-      "cookTimeMinutes": 40,
+      "cookTimeMinutes": 50,
       "servings": 4,
       "category": "Pasta & Noodles",
       "tags": [
@@ -161,7 +161,9 @@
       ],
       "allergens": [
         "dairy",
-        "saffron"
+        "saffron",
+        "gluten",
+        "eggs"
       ],
       "ingredients": [
         {
@@ -188,8 +190,8 @@
         },
         {
           "name": {
-            "no": "Hvitløk",
-            "en": "Garlic"
+            "no": "Hvitløk, finhakket (2 fedd)",
+            "en": "Garlic, minced (2 cloves)"
           },
           "amount": 2,
           "unit": {
@@ -199,8 +201,8 @@
         },
         {
           "name": {
-            "no": "Løk",
-            "en": "Onion"
+            "no": "Løk, finhakket",
+            "en": "Onion, diced"
           },
           "amount": 1,
           "unit": {
@@ -262,28 +264,111 @@
             "no": "ss",
             "en": "tbsp"
           }
+        },
+        {
+          "name": {
+            "no": "Pancetta, i terninger",
+            "en": "Pancetta, diced"
+          },
+          "amount": 150,
+          "unit": {
+            "no": "gram",
+            "en": "g"
+          }
+        },
+        {
+          "name": {
+            "no": "Kalveschnitzel (tynne skiver)",
+            "en": "Veal cutlets (thin-cut)"
+          },
+          "amount": 4,
+          "unit": {
+            "no": "stk",
+            "en": "pcs"
+          }
+        },
+        {
+          "name": {
+            "no": "Mel (til panering)",
+            "en": "Flour (for breading)"
+          },
+          "amount": 60,
+          "unit": {
+            "no": "gram",
+            "en": "g"
+          }
+        },
+        {
+          "name": {
+            "no": "Egg (pisket, til panering)",
+            "en": "Eggs (beaten, for breading)"
+          },
+          "amount": 2,
+          "unit": {
+            "no": "stk",
+            "en": "pcs"
+          }
+        },
+        {
+          "name": {
+            "no": "Fine brødsmuler (til panering)",
+            "en": "Fine breadcrumbs (for breading)"
+          },
+          "amount": 100,
+          "unit": {
+            "no": "gram",
+            "en": "g"
+          }
+        },
+        {
+          "name": {
+            "no": "Smør (til steking av kotelett)",
+            "en": "Butter (for frying the cutlets)"
+          },
+          "amount": 60,
+          "unit": {
+            "no": "gram",
+            "en": "g"
+          }
+        },
+        {
+          "name": {
+            "no": "Sitron (i båter)",
+            "en": "Lemon (in wedges)"
+          },
+          "amount": 1,
+          "unit": {
+            "no": "stk",
+            "en": "pc"
+          }
         }
       ],
       "instructions": {
         "no": [
-          "1. Heat olivenolje og steik løk og hvitløk.",
-          "2. Tilsett risen og rør i 2 minutter.",
-          "3. Hell på hvitvin og rør til det er absorbert.",
-          "4. Tilsett saffran til buljongen.",
-          "5. Tilsett buljong en liten del om gangen, og rør konstant.",
-          "6. Kok til risen er kremete og al dente, ca. 18-20 minutter.",
-          "7. Fjern fra varmen og rør inn smør og parmesan.",
-          "8. Server umiddelbart."
+          "1. Bank kalveskivene tynne mellom to ark plastfolie til ca. 5 mm tykkelse, og krydre med salt.",
+          "2. Sett opp tre skåler: mel, pisket egg, og brødsmuler. Vend hver kotelett først i mel, så egg, så brødsmuler.",
+          "3. Heat olivenolje og steik løk og hvitløk.",
+          "4. Tilsett pancetta og steik til den er sprø og gyllen, ta opp og sett til side.",
+          "5. Tilsett risen i pannen og rør i 2 minutter.",
+          "6. Hell på hvitvin og rør til det er absorbert.",
+          "7. Tilsett saffran til buljongen.",
+          "8. Tilsett buljong en liten del om gangen, og rør konstant, i ca. 18-20 minutter til risen er kremete og al dente.",
+          "9. Mens risottoen koker, stek de panerte koteletten i smør i en annen panne, ca. 3-4 minutter per side til gyllenbrune og gjennomstekt.",
+          "10. Fjern risottoen fra varmen og rør inn smør, parmesan og den sprøstekte pancettaen.",
+          "11. Server risottoen umiddelbart med en stekt kotelett og en sitronbåt ved siden av."
         ],
         "en": [
-          "1. Heat olive oil and fry onion and garlic.",
-          "2. Add rice and stir for 2 minutes.",
-          "3. Pour in white wine and stir until absorbed.",
-          "4. Add saffron to broth.",
-          "5. Add broth a little at a time, stirring constantly.",
-          "6. Cook until rice is creamy and al dente, about 18-20 minutes.",
-          "7. Remove from heat and stir in butter and parmesan.",
-          "8. Serve immediately."
+          "1. Pound the veal cutlets thin between two sheets of plastic wrap to about 5mm thickness, and season with salt.",
+          "2. Set up three shallow bowls: flour, beaten egg, and breadcrumbs. Dredge each cutlet first in flour, then egg, then breadcrumbs.",
+          "3. Heat olive oil and fry onion and garlic.",
+          "4. Add pancetta and cook until crisp and golden, then remove and set aside.",
+          "5. Add rice to the pan and stir for 2 minutes.",
+          "6. Pour in white wine and stir until absorbed.",
+          "7. Add saffron to broth.",
+          "8. Add broth a little at a time, stirring constantly, for about 18-20 minutes until the rice is creamy and al dente.",
+          "9. While the risotto cooks, pan-fry the breaded cutlets in butter in a separate pan, about 3-4 minutes per side until golden brown and cooked through.",
+          "10. Remove the risotto from heat and stir in butter, parmesan and the crispy pancetta.",
+          "11. Serve the risotto immediately with a fried cutlet and a lemon wedge on the side."
         ]
       }
     },
@@ -378,6 +463,28 @@
             "no": "ts",
             "en": "tsp"
           }
+        },
+        {
+          "name": {
+            "no": "Persille, fersk, hakket",
+            "en": "Parsley, fresh, chopped"
+          },
+          "amount": 2,
+          "unit": {
+            "no": "ss",
+            "en": "tbsp"
+          }
+        },
+        {
+          "name": {
+            "no": "Hvite bønner (hermetiske), avrent",
+            "en": "White beans (canned), drained"
+          },
+          "amount": 400,
+          "unit": {
+            "no": "gram",
+            "en": "g"
+          }
         }
       ],
       "instructions": {
@@ -387,8 +494,9 @@
           "3. Rør forsiktig i 1-2 minutter.",
           "4. Tilsett konserverte tomater og salt.",
           "5. La det småkoke i 10-15 minutter.",
-          "6. Bland pastaen med sausen.",
-          "7. Server umiddelbart med frisk persille."
+          "6. Tilsett de hvite bønnene og la sausen småkoke videre i 5 minutter til bønnene er varme og har trukket til seg smak.",
+          "7. Bland pastaen med sausen.",
+          "8. Server umiddelbart med frisk persille."
         ],
         "en": [
           "1. Cook penne according to instructions.",
@@ -396,8 +504,9 @@
           "3. Stir gently for 1-2 minutes.",
           "4. Add canned tomatoes and salt.",
           "5. Simmer for 10-15 minutes.",
-          "6. Mix pasta with sauce.",
-          "7. Serve immediately with fresh parsley."
+          "6. Stir in the white beans and simmer for another 5 minutes until warmed through and infused with the sauce.",
+          "7. Mix pasta with sauce.",
+          "8. Serve immediately with fresh parsley."
         ]
       }
     },
@@ -622,6 +731,28 @@
             "no": "ts",
             "en": "tsp"
           }
+        },
+        {
+          "name": {
+            "no": "Ruccola",
+            "en": "Arugula"
+          },
+          "amount": 100,
+          "unit": {
+            "no": "gram",
+            "en": "g"
+          }
+        },
+        {
+          "name": {
+            "no": "Sitron (saft av)",
+            "en": "Lemon (juice of)"
+          },
+          "amount": 1,
+          "unit": {
+            "no": "stk",
+            "en": "pc"
+          }
         }
       ],
       "instructions": {
@@ -632,7 +763,8 @@
           "4. Ta fra litt pastavann, og hell av resten av vannet fra spaghettien.",
           "5. Bland varm spaghetti med bacon i pannen, av varmen.",
           "6. Rør raskt inn eggeblandingen sammen med litt pastavann til en kremet saus dannes.",
-          "7. Server umiddelbart med ekstra parmesan og pepper på toppen."
+          "7. Vend ruccolaen med sitronsaft og litt olivenolje til en enkel salat.",
+          "8. Server carbonaraen umiddelbart, med ruccolasalaten ved siden av, toppet med ekstra parmesan og pepper."
         ],
         "en": [
           "1. Cook the spaghetti in well-salted water until al dente.",
@@ -641,7 +773,8 @@
           "4. Reserve some pasta water, then drain the rest from the spaghetti.",
           "5. Combine the hot spaghetti with the bacon in the pan, off the heat.",
           "6. Quickly stir in the egg mixture along with a little pasta water to form a creamy sauce.",
-          "7. Serve immediately with extra parmesan and pepper on top."
+          "7. Toss the arugula with lemon juice and a little olive oil to make a simple side salad.",
+          "8. Serve the carbonara immediately, with the arugula salad on the side, topped with extra parmesan and pepper."
         ]
       }
     },
@@ -748,6 +881,50 @@
             "no": "gram",
             "en": "g"
           }
+        },
+        {
+          "name": {
+            "no": "Rødkål, strimlet",
+            "en": "Red cabbage, shredded"
+          },
+          "amount": 500,
+          "unit": {
+            "no": "gram",
+            "en": "g"
+          }
+        },
+        {
+          "name": {
+            "no": "Eple, i terninger",
+            "en": "Apple, diced"
+          },
+          "amount": 1,
+          "unit": {
+            "no": "stk",
+            "en": "pc"
+          }
+        },
+        {
+          "name": {
+            "no": "Rødvinseddik",
+            "en": "Red wine vinegar"
+          },
+          "amount": 2,
+          "unit": {
+            "no": "ss",
+            "en": "tbsp"
+          }
+        },
+        {
+          "name": {
+            "no": "Sukker",
+            "en": "Sugar"
+          },
+          "amount": 1,
+          "unit": {
+            "no": "ss",
+            "en": "tbsp"
+          }
         }
       ],
       "instructions": {
@@ -757,7 +934,9 @@
           "3. Trykk deigen gjennom en spätzle-presse direkte i det kokende vannet",
           "4. Spätzlene stiger til toppen når de er klare",
           "5. Fang opp med slottet og plassere på tallerken",
-          "6. Trekk smør og ost over, serv varmt"
+          "6. Trekk smør og ost over, serv varmt",
+          "7. Mens spätzlene koker, la rødkål, eple, rødvinseddik og sukker surre i en gryte med litt vann i 20-25 minutter til kålen er mør",
+          "8. Server den braiserte rødkålen ved siden av spätzlene"
         ],
         "en": [
           "1. Mix flour, eggs, milk, salt and nutmeg to a thick dough",
@@ -765,7 +944,9 @@
           "3. Press dough through spätzle press directly into boiling water",
           "4. Spätzle rise to the top when done",
           "5. Remove with slotted spoon and place on plate",
-          "6. Toss with butter and cheese, serve hot"
+          "6. Toss with butter and cheese, serve hot",
+          "7. While the spätzle cooks, simmer the red cabbage, apple, red wine vinegar and sugar in a pot with a splash of water for 20-25 minutes until tender",
+          "8. Serve the braised red cabbage alongside the spätzle"
         ]
       }
     },
@@ -907,6 +1088,17 @@
         },
         {
           "name": {
+            "no": "Egg, pisket (til béchamel)",
+            "en": "Eggs, beaten (for béchamel)"
+          },
+          "amount": 2,
+          "unit": {
+            "no": "stk",
+            "en": "pcs"
+          }
+        },
+        {
+          "name": {
             "no": "Salt og pepper",
             "en": "Salt and pepper"
           },
@@ -923,8 +1115,8 @@
           "2. Kok pasta halvveis, drenér",
           "3. Brun kjøtt og løk",
           "4. Tilsett tomat, vin og kanel, simrer 15 minutter",
-          "5. Gjør béchamel-saus",
-          "6. Legg lag av pasta, kjøtt, pasta i form",
+          "5. Lag béchamel: Smelt smøret i en kjele, visp inn melet og kok i 1-2 minutter. Tilsett melken litt om gangen mens du visper til sausen er glatt og tykk. Ta av varmen og visp inn pisket egg.",
+          "6. Legg lag av pasta, kjøtt, pasta i en smurt ildfast form (ca. 23x33 cm)",
           "7. Hell béchamel over",
           "8. Topp med ost",
           "9. Bak 40-45 minutter til gyllene"
@@ -934,8 +1126,8 @@
           "2. Cook pasta halfway, drain",
           "3. Brown meat and onion",
           "4. Add tomato, wine and cinnamon, simmer 15 minutes",
-          "5. Make béchamel sauce",
-          "6. Layer pasta, meat, pasta in dish",
+          "5. Make the béchamel: Melt the butter in a saucepan, whisk in the flour and cook for 1-2 minutes. Gradually whisk in the milk until the sauce is smooth and thick. Remove from heat and whisk in the beaten egg.",
+          "6. Layer pasta, meat, pasta in a greased baking dish (about 23x33cm / 9x13in)",
           "7. Pour béchamel over",
           "8. Top with cheese",
           "9. Bake 40-45 minutes until golden"
@@ -992,8 +1184,8 @@
         },
         {
           "name": {
-            "no": "Salat",
-            "en": "Lettuce"
+            "no": "Salat, revet i biter",
+            "en": "Lettuce, torn"
           },
           "amount": 200,
           "unit": {
@@ -1003,8 +1195,8 @@
         },
         {
           "name": {
-            "no": "Agurk",
-            "en": "Cucumber"
+            "no": "Agurk, i strimler",
+            "en": "Cucumber, julienned"
           },
           "amount": 150,
           "unit": {
@@ -1038,15 +1230,15 @@
       "instructions": {
         "no": [
           "1. Kok risnulene til møre",
-          "2. Fukta rispapiret med vann",
+          "2. Dypp rispapiret i lunkent vann i 10-15 sekunder til det er mykt og bøyelig",
           "3. Legg salat, agurk, mynta og risnuler på papiret",
-          "4. Rull tett og server med fisjesaus"
+          "4. Rull tett og server med fisjesaus som dyppesaus"
         ],
         "en": [
           "1. Cook rice noodles until tender",
-          "2. Wet rice paper with water",
+          "2. Dip rice paper in warm water for 10-15 seconds until soft and pliable",
           "3. Add lettuce, cucumber, mint and noodles to paper",
-          "4. Roll tightly and serve with fish sauce"
+          "4. Roll tightly and serve with fish sauce as a simple dipping sauce"
         ]
       }
     },
@@ -1130,22 +1322,101 @@
             "no": "gram",
             "en": "g"
           }
+        },
+        {
+          "name": {
+            "no": "Sjalottløk, finhakket",
+            "en": "Shallot, minced"
+          },
+          "amount": 2,
+          "unit": {
+            "no": "stk",
+            "en": "pcs"
+          }
+        },
+        {
+          "name": {
+            "no": "Hvitløk, finhakket",
+            "en": "Garlic, minced"
+          },
+          "amount": 3,
+          "unit": {
+            "no": "fedd",
+            "en": "cloves"
+          }
+        },
+        {
+          "name": {
+            "no": "Ingefær, revet",
+            "en": "Ginger, grated"
+          },
+          "amount": 1,
+          "unit": {
+            "no": "ss",
+            "en": "tbsp"
+          }
+        },
+        {
+          "name": {
+            "no": "Rød chili, finhakket",
+            "en": "Red chili, minced"
+          },
+          "amount": 2,
+          "unit": {
+            "no": "stk",
+            "en": "pieces"
+          }
+        },
+        {
+          "name": {
+            "no": "Lime (i båter, til servering)",
+            "en": "Lime (wedges, for serving)"
+          },
+          "amount": 1,
+          "unit": {
+            "no": "stk",
+            "en": "pc"
+          }
+        },
+        {
+          "name": {
+            "no": "Koriander, fersk (til servering)",
+            "en": "Cilantro, fresh (for serving)"
+          },
+          "amount": 20,
+          "unit": {
+            "no": "gram",
+            "en": "g"
+          }
+        },
+        {
+          "name": {
+            "no": "Bønnespirer (til servering)",
+            "en": "Bean sprouts (for serving)"
+          },
+          "amount": 100,
+          "unit": {
+            "no": "gram",
+            "en": "g"
+          }
         }
       ],
       "instructions": {
         "no": [
-          "1. Kok nuler til møre",
-          "2. Blend laksa-paste med kokosmelk",
-          "3. Heat med buljong",
-          "4. Tilsett taufu",
-          "5. Server med nuler"
+          "1. Kok nulene til møre, ca. 5-7 minutter",
+          "2. Stek sjalottløk, hvitløk, ingefær og chili i en kjele i 1-2 minutter til det dufter",
+          "3. Tilsett laksa-pasten og stek i 1-2 minutter, tilsett kokosmelk og rør til jevn",
+          "4. Heat med buljong i 10 minutter",
+          "5. Tilsett tofu og kok i 3-4 minutter",
+          "6. Server over nuler, toppet med bønnespirer, koriander og limebåter"
         ],
         "en": [
-          "1. Cook noodles until tender",
-          "2. Mix laksa paste with coconut milk",
-          "3. Heat with broth",
-          "4. Add tofu",
-          "5. Serve with noodles"
+          "1. Cook noodles until tender, about 5-7 minutes",
+          "2. Fry shallot, garlic, ginger and chili in a pot for 1-2 minutes until fragrant",
+          "3. Add laksa paste and fry for 1-2 minutes, then add coconut milk and stir until smooth",
+          "4. Heat with broth for 10 minutes",
+          "5. Add tofu and simmer for 3-4 minutes",
+          "6. Serve over noodles, topped with bean sprouts, cilantro and lime wedges"
         ]
       }
     },
@@ -1221,28 +1492,41 @@
         },
         {
           "name": {
-            "no": "Rødløk",
-            "en": "Red onion"
+            "no": "Rødløk, tynne skiver",
+            "en": "Red onion, thinly sliced"
           },
           "amount": 100,
           "unit": {
             "no": "gram",
             "en": "g"
           }
+        },
+        {
+          "name": {
+            "no": "Nøytral olje",
+            "en": "Neutral oil"
+          },
+          "amount": 2,
+          "unit": {
+            "no": "ss",
+            "en": "tbsp"
+          }
         }
       ],
       "instructions": {
         "no": [
           "1. Kok nuler og dren",
-          "2. Pisk egg og tilsett pannen",
-          "3. Tilsett karry og reker",
-          "4. Tilsett nuler og bland godt"
+          "2. Heat oljen i en wok, tilsett rødløk og stek 1-2 minutter",
+          "3. Pisk egg og tilsett pannen",
+          "4. Tilsett karry og reker, stek til rekene er rosa og gjennomstekt",
+          "5. Tilsett nuler og bland godt"
         ],
         "en": [
           "1. Cook noodles and drain",
-          "2. Whisk eggs and add to pan",
-          "3. Add curry and shrimp",
-          "4. Add noodles and mix well"
+          "2. Heat oil in a wok, add red onion and stir-fry for 1-2 minutes",
+          "3. Whisk eggs and add to pan",
+          "4. Add curry and shrimp, cook until shrimp are pink and cooked through",
+          "5. Add noodles and mix well"
         ]
       }
     },
@@ -1294,13 +1578,24 @@
         },
         {
           "name": {
-            "no": "Strimlet kjøtt",
-            "en": "Sliced beef"
+            "no": "Kjøtt, tynt oppskåret (i papirtynne skiver)",
+            "en": "Beef, thinly sliced (paper-thin)"
           },
           "amount": 300,
           "unit": {
             "no": "gram",
             "en": "g"
+          }
+        },
+        {
+          "name": {
+            "no": "Fiskesaus, etter smak",
+            "en": "Fish sauce, to taste"
+          },
+          "amount": 2.5,
+          "unit": {
+            "no": "ss",
+            "en": "tbsp"
           }
         },
         {
@@ -1324,22 +1619,57 @@
             "no": "gram",
             "en": "g"
           }
+        },
+        {
+          "name": {
+            "no": "Bønnespirer (til servering)",
+            "en": "Bean sprouts (for serving)"
+          },
+          "amount": 150,
+          "unit": {
+            "no": "gram",
+            "en": "g"
+          }
+        },
+        {
+          "name": {
+            "no": "Thai-basilikum og korianderblad, ferske (til servering)",
+            "en": "Thai basil and cilantro leaves, fresh (for serving)"
+          },
+          "amount": 30,
+          "unit": {
+            "no": "gram",
+            "en": "g"
+          }
+        },
+        {
+          "name": {
+            "no": "Lime (i båter, til servering)",
+            "en": "Lime (wedges, for serving)"
+          },
+          "amount": 1,
+          "unit": {
+            "no": "stk",
+            "en": "pc"
+          }
         }
       ],
       "instructions": {
         "no": [
-          "1. Kok buljongen med stjerneanis og sitronssgras",
-          "2. Sil buljongen",
+          "1. Kok buljongen med stjerneanis og sitronssgras, smak til med fiskesaus",
+          "2. Sil buljongen og hold den kokende het",
           "3. Kok risnulene",
-          "4. Tilsett råt kjøtt i varmen suppe",
-          "5. Server med nuler og tynt kjøtt"
+          "4. Legg det papirtynt oppskårne rå kjøttet i bollen og hell den kokende varme buljongen over - dette gjør kjøttet trygt gjennomstekt",
+          "5. Legg fram bønnespirer, thai-basilikum, korianderblad og limebåter på en tallerken ved siden av",
+          "6. Server med nuler, kjøtt og la alle tilsette friske urter, bønnespirer og lime etter smak"
         ],
         "en": [
-          "1. Cook broth with star anise and lemongrass",
-          "2. Strain broth",
+          "1. Cook broth with star anise and lemongrass, season to taste with fish sauce",
+          "2. Strain broth and keep it at a rolling boil",
           "3. Cook rice noodles",
-          "4. Add raw beef to hot soup",
-          "5. Serve with noodles and sliced beef"
+          "4. Place the paper-thin sliced raw beef in the bowl and ladle the boiling-hot broth over it - this safely cooks the beef",
+          "5. Arrange bean sprouts, Thai basil, cilantro leaves and lime wedges on a plate alongside",
+          "6. Serve with noodles and beef, letting everyone add fresh herbs, bean sprouts and lime to taste"
         ]
       }
     },
@@ -1414,32 +1744,45 @@
         },
         {
           "name": {
-            "no": "Løk",
-            "en": "Onion"
+            "no": "Løk, finhakket",
+            "en": "Onion, diced"
           },
           "amount": 100,
           "unit": {
             "no": "gram",
             "en": "g"
           }
+        },
+        {
+          "name": {
+            "no": "Olivenolje",
+            "en": "Olive oil"
+          },
+          "amount": 3,
+          "unit": {
+            "no": "ss",
+            "en": "tbsp"
+          }
         }
       ],
       "instructions": {
         "no": [
-          "1. Heat olje",
-          "2. Tilsett nudlene og bryn",
-          "3. Helle buljongen over",
-          "4. Kok til nudlene er møre",
-          "5. Tilsett sjømat",
-          "6. Kok til alle ingrediensene er ferdig"
+          "1. Heat olivenoljen i en paellapanne (eller en stor, grunn stekepanne)",
+          "2. Tilsett løken og stek til den er blank, ca. 3-4 minutter",
+          "3. Tilsett nudlene og bryn",
+          "4. Helle buljongen over",
+          "5. Kok til nudlene er møre",
+          "6. Tilsett sjømat og kok til reker er rosa og blåskjellene har åpnet seg",
+          "7. Kok til alle ingrediensene er ferdig"
         ],
         "en": [
-          "1. Heat oil",
-          "2. Add noodles and brown",
-          "3. Pour broth over",
-          "4. Cook until noodles are tender",
-          "5. Add seafood",
-          "6. Cook until everything is done"
+          "1. Heat the olive oil in a paella pan (or a large, shallow skillet)",
+          "2. Add onion and cook until translucent, about 3-4 minutes",
+          "3. Add noodles and brown",
+          "4. Pour broth over",
+          "5. Cook until noodles are tender",
+          "6. Add seafood and cook until shrimp are pink and mussels have opened",
+          "7. Cook until everything is done"
         ]
       }
     },
@@ -1522,24 +1865,48 @@
             "no": "gram",
             "en": "g"
           }
+        },
+        {
+          "name": {
+            "no": "Olivenolje eller smør",
+            "en": "Olive oil or butter"
+          },
+          "amount": 3,
+          "unit": {
+            "no": "ss",
+            "en": "tbsp"
+          }
+        },
+        {
+          "name": {
+            "no": "Pancetta, i terninger",
+            "en": "Pancetta, diced"
+          },
+          "amount": 120,
+          "unit": {
+            "no": "gram",
+            "en": "g"
+          }
         }
       ],
       "instructions": {
         "no": [
-          "1. Sauté sopp og sett av",
-          "2. Sauté ris",
-          "3. Helle vin over",
-          "4. Gradvis tilsett buljong",
-          "5. Rør ofte",
-          "6. Tilsett sopp og ost"
+          "1. Sauté sopp i olivenolje/smør og sett av",
+          "2. Stek pancetta i samme panne til den er sprø og gyllen, sett av sammen med soppen",
+          "3. Sauté ris i olivenolje/smør",
+          "4. Helle vin over",
+          "5. Gradvis tilsett buljong",
+          "6. Rør ofte",
+          "7. Kok til risen er kremete og al dente, ca. 18-20 minutter, tilsett deretter sopp, pancetta og ost"
         ],
         "en": [
-          "1. Sauté mushrooms and set aside",
-          "2. Sauté rice",
-          "3. Pour wine over",
-          "4. Gradually add broth",
-          "5. Stir often",
-          "6. Add mushrooms and cheese"
+          "1. Sauté mushrooms in the olive oil/butter and set aside",
+          "2. Fry pancetta in the same pan until crisp and golden, set aside with the mushrooms",
+          "3. Sauté rice in the olive oil/butter",
+          "4. Pour wine over",
+          "5. Gradually add broth",
+          "6. Stir often",
+          "7. Cook until rice is creamy and al dente, about 18-20 minutes, then add mushrooms, pancetta and cheese"
         ]
       }
     }

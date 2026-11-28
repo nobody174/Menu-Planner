@@ -26,7 +26,6 @@ def test_json_files_valid():
     import json
 
     json_files = [
-        'data/sample_recipes.json',
         'data/categories.json',
         'frontend/static/i18n.json',
         'frontend/static/themes/previews/theme-registry.json',

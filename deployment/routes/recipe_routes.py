@@ -15,7 +15,6 @@ from flask import render_template, jsonify, request
 from deployment.app_core import (
     logger,
     CACHE_DIR,
-    SEED_DIR,
     _get_lang,
     _normalize_recipe,
     _normalize_difficulty,
@@ -347,14 +346,10 @@ def register(bp):
         if len(query) < 2:
             return jsonify({"status": "success", "recipes": []})
 
+        # Every household is seeded with a default starter recipe set at
+        # creation (core/default_recipe_seeding.py) - no more global
+        # sample_recipes.json fallback layered on top.
         all_recipes = load_recipes_db()
-        sample_path = SEED_DIR / "sample_recipes.json"
-        if sample_path.exists():
-            try:
-                with open(sample_path, "r", encoding="utf-8") as f:
-                    all_recipes = all_recipes + json.load(f)
-            except Exception:
-                pass
 
         seen_ids = set()
         results = []

@@ -12,13 +12,10 @@ pair. None of these routes are referenced via url_for() anywhere (the
 frontend calls them as fetch() paths).
 """
 
-import json
-
 from flask import jsonify, request
 
 from deployment.app_core import (
     logger,
-    SEED_DIR,
     _DAY_TRANSLATIONS,
     _get_lang,
     _make_t,
@@ -470,14 +467,10 @@ def register(bp):
                     current_recipe.get("category", "") if current_recipe else ""
                 )
 
+                # Every household is seeded with a default starter recipe
+                # set at creation (core/default_recipe_seeding.py) - no more
+                # global sample_recipes.json fallback layered on top.
                 all_recipes = load_recipes_db()
-                sample_path = SEED_DIR / "sample_recipes.json"
-                if sample_path.exists():
-                    try:
-                        with open(sample_path, "r", encoding="utf-8") as f:
-                            all_recipes = all_recipes + json.load(f)
-                    except Exception:
-                        pass
 
                 # Prefer same-category candidates; if none are left (small/edge-
                 # case libraries), fall back to any unused recipe at all rather

@@ -1,0 +1,60 @@
+name: Backfill Default Recipes (Manual)
+
+# One-off migration for households that predate default-pack seeding
+# (core/default_recipe_seeding.py / core/household_helpers.py's
+# create_household()) and have zero recipes + zero imported packs -
+# without this, they'd have gone to a genuinely empty recipe list once
+# data/sample_recipes.json's standing fallback was retired.
+#
+# Manual trigger only, never runs on push/PR. Defaults to dry-run (lists
+# affected households, makes no writes) - you have to deliberately choose
+# "apply" from the dropdown to actually seed them. See
+# scripts/backfill_default_recipes.py for the full script.
+#
+# Requires a repo secret named PRODUCTION_DATABASE_URL (Settings -> Secrets
+# and variables -> Actions) holding the same value shown in Render's
+# Environment tab for this service. Runs on Python 3.11 same as the main
+# CI/CD pipeline, since psycopg2-binary (this script's only real
+# dependency beyond the stdlib) doesn't yet publish prebuilt wheels for
+# newer Python versions - trying to run this on a fresher local Python is
+# what motivated adding it here instead.
+
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "dry-run (list only, no writes) or apply (actually seed households)"
+        required: true
+        default: "dry-run"
+        type: choice
+        options:
+          - dry-run
+          - apply
+
+jobs:
+  backfill:
+    name: "Backfill default starter recipes"
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v4
+        with:
+          python-version: "3.11"
+          cache: "pip"
+
+      - run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Run backfill (dry run)
+        if: github.event.inputs.mode == 'dry-run'
+        env:
+          DATABASE_URL: ${{ secrets.PRODUCTION_DATABASE_URL }}
+        run: python scripts/backfill_default_recipes.py
+
+      - name: Run backfill (apply)
+        if: github.event.inputs.mode == 'apply'
+        env:
+          DATABASE_URL: ${{ secrets.PRODUCTION_DATABASE_URL }}
+        run: python scripts/backfill_default_recipes.py --apply
