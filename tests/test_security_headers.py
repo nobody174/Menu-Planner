@@ -29,6 +29,10 @@ def test_oversized_request_body_rejected(client):
     max_len = app.config["MAX_CONTENT_LENGTH"]
     assert max_len is not None and max_len > 0
 
+    # Earlier tests can use up /login's rate limit, which would answer 429 before
+    # the size check is reached, so start this test with a clean counter.
+    app.extensions["limiter"].reset()
+
     oversized = b"x" * (max_len + 1)
     resp = client.post(
         "/login",
