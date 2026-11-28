@@ -1,5 +1,12 @@
 # Menu Planner — Working Instructions for Claude Code
 
+## Dev Support Folder
+Path: D:\Claude AI Projects\projects\Personal Dev Support Folder\
+Relevant sections for this project: 06-reference-library (patterns), 08-meta-ai-roles (role selection)
+Autonomy: follow this folder's own autonomy default (see its README) for any in-folder work.
+Write-back: if something reusable comes up while working here (a checklist, a fix that generalizes, a pattern that'd repeat elsewhere), write it into the support folder as it happens — don't wait to be asked. See the support folder README's "Build philosophy" section for what counts as reusable.
+Roles: auto-select the right role(s) from the task itself, using 08-meta-ai-roles/ai-role-cheatsheet.md and ai-role-workflow-cheatsheet.md — don't wait to be told which hat to wear. State which hat you're wearing if it's not obvious, but don't ask permission to wear it. Multiple hats can apply to one task; wear them in sequence or name the tension explicitly rather than silently picking one and hiding a conflict.
+
 ## Branch model
 
 - **`main`** — day-to-day working branch. "Push main" / "save" means: push
@@ -138,3 +145,8 @@ before merging to `public-release-v1`.
 - No `DEPLOY.bat` / automated one-click deploy script — the user prefers
   Claude Code in VS Code to run and verify every push directly, following
   the workflow above, rather than a script that skips the diff-review step.
+
+## Dev Support Folder
+The general Dev Support Folder (private repo `nobody174/personal-dev-support-folder`; its location on the PC is in the global CLAUDE.md).
+Pick roles from the task using `08-meta-ai-roles/`, and write reusable findings back to that folder.
+Planning lives in `docs/BACKLOG.md` and `docs/FEATURE_ROADMAP.md`; shipped history is `CHANGELOG.md`.

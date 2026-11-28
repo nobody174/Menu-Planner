@@ -5,6 +5,16 @@ See `BACKLOG.md` for open tasks and `FEATURE_ROADMAP.md` for planned features.
 
 ---
 
+## 2026-07-28 to 2026-08-13 (summary added 2026-11-28 from the git log)
+
+- Household feedback surveys (v1).
+- Fixed reroll/pick-recipe returning 404 for non-English day names.
+- Compression and long-lived caching for static files.
+- Cleanup of old Pi-era config and unused dependencies; added the Capacitor mobile app.
+- Dinner recipe editorial and meal-composition repair pass.
+- New households get starter recipes by default; bulk removal of recipe packs.
+
+
 ## 2026-07-09 (6)
 
 ### B57 follow-up: extracted the near-duplicate swap/reroll recipe-field-derivation block
